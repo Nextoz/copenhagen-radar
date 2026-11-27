@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Copenhagen Radar</title>
+  <meta name="description" content="A live, dark map of Copenhagen: rain radar, air, harbour water, flights, bikes and weather stations on one map, with questions answered from the data.">
+  <meta name="theme-color" content="#0b1117">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="map" aria-label="Map of Copenhagen"></div>
+
+  <header class="card top" id="top">
+    <div class="title-row">
+      <div>
+        <h1>Copenhagen <span class="radar">Radar</span></h1>
+        <p class="now" id="now-line">Loading live data…</p>
+      </div>
+      <button class="icon-btn" id="sources-btn" aria-label="Show data sources" title="Data sources">
+        <span class="dots" id="sources-dots"></span>
+      </button>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Map layers"></div>
+  </header>
+
+  <section class="card ask" id="ask">
+    <div class="ask-q" id="ask-q"><span class="spark">✦</span> Ask the city</div>
+    <div class="ask-options" id="ask-options"></div>
+    <div class="ask-answer" id="ask-answer" hidden></div>
+  </section>
+
+  <footer class="card bottom">
+    <div class="time-row">
+      <span class="clock" id="clock">--:--</span>
+      <span class="time-note" id="time-note"></span>
+      <button class="play" id="play" aria-label="Play rain radar">▶</button>
+    </div>
+    <input type="range" id="slider" min="0" max="1" value="0" step="1" aria-label="Time">
+    <div class="ticks" id="ticks"></div>
+  </footer>
+
+  <aside class="card sources" id="sources" hidden>
+    <div class="sources-head">
+      <h2>Live connectors</h2>
+      <button class="icon-btn" id="sources-close" aria-label="Close">✕</button>
+    </div>
+    <ul id="sources-list"></ul>
+    <p class="fine">Everything runs in your browser. Flights and bikes are snapshots refreshed by a GitHub Action, because those feeds don't allow direct browser calls. The "Demo plans" are fictional.</p>
+  </aside>
+
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
