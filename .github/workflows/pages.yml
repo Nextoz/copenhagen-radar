@@ -30,6 +30,8 @@ jobs:
       - name: Fetch snapshots (flights, bikes, energy, forecast fallbacks)
         run: node scripts/fetch-snapshots.mjs
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
