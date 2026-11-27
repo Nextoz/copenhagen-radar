@@ -26,7 +26,7 @@ No keys, no backend. Static files on GitHub Pages; a scheduled GitHub Action sna
 | CO₂ and spot price, DK2 | Energi Data Service | Action snapshot (no CORS) |
 | Basemap | © OpenStreetMap contributors, © CARTO | tiles |
 
-"Demo plans" are fictional, so no real calendar appears on a public map.
+Everything on the map is real public data; nothing personal is published. The "for you" lines join each pin with the nearest live event and free bike.
 
 ## Run locally
 

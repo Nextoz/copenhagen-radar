@@ -12,13 +12,6 @@ const STYLE = "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"
 const KK = "https://wfs-kbhkort.kk.dk/k101/ows?service=WFS&version=1.0.0&request=GetFeature&outputFormat=json&SRSNAME=EPSG:4326";
 const DMI = "https://opendataapi.dmi.dk/v2";
 
-// Fictional plans for the demo: the owner's real calendar never goes on a public map.
-const DEMO_PLANS = [
-  { name: "Harbour swim", place: "Islands Brygge Havnebad", lat: 55.6633, lon: 12.5767, hour: 16, icon: "🏊" },
-  { name: "Coffee with Sara", place: "Torvehallerne", lat: 55.6837, lon: 12.5698, hour: 15, icon: "☕" },
-  { name: "Evening run", place: "Fælledparken", lat: 55.7006, lon: 12.5722, hour: 18, icon: "🏃" },
-];
-
 /* ---------- small helpers ---------- */
 const $ = (id) => document.getElementById(id);
 const fmtTime = (d) => new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: TZ }).format(d);
@@ -97,7 +90,6 @@ const LAYERS = [
   { id: "chargers", label: "EV chargers", color: "#5aa9ff", on: false },
   { id: "toilets", label: "Toilets", color: "#b9c4cf", on: false },
   { id: "discover", label: "Discover", color: "#cdb8ff", on: false },
-  { id: "plans", label: "Demo plans", color: "#f2b33d", on: true },
   { id: "lens", label: "◎ Lens", color: "#ffffff", on: false },
 ];
 const layerOn = Object.fromEntries(LAYERS.map((l) => [l.id, l.on]));
@@ -135,12 +127,20 @@ function popupOnClick(layerId, html) {
 }
 const srcLine = (s) => `<div class="popup-src">${esc(s)}</div>`;
 
-/* "For you": join any point against the fictional demo plans and the forecast. */
-function forYou(lngLat, coords) {
-  const near = DEMO_PLANS.map((p) => ({ p, d: coords ? lineDistKm([p.lon, p.lat], coords) : distKm(lngLat, [p.lon, p.lat]) }))
-    .sort((a, b) => a.d - b.d)[0];
-  if (!near || near.d > 0.8) return "";
-  return `<div class="for-you">✦ ${Math.round(near.d * 1000)} m from your demo plan “${esc(near.p.name)}” at ${esc(near.p.place)} (${near.p.hour}:00).</div>`;
+/* "For you": real context around a point, joined from the other live layers. */
+function forYou(lngLat, coords, selfName) {
+  const d = (ll) => (coords ? lineDistKm(ll, coords) : distKm(lngLat, ll));
+  const lines = [];
+  const happenings = [
+    ...S.events.filter((e) => e.c && e.arrangementnavn !== selfName).map((e) => ({ key: e.arrangementnavn, name: e.arrangementnavn, ll: e.c, when: "" })),
+    ...S.notices.filter((n) => n.haendelsestype !== "Vejarbejde").map((n) => ({ key: n.haendelsestype + "|" + n.starttidspunkt + "|" + n.stedfaestelse, name: n.haendelsestype === "Demonstration" ? "Demonstration" : "Street event", ll: centroid(n.geom), when: ` ${fmtDay(new Date(n.starttidspunkt))} ${fmtTime(new Date(n.starttidspunkt))}` })),
+  ].filter((h) => h.ll && h.key !== selfName).map((h) => ({ ...h, d: d(h.ll) })).sort((a, b) => a.d - b.d);
+  if (happenings[0] && happenings[0].d <= 0.8) lines.push(`${esc(happenings[0].name)}${esc(happenings[0].when)} is ${Math.round(happenings[0].d * 1000)} m away`);
+  if (S.bikes) {
+    const bike = S.bikes.stations.map((s) => ({ ...s, d: d([s.lon, s.lat]) })).sort((a, b) => a.d - b.d)[0];
+    if (bike && bike.d <= 0.5) lines.push(`${bike.bikes} bike${bike.bikes > 1 ? "s" : ""} free ${Math.round(bike.d * 1000)} m away`);
+  }
+  return lines.length ? `<div class="for-you">✦ ${lines.join(" · ")}.</div>` : "";
 }
 
 /* ---------- loaders ---------- */
@@ -297,9 +297,9 @@ async function loadHappening() {
     addGL("happening", { id: "events-label", type: "symbol", source: "events", minzoom: 13.6, layout: {
       "text-field": ["get", "name"], "text-font": ["Montserrat SemiBold", "Open Sans Bold"], "text-size": 11.5, "text-offset": [0, 1.1], "text-anchor": "top", "text-max-width": 10, "text-optional": true },
       paint: { "text-color": "#f2c766", "text-halo-color": "#0b1117", "text-halo-width": 1.6 } });
-    popupOnClick("events-dot", (p) => `<div class="popup-title">${esc(p.name)}</div><div class="popup-sub">${esc(p.cat)} · ${esc(p.loc)}</div>
+    popupOnClick("events-dot", (p, f) => `<div class="popup-title">${esc(p.name)}</div><div class="popup-sub">${esc(p.cat)} · ${esc(p.loc)}</div>
       <div style="margin-top:6px">${p.start === p.end ? fmtDay(new Date(p.start)) : `${fmtDay(new Date(p.start))} → ${fmtDay(new Date(p.end))}`}${p.crowd ? ` · ~${esc(p.crowd)} expected` : ""}</div>
-      ${p.desc ? `<div class="popup-sub" style="margin-top:4px">${esc(p.desc)}</div>` : ""}${srcLine("Københavns Kommune · permit for use of public space")}`);
+      ${p.desc ? `<div class="popup-sub" style="margin-top:4px">${esc(p.desc)}</div>` : ""}${forYou(f.geometry.coordinates, null, p.name)}${srcLine("Københavns Kommune · permit for use of public space")}`);
     ok("events", `${S.events.length} this week`);
   } else fail("events", ev.reason);
   if (tm.status === "fulfilled") {
@@ -314,7 +314,7 @@ async function loadHappening() {
         `<div class="popup-title">${esc(n.haendelsestype)}</div><div class="popup-sub">${esc(n.stedfaestelse)}</div>
          <div style="margin-top:6px">${fmtDay(s)} ${fmtTime(s)}–${fmtTime(e)} · ${esc(n.trafikalt_restriktion || "")}</div>
          ${n.yderligere_information ? `<div class="popup-sub" style="margin-top:4px">${esc(n.yderligere_information).slice(0, 220)}</div>` : ""}
-         ${forYou(c, flatCoords(n.geom))}${srcLine("Københavns Kommune · trafikmelding")}`);
+         ${forYou(c, flatCoords(n.geom), n.haendelsestype + "|" + n.starttidspunkt + "|" + n.stedfaestelse)}${srcLine("Københavns Kommune · trafikmelding")}`);
     });
     setGeo("works", fc(works.map((n) => ({ type: "Feature", geometry: n.geom, properties: { where: n.stedfaestelse, restr: n.trafikalt_restriktion, until: n.sluttidspunkt } }))));
     addGL("roadworks", { id: "works", type: "line", source: "works", paint: { "line-color": "#ff6b5a", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 16, 7], "line-opacity": 0.8 } }, firstSymbol());
@@ -401,26 +401,6 @@ const LAZY = {
 };
 function once(fn) { let p; return () => (p ||= fn()); }
 
-function drawPlans() {
-  clearMarkers("plans");
-  DEMO_PLANS.forEach((p) => {
-    const t = todayAt(p.hour), w = weatherAt(t / 1000);
-    const water = nearestWater([p.lon, p.lat]);
-    addMarker("plans", [p.lon, p.lat], `${p.icon} ${String(p.hour).padStart(2, "0")}:00`, "plan mine",
-      `<div class="popup-title">${esc(p.name)} <span class="popup-sub">(demo plan)</span></div><div class="popup-sub">${esc(p.place)} · ${p.hour}:00</div>
-       ${w ? `<div class="for-you">✦ Forecast then: ${w.temp.toFixed(0)}°, ${w.precip > 0.05 ? `${w.precip.toFixed(1)} mm rain` : "dry"}, wind ${w.wind.toFixed(0)} m/s.</div>` : ""}
-       ${p.icon === "🏊" && water ? `<div class="for-you">✦ Water ${water.temp.toFixed(1)} °C at ${esc(water.name)}.</div>` : ""}
-       ${srcLine("Fictional plan for the demo · Open-Meteo · DMI")}`);
-  });
-}
-function tzOffsetMin(d) {
-  const n = new Intl.DateTimeFormat("en-US", { timeZone: TZ, timeZoneName: "shortOffset" }).formatToParts(d).find((p) => p.type === "timeZoneName").value;
-  const m = n.match(/GMT([+-]\d+)(?::(\d+))?/); return m ? +m[1] * 60 + Math.sign(+m[1]) * +(m[2] || 0) : 0;
-}
-function todayAt(h) { // epoch ms for h:00 today, Copenhagen time
-  const off = tzOffsetMin(new Date()), local = new Date(Date.now() + off * 60000);
-  return Date.UTC(local.getUTCFullYear(), local.getUTCMonth(), local.getUTCDate(), h) - off * 60000;
-}
 function weatherAt(t) {
   const h = S.weather?.hourly; if (!h) return null;
   let k = h.time.findIndex((x) => x > t) - 1; if (k < 0) k = 0;
@@ -703,7 +683,7 @@ map.on("load", async () => {
   map.addImage("plane", planeIcon(), { pixelRatio: 2 });
   // Water first (plans and baths use it), weather alongside.
   await Promise.all([loadRadar(), loadWeather(), loadAir(), loadStations(), loadWater(), loadEnergy(), loadLightning()]);
-  buildSteps(); drawPlans();
+  buildSteps();
   await Promise.all([loadHappening(), loadFlights(), loadBikes()]);
   renderNow();
   // Refresh live layers every 5 minutes while the page is open.

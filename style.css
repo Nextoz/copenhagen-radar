@@ -116,7 +116,6 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
 .maplibregl-ctrl-attrib a { color: var(--muted); }
 
 .pin.demo { background: var(--red); color: #fff; }
-.pin.mine { background: #fff; color: #1b1305; }
 
 /* Lens */
 #lens-wrap { position: fixed; inset: 0; z-index: 3; pointer-events: none; }
