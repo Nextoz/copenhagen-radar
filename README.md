@@ -1,12 +1,10 @@
 # Copenhagen Radar
 
-A live, dark map of Copenhagen. Rain radar, air quality, harbour water, city events and demonstrations, flights, bikes, weather stations and the electricity grid on one map. Three extras:
+A live, dark map of Copenhagen. Rain radar, air quality, harbour water, city events and demonstrations, flights, weather stations and the electricity grid on one map. Three extras:
 
 - **Time slider:** the last two hours of real radar frames, then hourly forecast. Air and weather follow the slider.
-- **Ask the city:** seven questions answered in the browser by joining the live layers (dry run window, what's on, winter dip, cleanest air, nearest bike, greenest time to charge, what's flying). Every answer lists its sources.
+- **Ask the city:** six questions answered in the browser by joining the live layers (dry run window, what's on, winter dip, cleanest air, greenest time to charge, what's flying). Every answer lists its sources.
 - **The lens:** drag a circle over the city to reveal a hidden layer: NO₂, rain or temperature.
-
-![Copenhagen Radar](docs/1-overview.jpg)
 
 No keys, no backend. Static files on GitHub Pages; a scheduled GitHub Action snapshots the few feeds that browsers can't call directly.
 
@@ -19,14 +17,13 @@ No keys, no backend. Static files on GitHub Pages; a scheduled GitHub Action sna
 | Air quality (6×6 grid) | Open-Meteo / CAMS | live, Action snapshot as fallback |
 | Sea state | Open-Meteo Marine | live, Action snapshot as fallback |
 | Weather stations, lightning, harbour water temperature | DMI Open Data | live |
-| Events on public space, demonstrations, roadworks, harbour baths, EV chargers, toilets | Københavns Kommune WFS (wfs-kbhkort.kk.dk) | live |
+| Events on public space, demonstrations, roadworks, harbour baths, toilets | Københavns Kommune WFS (wfs-kbhkort.kk.dk) | live |
 | Discover | Wikipedia geosearch | live |
 | Flights | adsb.lol (ODbL) | Action snapshot (no CORS) |
-| Bikes | Donkey Republic GBFS | Action snapshot (no CORS) |
 | CO₂ and spot price, DK2 | Energi Data Service | Action snapshot (no CORS) |
 | Basemap | © OpenStreetMap contributors, © CARTO | tiles |
 
-Everything on the map is real public data; nothing personal is published. The "for you" lines join each pin with the nearest live event and free bike.
+Everything on the map is real public data; nothing personal is published. The "for you" lines join each pin with the nearest live event or demonstration.
 
 ## Run locally
 

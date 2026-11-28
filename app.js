@@ -1,7 +1,7 @@
 /* Copenhagen Radar: a live map of the city.
  * Every source below is public and keyless. Browser-callable sources are
- * fetched live; flights and bikes come from snapshots written by a GitHub
- * Action (data/*.json) because those APIs do not send CORS headers.
+ * fetched live; flights come from a snapshot written by a GitHub
+ * Action (data/*.json) because that API does not send CORS headers.
  * Code does the joins and arithmetic; nothing is invented. */
 "use strict";
 
@@ -65,7 +65,7 @@ const S = {
   air: null, // grid of air-quality points
   radarFrames: [], radarHost: "",
   stations: [], waterTemps: [], marine: null,
-  baths: [], events: [], notices: [], flights: null, bikes: null,
+  baths: [], events: [], notices: [], flights: null,
   co2: null, prices: [], co2prog: [], lightning: [],
   timeIndex: 0, steps: [],
 };
@@ -85,9 +85,7 @@ const LAYERS = [
   { id: "water", label: "Water", color: "#1f6fd1", on: true },
   { id: "weather", label: "Stations", color: "#e8eef3", on: true },
   { id: "flights", label: "Flights", color: "#ff9f6b", on: true },
-  { id: "bikes", label: "Bikes", color: "#7ee081", on: false },
   { id: "roadworks", label: "Roadworks", color: "#ff6b5a", on: false },
-  { id: "chargers", label: "EV chargers", color: "#5aa9ff", on: false },
   { id: "toilets", label: "Toilets", color: "#b9c4cf", on: false },
   { id: "discover", label: "Discover", color: "#cdb8ff", on: false },
   { id: "lens", label: "◎ Lens", color: "#ffffff", on: false },
@@ -136,10 +134,6 @@ function forYou(lngLat, coords, selfName) {
     ...S.notices.filter((n) => n.haendelsestype !== "Vejarbejde").map((n) => ({ key: n.haendelsestype + "|" + n.starttidspunkt + "|" + n.stedfaestelse, name: n.haendelsestype === "Demonstration" ? "Demonstration" : "Street event", ll: centroid(n.geom), when: ` ${fmtDay(new Date(n.starttidspunkt))} ${fmtTime(new Date(n.starttidspunkt))}` })),
   ].filter((h) => h.ll && h.key !== selfName).map((h) => ({ ...h, d: d(h.ll) })).sort((a, b) => a.d - b.d);
   if (happenings[0] && happenings[0].d <= 0.8) lines.push(`${esc(happenings[0].name)}${esc(happenings[0].when)} is ${Math.round(happenings[0].d * 1000)} m away`);
-  if (S.bikes) {
-    const bike = S.bikes.stations.map((s) => ({ ...s, d: d([s.lon, s.lat]) })).sort((a, b) => a.d - b.d)[0];
-    if (bike && bike.d <= 0.5) lines.push(`${bike.bikes} bike${bike.bikes > 1 ? "s" : ""} free ${Math.round(bike.d * 1000)} m away`);
-  }
   return lines.length ? `<div class="for-you">✦ ${lines.join(" · ")}.</div>` : "";
 }
 
@@ -338,13 +332,6 @@ async function loadFlights() {
   popupOnClick("flights", (p) => `<div class="popup-title">✈ ${esc(p.flight || p.reg || p.hex)}</div><div class="popup-sub">${esc([p.type, p.reg].filter(Boolean).join(" · "))}</div>
     <div style="margin-top:6px">${esc(p.altTxt)}${p.gs != null && p.gs !== "null" ? ` · ${Math.round(p.gs)} kt` : ""}${p.track != null && p.track !== "null" ? ` · heading ${Math.round(p.track)}°` : ""}</div>${srcLine("adsb.lol (ODbL) snapshot " + fmtTime(new Date(d.fetched)))}`);
 }
-async function loadBikes() {
-  const d = await loadSnapshot("bikes", "Bikes", "Donkey Republic GBFS, via GitHub Action");
-  if (!d) return;
-  setGeo("bikes", fc(d.stations.map((s) => pointF(s.lon, s.lat, s))));
-  addGL("bikes", { id: "bikes", type: "circle", source: "bikes", paint: { "circle-color": "#7ee081", "circle-opacity": 0.85, "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 1.5, 15, ["+", 3, ["min", ["get", "bikes"], 8]]], "circle-stroke-color": "#0b1117", "circle-stroke-width": 0.5 } });
-  popupOnClick("bikes", (p) => `<div class="popup-title">🚲 ${esc(p.name)}</div><div style="margin-top:4px">${p.bikes} bike${p.bikes == 1 ? "" : "s"} available</div>${srcLine("Donkey Republic GBFS snapshot " + fmtTime(new Date(d.fetched)))}`);
-}
 
 async function loadEnergy() {
   const d = await loadSnapshot("energy", "Electricity", "Energi Data Service DK2, via GitHub Action");
@@ -366,16 +353,6 @@ async function loadLightning() {
 }
 
 const LAZY = {
-  chargers: once(async () => {
-    source("chargers", "EV chargers", "kk.dk, municipal chargers in operation");
-    try {
-      const d = await getJSON(`${KK}&typeName=k101:elbil_ladestander_i_drift&propertyName=vejnavn,husnr,ladestandertype,antal_udtag,operatoer,wkb_geometry`);
-      setGeo("chargers", d);
-      addGL("chargers", { id: "chargers", type: "circle", source: "chargers", paint: { "circle-color": "#5aa9ff", "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 1.5, 16, 6], "circle-stroke-color": "#0b1117", "circle-stroke-width": 0.5 } });
-      popupOnClick("chargers", (p) => `<div class="popup-title">⚡ ${esc(p.vejnavn)} ${esc(p.husnr)}</div><div class="popup-sub">${esc(p.operatoer)}</div><div style="margin-top:4px">${esc(p.ladestandertype)} · ${esc(p.antal_udtag)} outlets</div>${greenLine()}${srcLine("Københavns Kommune · Energi Data Service")}`);
-      ok("chargers", `${d.features.length} chargers`);
-    } catch (e) { fail("chargers", e); }
-  }),
   toilets: once(async () => {
     source("toilets", "Public toilets", "kk.dk toiletafdelinger");
     try {
@@ -405,14 +382,6 @@ function weatherAt(t) {
   const h = S.weather?.hourly; if (!h) return null;
   let k = h.time.findIndex((x) => x > t) - 1; if (k < 0) k = 0;
   return { temp: h.temperature_2m[k], precip: h.precipitation[k], prob: h.precipitation_probability?.[k], wind: h.wind_speed_10m[k], code: h.weather_code[k], t: h.time[k] };
-}
-function greenLine() {
-  if (!S.co2prog.length) return "";
-  const nowT = Date.now();
-  const upcoming = S.co2prog.filter((r) => new Date(r.Minutes5UTC + "Z") > nowT).slice(0, 12 * 12);
-  if (!upcoming.length) return "";
-  const best = upcoming.reduce((a, b) => (b.CO2Emission < a.CO2Emission ? b : a));
-  return `<div class="for-you">✦ Greenest charging in the next 12 h: ${fmtTime(new Date(best.Minutes5UTC + "Z"))} (${Math.round(best.CO2Emission)} g CO₂/kWh vs ${Math.round(S.co2.CO2Emission)} now).</div>`;
 }
 
 /* ---------- header line ---------- */
@@ -539,13 +508,11 @@ function lensShowRadar(idx) {
 function lensSetData(id, data) { const s = lensMap?.getSource(id); if (s) s.setData(data); }
 
 /* ---------- Ask the city: answers computed in the browser from the live layers ---------- */
-const NORREPORT = [12.5716, 55.6833];
 const QUESTIONS = [
   { q: "Dry window for a run?", run: askRun },
   { q: "What's on in the city?", run: askHappening },
   { q: "Winter dip today?", run: askDip },
   { q: "Cleanest air right now?", run: askAir },
-  { q: "Bike near Nørreport?", run: askBike },
   { q: "Greenest time to charge?", run: askCharge },
   { q: "What's flying overhead?", run: askFlights },
 ];
@@ -623,22 +590,8 @@ async function askAir() {
     evidence: ["Open-Meteo Air Quality (CAMS)", "36 grid points"],
   };
 }
-async function askBike() {
-  ensure(S.bikes, "The bike snapshot is unavailable.");
-  showLayer("bikes");
-  const near = S.bikes.stations.map((s) => ({ ...s, d: distKm(NORREPORT, [s.lon, s.lat]) })).sort((a, b) => a.d - b.d).slice(0, 3);
-  setGeo("route", fc(near.map((s) => ({ type: "Feature", geometry: { type: "LineString", coordinates: [NORREPORT, [s.lon, s.lat]] }, properties: {} }))));
-  addGL("bikes", { id: "route", type: "line", source: "route", paint: { "line-color": "#7ee081", "line-width": 2, "line-dasharray": [1, 1.5] } });
-  map.flyTo({ center: NORREPORT, zoom: 15.5 });
-  return {
-    headline: `<em>${Math.round(near[0].d * 1000)} m</em> to ${near[0].bikes} bike${near[0].bikes > 1 ? "s" : ""} at ${esc(near[0].name)}`,
-    body: `<ol>${near.map((s) => `<li>${esc(s.name)}: ${s.bikes} bikes, ${Math.round(s.d * 1000)} m (≈${Math.max(1, Math.round(s.d * 1000 / 80))} min walk)</li>`).join("")}</ol>`,
-    evidence: [`Donkey Republic snapshot ${ago(new Date(S.bikes.fetched))}`],
-  };
-}
 async function askCharge() {
   ensure(S.co2prog.length, "The electricity source is unavailable.");
-  showLayer("chargers");
   const nowT = Date.now(), up = S.co2prog.filter((r) => new Date(r.Minutes5UTC + "Z") > nowT).slice(0, 144);
   const best = up.reduce((a, b) => (b.CO2Emission < a.CO2Emission ? b : a));
   const bt = new Date(best.Minutes5UTC + "Z");
@@ -649,8 +602,8 @@ async function askCharge() {
     headline: `Charge at <em>${fmtTime(bt)}</em>: ${Math.round(best.CO2Emission)} g CO₂/kWh`,
     body: `<ol><li>Now: ${Math.round(S.co2.CO2Emission)} g CO₂/kWh${pNow ? `, spot ${(pNow.DayAheadPriceDKK / 1000).toFixed(2)} kr/kWh` : ""}.</li>
       <li>At ${fmtTime(bt)}: ${Math.round((1 - best.CO2Emission / S.co2.CO2Emission) * 100)}% less CO₂${pBest ? `, spot ${(pBest.DayAheadPriceDKK / 1000).toFixed(2)} kr/kWh` : ""}.</li>
-      <li>Municipal chargers are now on the map (blue).</li></ol>`,
-    evidence: ["Energi Data Service CO2EmisProg", "DayAheadPrices DK2", "kk.dk chargers"],
+      </ol>`,
+    evidence: ["Energi Data Service CO2EmisProg", "DayAheadPrices DK2"],
   };
 }
 async function askFlights() {
@@ -684,7 +637,7 @@ map.on("load", async () => {
   // Water first (plans and baths use it), weather alongside.
   await Promise.all([loadRadar(), loadWeather(), loadAir(), loadStations(), loadWater(), loadEnergy(), loadLightning()]);
   buildSteps();
-  await Promise.all([loadHappening(), loadFlights(), loadBikes()]);
+  await Promise.all([loadHappening(), loadFlights()]);
   renderNow();
   // Refresh live layers every 5 minutes while the page is open.
   setInterval(() => { loadStations(); loadFlights(); loadEnergy(); }, 5 * 60000);

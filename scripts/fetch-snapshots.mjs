@@ -32,29 +32,6 @@ async function flights() {
   return { source: "adsb.lol (ODbL)", fetched: new Date().toISOString(), count: aircraft.length, aircraft };
 }
 
-async function bikes() {
-  const base = "https://stables.donkey.bike/api/public/gbfs/2/donkey_copenhagen/en/";
-  const [info, status] = await Promise.all([
-    getJson(base + "station_information.json"),
-    getJson(base + "station_status.json"),
-  ]);
-  const byId = new Map(status.data.stations.map((s) => [s.station_id, s]));
-  const stations = info.data.stations
-    .filter((s) => s.lat > BBOX.s && s.lat < BBOX.n && s.lon > BBOX.w && s.lon < BBOX.e)
-    .map((s) => {
-      const st = byId.get(s.station_id) || {};
-      return {
-        id: s.station_id,
-        name: s.name,
-        lat: +s.lat.toFixed(5),
-        lon: +s.lon.toFixed(5),
-        bikes: st.num_bikes_available ?? 0,
-      };
-    })
-    .filter((s) => s.bikes > 0);
-  return { source: "Donkey Republic GBFS", fetched: new Date().toISOString(), count: stations.length, stations };
-}
-
 async function energy() {
   const f = encodeURIComponent('{"PriceArea":["DK2"]}');
   const start = new Date().toISOString().slice(0, 13) + ":00";
@@ -94,7 +71,7 @@ async function air() {
 
 await mkdir(OUT, { recursive: true });
 let failed = 0;
-const jobs = [["flights", flights], ["bikes", bikes], ["energy", energy], ["weather", weather], ["marine", marine], ["air", air]];
+const jobs = [["flights", flights], ["energy", energy], ["weather", weather], ["marine", marine], ["air", air]];
 for (const [name, fn] of jobs) {
   try {
     const data = await fn();
