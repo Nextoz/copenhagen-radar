@@ -108,6 +108,7 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
 }
 .maplibregl-popup-tip { border-top-color: #111a23 !important; border-bottom-color: #111a23 !important; }
 .maplibregl-popup-close-button { color: var(--muted); font-size: 16px; padding: 2px 6px; }
+.cam-img { display: block; max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; background: #000; }
 .popup-title { font-weight: 650; margin-bottom: 2px; }
 .popup-sub { color: var(--muted); font-size: 12px; }
 .for-you { margin-top: 8px; color: var(--amber); font-size: 12.5px; }

@@ -73,7 +73,7 @@ const S = {
 /* ---------- map ---------- */
 const map = new maplibregl.Map({
   container: "map", style: STYLE, center: CPH, zoom: 12.3, minZoom: 9, maxZoom: 18,
-  attributionControl: { compact: true },
+  attributionControl: { compact: true, customAttribution: 'Webcams <a href="https://www.windy.com/webcams" target="_blank" rel="noopener">Windy.com</a> · Road cameras Trafikverket' },
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
 map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), "bottom-right");
@@ -85,6 +85,7 @@ const LAYERS = [
   { id: "water", label: "Water", color: "#1f6fd1", on: true },
   { id: "weather", label: "Stations", color: "#e8eef3", on: true },
   { id: "flights", label: "Flights", color: "#ff9f6b", on: true },
+  { id: "cameras", label: "Cameras", color: "#ff5fa2", on: true },
   { id: "roadworks", label: "Roadworks", color: "#ff6b5a", on: false },
   { id: "toilets", label: "Toilets", color: "#b9c4cf", on: false },
   { id: "discover", label: "Discover", color: "#cdb8ff", on: false },
@@ -145,9 +146,9 @@ async function loadWeather() {
     S.weather = await getJSON(u);
     ok("weather", `${S.weather.current.temperature_2m}°C now`);
   } catch (e) {
-    try { // Open-Meteo rate-limits per IP; fall back to the Action's copy.
-      S.weather = await getJSON(`data/weather.json?t=${Math.floor(Date.now() / 60000)}`);
-      ok("weather", `snapshot ${ago(new Date(S.weather.fetched))} (live call: ${e.message})`, new Date(S.weather.fetched));
+    try { // Open-Meteo rate-limits per IP: try the cached server copy, then the snapshot.
+      S.weather = await fallbackJSON("meteo?kind=weather", "weather");
+      ok("weather", `cached copy ${ago(new Date(S.weather.fetched))} (live call: ${e.message})`, new Date(S.weather.fetched));
     } catch { fail("weather", e); }
   }
 }
@@ -159,7 +160,7 @@ async function loadAir() {
     const lat = AIR_GRID.map((p) => p[1].toFixed(3)).join(","), lon = AIR_GRID.map((p) => p[0].toFixed(3)).join(",");
     let d;
     try { d = await getJSON(`https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&hourly=european_aqi,pm2_5,nitrogen_dioxide&forecast_days=2&past_days=1&timeformat=unixtime&timezone=GMT`); }
-    catch { d = (await getJSON(`data/air.json?t=${Math.floor(Date.now() / 60000)}`)).points; } // rate-limited: use the Action's copy
+    catch { d = (await fallbackJSON("meteo?kind=air", "air")).points; } // rate-limited: cached server copy, then snapshot
     S.air = (Array.isArray(d) ? d : [d]).map((r, i) => ({ lon: AIR_GRID[i][0], lat: AIR_GRID[i][1], h: r.hourly }));
     drawAir();
     const now = airAt(Date.now() / 1000);
@@ -242,7 +243,7 @@ async function loadWater() {
   } else fail("seatemp", ocean.reason);
   if (marine.status === "fulfilled") { S.marine = marine.value.current; ok("marine", `waves ${S.marine.wave_height} m`); }
   else {
-    try { const m = await getJSON(`data/marine.json?t=${Math.floor(Date.now() / 60000)}`); S.marine = m.current; ok("marine", `waves ${S.marine.wave_height} m · snapshot ${ago(new Date(m.fetched))}`, new Date(m.fetched)); }
+    try { const m = await fallbackJSON("meteo?kind=marine", "marine"); S.marine = m.current; ok("marine", `waves ${S.marine.wave_height} m · snapshot ${ago(new Date(m.fetched))}`, new Date(m.fetched)); }
     catch { fail("marine", marine.reason); }
   }
   if (baths.status === "fulfilled") {
@@ -317,27 +318,75 @@ async function loadHappening() {
   } else fail("notices", tm.reason);
 }
 
-async function loadSnapshot(name, label, detail) {
-  source(name, label, detail);
+// Server endpoints (Cloudflare Pages Functions) first, committed snapshots second,
+// so the same files also run on a plain static host.
+async function fallbackJSON(apiPath, snapshot) {
+  try { return await getJSON(`api/${apiPath}`); }
+  catch { return await getJSON(`data/${snapshot}.json?t=${Math.floor(Date.now() / 60000)}`); }
+}
+async function loadLive(name, label, detail) {
+  if (!SOURCES[name]) source(name, label, detail);
   try {
-    const d = await getJSON(`data/${name}.json?t=${Math.floor(Date.now() / 60000)}`);
-    S[name] = d; ok(name, `${d.count} · snapshot ${ago(new Date(d.fetched))}`, new Date(d.fetched)); return d;
+    let d, live = true;
+    try { d = await getJSON(`api/${name}`); } catch { live = false; d = await getJSON(`data/${name}.json?t=${Math.floor(Date.now() / 60000)}`); }
+    S[name] = d; ok(name, `${d.count} · ${live ? "live" : "snapshot " + ago(new Date(d.fetched))}`, new Date(d.fetched)); return d;
   } catch (e) { fail(name, e); }
 }
 async function loadFlights() {
-  const d = await loadSnapshot("flights", "Flights", "adsb.lol ADS-B, via GitHub Action");
+  const d = await loadLive("flights", "Flights", "adsb.lol ADS-B");
   if (!d) return;
   setGeo("flights", fc(d.aircraft.map((a) => pointF(a.lon, a.lat, { ...a, altTxt: a.alt === "ground" ? "on ground" : `${a.alt} ft`, rot: a.track ?? 0 }))));
   addGL("flights", { id: "flights", type: "symbol", source: "flights", layout: { "icon-image": "plane", "icon-size": ["interpolate", ["linear"], ["zoom"], 9, 0.55, 14, 0.9], "icon-rotate": ["get", "rot"], "icon-rotation-alignment": "map", "icon-allow-overlap": true } });
-  popupOnClick("flights", (p) => `<div class="popup-title">✈ ${esc(p.flight || p.reg || p.hex)}</div><div class="popup-sub">${esc([p.type, p.reg].filter(Boolean).join(" · "))}</div>
-    <div style="margin-top:6px">${esc(p.altTxt)}${p.gs != null && p.gs !== "null" ? ` · ${Math.round(p.gs)} kt` : ""}${p.track != null && p.track !== "null" ? ` · heading ${Math.round(p.track)}°` : ""}</div>${srcLine("adsb.lol (ODbL) snapshot " + fmtTime(new Date(d.fetched)))}`);
+  if (!loadFlights.wired) { loadFlights.wired = true; popupOnClick("flights", (p) => `<div class="popup-title">✈ ${esc(p.flight || p.reg || p.hex)}</div><div class="popup-sub">${esc([p.type, p.reg].filter(Boolean).join(" · "))}</div>
+    <div style="margin-top:6px">${esc(p.altTxt)}${p.gs != null && p.gs !== "null" ? ` · ${Math.round(p.gs)} kt` : ""}${p.track != null && p.track !== "null" ? ` · heading ${Math.round(p.track)}°` : ""}</div>${srcLine("adsb.lol (ODbL) · " + fmtTime(new Date(S.flights.fetched)))}`); }
 }
 
 async function loadEnergy() {
-  const d = await loadSnapshot("energy", "Electricity", "Energi Data Service DK2, via GitHub Action");
+  const d = await loadLive("energy", "Electricity", "Energi Data Service DK2");
   if (!d) return;
   S.co2 = d.co2; S.prices = d.prices; S.co2prog = d.co2prog;
-  SOURCES.energy.note = `${Math.round(S.co2.CO2Emission)} g CO₂/kWh · snapshot ${ago(new Date(d.fetched))}`; renderSources();
+  SOURCES.energy.note = `${Math.round(S.co2.CO2Emission)} g CO₂/kWh · ${d.live ? "live" : "snapshot " + ago(new Date(d.fetched))}`; renderSources();
+}
+
+/* Cameras: public webcams (Windy) and official road cameras (Trafikverket).
+ * Both need keys, so they come only from the server endpoints. */
+S.cameras = [];
+async function loadCameras() {
+  source("webcams", "Webcams", "Windy Webcams, public webcams");
+  source("roadcams", "Road cameras", "Trafikverket, Øresund side");
+  const [w, t] = await Promise.allSettled([getJSON("api/webcams"), getJSON("api/trafikcams")]);
+  const why = (r) => {
+    const m = String(r.reason?.message || r.reason);
+    if (/HTTP 503/.test(m)) return "API key not set in Cloudflare yet";
+    if (/HTTP 404|Unexpected token|JSON/.test(m)) return "only on the Cloudflare version";
+    return m;
+  };
+  const cams = [];
+  if (w.status === "fulfilled" && !w.value.error) {
+    w.value.webcams.forEach((c) => cams.push({ ...c, src: "windy" }));
+    ok("webcams", `${w.value.webcams.length} webcams`, new Date(w.value.fetched));
+  } else fail("webcams", w.status === "fulfilled" ? w.value.error : why(w));
+  if (t.status === "fulfilled" && !t.value.error) {
+    t.value.cameras.forEach((c) => cams.push({ ...c, src: "trafikverket" }));
+    ok("roadcams", `${t.value.cameras.length} road cameras`, new Date(t.value.fetched));
+  } else fail("roadcams", t.status === "fulfilled" ? t.value.error : why(t));
+  S.cameras = cams;
+  setGeo("cameras", fc(cams.map((c) => pointF(c.lon, c.lat, c))));
+  addGL("cameras", { id: "cameras", type: "symbol", source: "cameras", layout: { "icon-image": "camera", "icon-size": ["interpolate", ["linear"], ["zoom"], 9, 0.5, 14, 0.85], "icon-allow-overlap": true } });
+  if (!loadCameras.wired) { loadCameras.wired = true; popupOnClick("cameras", (p) => cameraPopup(p)); }
+}
+function cameraPopup(p) {
+  const when = p.updated && p.updated !== "null" ? fmtTime(new Date(p.updated)) : "";
+  const credit = p.src === "windy"
+    ? `Webcam via <a style="color:#ff9fc8" target="_blank" rel="noopener" href="${esc(p.detail || "https://www.windy.com/webcams")}">Windy.com</a>`
+    : "Trafikverket road camera";
+  return `<img class="cam-img" src="${esc(p.image)}" alt="Live view: ${esc(p.title)}" loading="lazy">
+    <div class="popup-title">📷 ${esc(p.title)}</div>${p.city ? `<div class="popup-sub">${esc(p.city)}</div>` : ""}
+    ${forYou([+p.lon, +p.lat])}<div class="popup-src">${credit}${when ? " · image " + when : ""}</div>`;
+}
+function openCamera(c) {
+  map.flyTo({ center: [c.lon, c.lat], zoom: 14 });
+  new maplibregl.Popup({ offset: 10, maxWidth: "320px" }).setLngLat([c.lon, c.lat]).setHTML(cameraPopup(c)).addTo(map);
 }
 
 async function loadLightning() {
@@ -515,6 +564,7 @@ const QUESTIONS = [
   { q: "Cleanest air right now?", run: askAir },
   { q: "Greenest time to charge?", run: askCharge },
   { q: "What's flying overhead?", run: askFlights },
+  { q: "Show me a live camera", run: askNearestCam },
 ];
 function renderAsk() {
   $("ask-options").innerHTML = QUESTIONS.map((x, i) => `<button data-i="${i}">${esc(x.q)}</button>`).join("");
@@ -606,6 +656,19 @@ async function askCharge() {
     evidence: ["Energi Data Service CO2EmisProg", "DayAheadPrices DK2"],
   };
 }
+async function askNearestCam() {
+  ensure(S.cameras.length, "No cameras loaded (they need the Cloudflare version).");
+  const here = map.getCenter().toArray();
+  const ranked = S.cameras.map((c) => ({ ...c, d: distKm(here, [c.lon, c.lat]) })).sort((a, b) => a.d - b.d);
+  const c = ranked[0];
+  showLayer("cameras"); openCamera(c);
+  return {
+    headline: `Live view: <em>${esc(c.title)}</em>`,
+    body: `<ol><li>Nearest public camera to the middle of the map, ${c.d.toFixed(1)} km away. Pan the map and ask again.</li>
+      <li>${S.cameras.length} public cameras on the map; tap any pink pin for its live image.</li></ol>`,
+    evidence: [c.src === "windy" ? "Windy Webcams" : "Trafikverket", c.updated ? "image " + fmtTime(new Date(c.updated)) : "live"],
+  };
+}
 async function askFlights() {
   ensure(S.flights, "The flight snapshot is unavailable.");
   showLayer("flights");
@@ -623,6 +686,13 @@ async function askFlights() {
 
 /* ---------- boot ---------- */
 function firstSymbol() { return map.getStyle().layers.find((l) => l.type === "symbol")?.id; }
+function cameraIcon() {
+  const s = 44, c = document.createElement("canvas"); c.width = c.height = s; const g = c.getContext("2d");
+  g.fillStyle = "#ff5fa2"; g.strokeStyle = "#0b1117"; g.lineWidth = 2.5;
+  g.beginPath(); g.arc(s / 2, s / 2, 19, 0, Math.PI * 2); g.fill(); g.stroke();
+  g.fillStyle = "#fff"; g.fillRect(11, 16, 17, 13); g.beginPath(); g.moveTo(28, 20); g.lineTo(34, 16); g.lineTo(34, 29); g.lineTo(28, 25); g.closePath(); g.fill();
+  return g.getImageData(0, 0, s, s);
+}
 function planeIcon() {
   const s = 48, c = document.createElement("canvas"); c.width = c.height = s; const g = c.getContext("2d");
   g.translate(s / 2, s / 2); g.fillStyle = "#ff9f6b"; g.strokeStyle = "#0b1117"; g.lineWidth = 2;
@@ -634,13 +704,16 @@ function planeIcon() {
 renderChips(); renderAsk();
 map.on("load", async () => {
   map.addImage("plane", planeIcon(), { pixelRatio: 2 });
+  map.addImage("camera", cameraIcon(), { pixelRatio: 2 });
   // Water first (plans and baths use it), weather alongside.
   await Promise.all([loadRadar(), loadWeather(), loadAir(), loadStations(), loadWater(), loadEnergy(), loadLightning()]);
   buildSteps();
-  await Promise.all([loadHappening(), loadFlights()]);
+  await Promise.all([loadHappening(), loadFlights(), loadCameras()]);
   renderNow();
   // Refresh live layers every 5 minutes while the page is open.
-  setInterval(() => { loadStations(); loadFlights(); loadEnergy(); }, 5 * 60000);
+  setInterval(() => { loadStations(); loadEnergy(); loadCameras(); }, 5 * 60000);
+  // Live flights move: refresh every 20 s.
+  setInterval(loadFlights, 20000); // tries the live endpoint first every time
 });
 
 $("sources-btn").addEventListener("click", () => ($("sources").hidden = !$("sources").hidden));

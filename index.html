@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Copenhagen Radar</title>
-  <meta name="description" content="A live, dark map of Copenhagen: rain radar, air, harbour water, flights and weather stations on one map, with questions answered from the data.">
+  <meta name="description" content="A live, dark map of Copenhagen: rain radar, air, harbour water, flights, public cameras and weather stations on one map, with questions answered from the data.">
   <meta name="theme-color" content="#0b1117">
   <link rel="stylesheet" href="vendor/maplibre-gl.css">
   <link rel="stylesheet" href="style.css">
@@ -47,7 +47,7 @@
       <button class="icon-btn" id="sources-close" aria-label="Close">✕</button>
     </div>
     <ul id="sources-list"></ul>
-    <p class="fine">Everything runs in your browser. Flights are a snapshot refreshed by a GitHub Action, because that feed doesn't allow direct browser calls.</p>
+    <p class="fine">Most sources are called straight from your browser. Flights, electricity and the cameras go through small Cloudflare functions, which hold the camera keys and add the browser access those feeds lack.</p>
   </aside>
 
   <script src="vendor/maplibre-gl.js"></script>

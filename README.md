@@ -6,7 +6,7 @@ A live, dark map of Copenhagen. Rain radar, air quality, harbour water, city eve
 - **Ask the city:** six questions answered in the browser by joining the live layers (dry run window, what's on, winter dip, cleanest air, greenest time to charge, what's flying). Every answer lists its sources.
 - **The lens:** drag a circle over the city to reveal a hidden layer: NO₂, rain or temperature.
 
-No keys, no backend. Static files on GitHub Pages; a scheduled GitHub Action snapshots the few feeds that browsers can't call directly.
+Static site plus a few small Cloudflare Pages Functions in `functions/api/`. The functions hold the camera API keys and add browser access (CORS) to feeds that lack it, so flights and electricity are live. Without the functions (e.g. on GitHub Pages) the page falls back to the snapshots in `data/`, refreshed by a scheduled GitHub Action.
 
 ## Data sources
 
@@ -19,8 +19,10 @@ No keys, no backend. Static files on GitHub Pages; a scheduled GitHub Action sna
 | Weather stations, lightning, harbour water temperature | DMI Open Data | live |
 | Events on public space, demonstrations, roadworks, harbour baths, toilets | Københavns Kommune WFS (wfs-kbhkort.kk.dk) | live |
 | Discover | Wikipedia geosearch | live |
-| Flights | adsb.lol (ODbL) | Action snapshot (no CORS) |
-| CO₂ and spot price, DK2 | Energi Data Service | Action snapshot (no CORS) |
+| Flights | adsb.lol (ODbL) | `/api/flights`, live every 20 s; snapshot fallback |
+| CO₂ and spot price, DK2 | Energi Data Service | `/api/energy`, live; snapshot fallback |
+| Public webcams (~78 within 80 km) | Windy Webcams API v3 | `/api/webcams`, needs `WINDY_API_KEY` |
+| Road cameras, Øresund side | Trafikverket | `/api/trafikcams`, needs `TRAFIKVERKET_API_KEY` |
 | Basemap | © OpenStreetMap contributors, © CARTO | tiles |
 
 Everything on the map is real public data; nothing personal is published. The "for you" lines join each pin with the nearest live event or demonstration.
@@ -37,8 +39,14 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000. Open-Meteo rate-limits per IP, so after many reloads the forecast and air layers fall back to the snapshots.
 
-## Deploy
+## Deploy (Cloudflare Pages)
 
-Push to a public GitHub repo, set **Settings → Pages → Source: GitHub Actions**, and the workflow in `.github/workflows/pages.yml` deploys and refreshes snapshots every ~10 minutes.
+1. Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → this repo, branch `main`.
+2. Build settings: framework preset **None**, build command empty, build output directory `/`.
+3. Settings → Variables and Secrets → add **secrets** `WINDY_API_KEY` and (optionally) `TRAFIKVERKET_API_KEY`, then redeploy.
+
+Local run with the functions: put the keys in `.dev.vars` (git-ignored) and run `npx wrangler pages dev .`.
+
+The GitHub Pages workflow in `.github/workflows/pages.yml` still deploys a static mirror without cameras.
 
 MapLibre GL JS 4.7.1 is vendored in `vendor/` (BSD-3-Clause).
