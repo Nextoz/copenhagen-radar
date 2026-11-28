@@ -77,7 +77,13 @@ h1 .radar { color: var(--amber); }
 .time-note { color: var(--muted); font-size: 12.5px; flex: 1; }
 .play { border: 0; background: var(--amber); color: #0b1117; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-size: 12px; }
 input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber); }
-.ticks { display: flex; justify-content: space-between; color: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.ticks { position: relative; height: 14px; color: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
+.ticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+/* Busy bar: scout picks + demonstrations on at each slider step */
+.busy { display: flex; align-items: flex-end; gap: 1px; height: 20px; margin: 10px 8px -8px; }
+.busy i { flex: 1; min-width: 1px; background: rgba(126, 231, 168, 0.4); border-radius: 1px 1px 0 0; }
+.busy i.demo { box-shadow: inset 0 2px 0 #ff6b5a; }
+.busy i.cur { background: #7ee7a8; }
 
 /* Sources panel */
 .sources { right: 16px; bottom: 16px; width: min(380px, calc(100vw - 32px)); padding: 14px 16px; z-index: 8; max-height: 70vh; overflow: auto; }

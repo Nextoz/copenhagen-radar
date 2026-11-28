@@ -110,7 +110,7 @@ $("chips").addEventListener("click", (e) => {
 function applyVisibility(id) {
   if (id === "lens") return toggleLens(layerOn.lens);
   (glLayers[id] || []).forEach((lid) => map.getLayer(lid) && map.setLayoutProperty(lid, "visibility", layerOn[id] ? "visible" : "none"));
-  (htmlMarkers[id] || []).forEach((m) => (m.getElement().style.display = layerOn[id] ? "" : "none"));
+  (htmlMarkers[id] || []).forEach((m) => (m.getElement().style.display = layerOn[id] && markerInTime(m) ? "" : "none"));
 }
 function setGeo(srcId, data) { const s = map.getSource(srcId); if (s) s.setData(data); else map.addSource(srcId, { type: "geojson", data }); }
 function addGL(group, layer, before) { if (!map.getLayer(layer.id)) map.addLayer({ ...layer, layout: { ...(layer.layout || {}), visibility: layerOn[group] ? "visible" : "none" } }, before); (glLayers[group] ||= []).includes(layer.id) || glLayers[group].push(layer.id); }
@@ -146,7 +146,7 @@ function forYou(lngLat, coords, selfName) {
 async function loadWeather() {
   source("weather", "Forecast", "Open-Meteo (DMI HARMONIE + ECMWF)");
   try {
-    const u = `https://api.open-meteo.com/v1/forecast?latitude=${CPH[1]}&longitude=${CPH[0]}&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cloud_cover&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT`;
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${CPH[1]}&longitude=${CPH[0]}&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cloud_cover&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=7&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT`;
     S.weather = await getJSON(u);
     ok("weather", `${S.weather.current.temperature_2m}°C now`);
   } catch (e) {
@@ -171,14 +171,18 @@ async function loadAir() {
     ok("air", `AQI ${Math.min(...now.map((p) => p.aqi))}–${Math.max(...now.map((p) => p.aqi))}`);
   } catch (e) { fail("air", e); }
 }
+/* Index of the hour containing t; clamps to the last hour past the end (findIndex returns -1 there). */
+function hourIndex(times, t) { const i = times.findIndex((x) => x > t); return i === -1 ? times.length - 1 : Math.max(0, i - 1); }
+const airCovers = (t) => Boolean(S.air?.[0]?.h.time.length) && t <= S.air[0].h.time.at(-1) + 3600;
 function airAt(t) {
   return S.air.map((p) => {
-    let k = p.h.time.findIndex((x) => x > t) - 1; if (k < 0) k = 0;
+    const k = hourIndex(p.h.time, t);
     return { lon: p.lon, lat: p.lat, aqi: p.h.european_aqi[k] ?? 0, pm25: p.h.pm2_5[k], no2: p.h.nitrogen_dioxide[k] };
   });
 }
 function drawAir(t = currentT()) {
   if (!S.air) return;
+  if (!airCovers(t)) { setGeo("air", fc([])); return; } // the air forecast runs 2 days; show nothing rather than a stale value
   const data = fc(airAt(t).map((p) => pointF(p.lon, p.lat, p)));
   setGeo("air", data);
   const color = ["interpolate", ["linear"], ["get", "aqi"], 0, "#2bd4a4", 20, "#4fd1b5", 40, "#f2d33d", 60, "#f2913d", 80, "#ff5a5a", 100, "#b04ad6"];
@@ -304,21 +308,23 @@ async function loadHappening() {
   if (tm.status === "fulfilled") {
     S.notices = tm.value.features.filter((f) => f.geometry).map((f) => ({ ...f.properties, geom: f.geometry }));
     const special = S.notices.filter((n) => n.haendelsestype !== "Vejarbejde");
-    const works = S.notices.filter((n) => n.haendelsestype === "Vejarbejde" && n.starttidspunkt <= now.toISOString());
-    setGeo("notices", fc(special.map((n) => ({ type: "Feature", geometry: n.geom, properties: { kind: n.haendelsestype } }))));
+    const works = S.notices.filter((n) => n.haendelsestype === "Vejarbejde"); // filtered by time in applyTimeFilter
+    setGeo("notices", fc(special.map((n) => ({ type: "Feature", geometry: n.geom, properties: { kind: n.haendelsestype, s: Date.parse(n.starttidspunkt), e: Date.parse(n.sluttidspunkt) } }))));
     addGL("happening", { id: "notice-lines", type: "line", source: "notices", paint: { "line-color": ["match", ["get", "kind"], "Demonstration", "#ff6b5a", "#f2b33d"], "line-width": 5, "line-opacity": 0.85, "line-dasharray": [1.5, 1] } }, firstSymbol());
     special.forEach((n) => {
       const c = centroid(n.geom), s = new Date(n.starttidspunkt), e = new Date(n.sluttidspunkt);
-      addMarker("happening", c, `${n.haendelsestype === "Demonstration" ? "📣" : "🎪"} ${fmtDay(s).split(" ")[0]} ${fmtTime(s)}`, "plan demo",
+      const m = addMarker("happening", c, `${n.haendelsestype === "Demonstration" ? "📣" : "🎪"} ${fmtDay(s).split(" ")[0]} ${fmtTime(s)}`, "plan demo",
         `<div class="popup-title">${esc(n.haendelsestype)}</div><div class="popup-sub">${esc(n.stedfaestelse)}</div>
          <div style="margin-top:6px">${fmtDay(s)} ${fmtTime(s)}–${fmtTime(e)} · ${esc(n.trafikalt_restriktion || "")}</div>
          ${n.yderligere_information ? `<div class="popup-sub" style="margin-top:4px">${esc(n.yderligere_information).slice(0, 220)}</div>` : ""}
          ${forYou(c, flatCoords(n.geom), n.haendelsestype + "|" + n.starttidspunkt + "|" + n.stedfaestelse)}${srcLine("Københavns Kommune · trafikmelding")}`);
+      m._s = s.getTime(); m._e = e.getTime();
     });
-    setGeo("works", fc(works.map((n) => ({ type: "Feature", geometry: n.geom, properties: { where: n.stedfaestelse, restr: n.trafikalt_restriktion, until: n.sluttidspunkt } }))));
+    setGeo("works", fc(works.map((n) => ({ type: "Feature", geometry: n.geom, properties: { where: n.stedfaestelse, restr: n.trafikalt_restriktion, until: n.sluttidspunkt, s: Date.parse(n.starttidspunkt), e: Date.parse(n.sluttidspunkt) } }))));
     addGL("roadworks", { id: "works", type: "line", source: "works", paint: { "line-color": "#ff6b5a", "line-width": ["interpolate", ["linear"], ["zoom"], 11, 2, 16, 7], "line-opacity": 0.8 } }, firstSymbol());
     popupOnClick("works", (p) => `<div class="popup-title">Roadworks</div><div class="popup-sub">${esc(p.where)}</div><div style="margin-top:6px">${esc(p.restr)} · until ${fmtDay(new Date(p.until))}</div>${srcLine("Københavns Kommune · trafikmelding")}`);
-    ok("notices", `${special.length} demos/events · ${works.length} roadworks`);
+    ok("notices", `${special.length} demos/events · ${works.filter((n) => n.starttidspunkt <= now.toISOString()).length} roadworks now, ${works.filter((n) => n.starttidspunkt > now.toISOString()).length} coming`);
+    applyTimeFilter();
   } else fail("notices", tm.reason);
 }
 
@@ -444,18 +450,23 @@ function picksPopup(g) {
   const more = g.length > 6 ? `<div class="popup-sub">+ ${g.length - 6} more at this place</div>` : "";
   return `<div class="picks-pop">${head}${g.slice(0, 6).map(pickItem).join("")}${more}</div>${srcLine("Event scouts · " + esc(g[0].source))}`;
 }
+/* Group the picks on at the selected time (all upcoming at "now") per place and draw them. */
+function drawPicks() {
+  const win = timeWindow(), today = dayKey(new Date()), groups = {};
+  S.picks.filter((e) => !win || onDuring(evStart(e), evEnd(e), win))
+    .forEach((e) => (groups[e.lat.toFixed(4) + "," + e.lon.toFixed(4)] ||= []).push(e));
+  S.pickGroups = Object.values(groups).map((g) => g.sort((a, b) => evStart(a) - evStart(b)));
+  setGeo("picks", fc(S.pickGroups.map((g, i) => pointF(g[0].lon, g[0].lat, {
+    g: i, n: g.length, pick: g.some((e) => e.pick) ? 1 : 0, today: g.some((e) => dayKey(evStart(e)) <= today) ? 1 : 0,
+    label: (g[0].pick ? "★ " : "") + g[0].title.slice(0, 42) + (g.length > 1 ? `  +${g.length - 1}` : ""),
+  }))));
+}
 async function loadPicks() {
   source("picks", "Event scouts", "Songkick, Meetup, Luma, IDA, KU, venues · AI estimates");
   try {
     const d = await getJSON(`data/scout-events.json?t=${Math.floor(Date.now() / 600000)}`);
-    const now = new Date(), today = dayKey(now), groups = {};
-    S.picks = d.events.filter((e) => evEnd(e) > now);
-    S.picks.forEach((e) => (groups[e.lat.toFixed(4) + "," + e.lon.toFixed(4)] ||= []).push(e));
-    S.pickGroups = Object.values(groups).map((g) => g.sort((a, b) => evStart(a) - evStart(b)));
-    setGeo("picks", fc(S.pickGroups.map((g, i) => pointF(g[0].lon, g[0].lat, {
-      g: i, n: g.length, pick: g.some((e) => e.pick) ? 1 : 0, today: g.some((e) => dayKey(evStart(e)) <= today) ? 1 : 0,
-      label: (g[0].pick ? "★ " : "") + g[0].title.slice(0, 42) + (g.length > 1 ? `  +${g.length - 1}` : ""),
-    }))));
+    S.picks = d.events.filter((e) => evEnd(e) > new Date());
+    drawPicks();
     addGL("picks", { id: "picks-dot", type: "circle", source: "picks", paint: {
       "circle-color": ["case", ["==", ["get", "pick"], 1], "#7ee7a8", "rgba(126,231,168,0.45)"],
       "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, ["+", 3, ["min", ["get", "n"], 5]], 15, ["+", 7, ["*", 1.4, ["min", ["get", "n"], 8]]]],
@@ -545,7 +556,7 @@ function once(fn) { let p; return () => (p ||= fn()); }
 
 function weatherAt(t) {
   const h = S.weather?.hourly; if (!h) return null;
-  let k = h.time.findIndex((x) => x > t) - 1; if (k < 0) k = 0;
+  const k = hourIndex(h.time, t);
   return { temp: h.temperature_2m[k], precip: h.precipitation[k], prob: h.precipitation_probability?.[k], wind: h.wind_speed_10m[k], code: h.weather_code[k], t: h.time[k] };
 }
 
@@ -561,7 +572,7 @@ function renderNow(t = currentT()) {
     const s = S.stations.map((s) => ({ ...s, d: distKm(CPH, [s.lon, s.lat]) })).sort((a, b) => a.d - b.d)[0];
     parts.push(`<b>${s.temp.toFixed(1)}°</b> at DMI ${esc(s.name)}`);
   }
-  if (S.air) { const a = airAt(t), avg = Math.round(a.reduce((s, p) => s + p.aqi, 0) / a.length); parts.push(`air ${avg <= 20 ? "good" : avg <= 40 ? "fair" : avg <= 60 ? "moderate" : "poor"} (AQI ${avg})`); }
+  if (S.air && airCovers(t)) { const a = airAt(t), avg = Math.round(a.reduce((s, p) => s + p.aqi, 0) / a.length); parts.push(`air ${avg <= 20 ? "good" : avg <= 40 ? "fair" : avg <= 60 ? "moderate" : "poor"} (AQI ${avg})`); }
   const w = S.waterTemps.find((w) => /Københavns Havn/.test(w.name)) || S.waterTemps[0];
   if (w) parts.push(`harbour ${w.temp.toFixed(1)}°`);
   if (S.co2) parts.push(`grid ${Math.round(S.co2.CO2Emission)} g CO₂/kWh`);
@@ -572,19 +583,66 @@ function renderNow(t = currentT()) {
   $("now-line").innerHTML = parts.join(" · ") || "Live data unavailable right now";
 }
 
-/* ---------- time slider: real radar frames (past) then hourly forecast ---------- */
+/* ---------- time slider: real radar frames (past), then hourly for 24 h, then 3-hourly to 7 days ----------
+ * Time mode: at "now" (any radar frame) every layer shows everything upcoming. Further right, events,
+ * demonstrations and roadworks show only what is on in a 3-hour window from the slider time; the
+ * busy bar above the slider counts scout picks and demonstrations per step. Live layers (flights,
+ * cameras, stations) always show now. */
+const WINDOW_S = 3 * 3600;
+const isNowStep = (st) => !st || st.radar !== null || st.now;
+function timeWindow() {
+  const st = S.steps[S.timeIndex];
+  return isNowStep(st) ? null : { from: st.t * 1000, to: (st.t + WINDOW_S) * 1000 };
+}
+const ms = (d) => (d instanceof Date ? d.getTime() : +d);
+function onDuring(s, e, win) { return ms(s) < win.to && ms(e) > win.from; }
+function markerInTime(m) {
+  if (m._s == null) return true;
+  const w = timeWindow();
+  return w ? onDuring(m._s, m._e, w) : m._e > Date.now();
+}
+function applyTimeFilter() {
+  const w = timeWindow(), at = w ? w.from : Date.now();
+  if (S.picks.length) drawPicks();
+  const day = dayKey(new Date(at));
+  const evF = w ? ["all", ["<=", ["get", "start"], day], ["any", ["==", ["get", "end"], ""], [">=", ["get", "end"], day]]] : null;
+  ["events-dot", "events-label"].forEach((id) => map.getLayer(id) && map.setFilter(id, evF));
+  if (map.getLayer("notice-lines")) map.setFilter("notice-lines", w ? ["all", ["<", ["get", "s"], w.to], [">", ["get", "e"], w.from]] : null);
+  if (map.getLayer("works")) map.setFilter("works", ["all", ["<", ["get", "s"], w ? w.to : at + 1], [">", ["get", "e"], at]]);
+  applyVisibility("happening");
+}
+function stepWindow(st) { const from = (isNowStep(st) ? Date.now() / 1000 : st.t) * 1000; return { from, to: from + WINDOW_S * 1000 }; }
+function busyAt(win) {
+  return {
+    picks: S.picks.filter((e) => onDuring(evStart(e), evEnd(e), win)).length,
+    demos: S.notices.filter((n) => n.haendelsestype !== "Vejarbejde" && onDuring(Date.parse(n.starttidspunkt), Date.parse(n.sluttidspunkt), win)).length,
+  };
+}
+// A day label at least ~6% of the track away from "now", so the two never overlap.
+const tickGapOk = (i, nowIdx, n) => (i - nowIdx) / Math.max(1, n - 1) >= 0.06;
+const tickLeft = (i) => `calc(8px + (100% - 16px) * ${(i / Math.max(1, S.steps.length - 1)).toFixed(4)})`;
+function renderBusy() {
+  S.busy = S.steps.map((st) => busyAt(stepWindow(st)));
+  const max = Math.max(1, ...S.busy.map((b) => b.picks + b.demos));
+  $("busy").innerHTML = S.busy.map((b, i) => `<i style="height:${Math.max(4, Math.round(100 * (b.picks + b.demos) / max))}%" class="${b.demos ? "demo" : ""}${i === S.timeIndex ? " cur" : ""}"></i>`).join("");
+}
 function buildSteps() {
   const steps = S.radarFrames.map((f, i) => ({ t: f.time, radar: i }));
-  const last = steps.at(-1)?.t ?? Date.now() / 1000;
-  const firstHour = Math.ceil(last / 3600) * 3600;
-  for (let k = 0; k <= 12; k++) steps.push({ t: firstHour + k * 3600, radar: null });
+  if (!steps.length) steps.push({ t: Math.floor(Date.now() / 1000), radar: null, now: true });
+  const last = steps.at(-1).t, firstHour = Math.ceil(last / 3600) * 3600, end = last + 7 * 86400;
+  for (let t = firstHour; t <= end; t += t < firstHour + 24 * 3600 ? 3600 : 3 * 3600) steps.push({ t, radar: null });
   S.steps = steps;
+  const nowIdx = Math.max(0, S.radarFrames.length - 1);
   const slider = $("slider");
   slider.max = steps.length - 1;
-  S.timeIndex = Math.max(0, S.radarFrames.length - 1);
+  S.timeIndex = nowIdx;
   slider.value = S.timeIndex;
-  const tk = [0, S.radarFrames.length - 1, steps.length - 7, steps.length - 1].filter((i, j, a) => i >= 0 && a.indexOf(i) === j);
-  $("ticks").innerHTML = tk.map((i) => `<span>${i === S.radarFrames.length - 1 ? "now" : fmtTime(new Date(steps[i].t * 1000))}</span>`).join("");
+  const marks = [{ i: nowIdx, label: "now" }];
+  steps.forEach((st, i) => {
+    if (tickGapOk(i, nowIdx, steps.length) && dayKey(new Date(st.t * 1000)) !== dayKey(new Date(steps[i - 1].t * 1000)))
+      marks.push({ i, label: new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: TZ }).format(new Date(st.t * 1000)) });
+  });
+  $("ticks").innerHTML = marks.map((m) => `<span style="left:${tickLeft(m.i)}">${m.label}</span>`).join("");
   showStep(S.timeIndex);
 }
 function currentT() { return S.steps[S.timeIndex]?.t ?? Date.now() / 1000; }
@@ -592,22 +650,29 @@ function showStep(i) {
   S.timeIndex = +i; const st = S.steps[i]; if (!st) return;
   S.radarFrames.forEach((_, k) => map.getLayer("radar-" + k) && map.setPaintProperty("radar-" + k, "raster-opacity", k === st.radar ? 0.75 : 0));
   if (lensMap) lensShowRadar(st.radar);
-  $("clock").textContent = fmtTime(new Date(st.t * 1000));
+  const d = new Date(st.t * 1000), sameDay = dayKey(d) === dayKey(new Date());
+  $("clock").textContent = sameDay ? fmtTime(d) : `${new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: TZ }).format(d)} ${fmtTime(d)}`;
+  const b = S.busy?.[i], busyTxt = b && !isNowStep(st) ? ` · ${b.picks} picks${b.demos ? `, ${b.demos} demos` : ""} on` : "";
   if (st.radar !== null) {
     $("time-note").textContent = st.radar === S.radarFrames.length - 1 ? "Latest radar frame" : `Radar ${Math.round((Date.now() / 1000 - st.t) / 60)} min ago`;
+  } else if (st.now) {
+    $("time-note").textContent = "Now";
   } else {
     const w = weatherAt(st.t);
-    $("time-note").textContent = w ? `Forecast · ${w.precip > 0.05 ? `${w.precip.toFixed(1)} mm rain` : "dry"}${w.prob != null ? ` (${w.prob}%)` : ""}` : "Forecast";
+    $("time-note").textContent = (w ? `Forecast · ${w.precip > 0.05 ? `${w.precip.toFixed(1)} mm rain` : "dry"}${w.prob != null ? ` (${w.prob}%)` : ""}` : "Forecast") + busyTxt;
   }
-  drawAir(st.t); renderNow(st.t);
+  document.querySelectorAll("#busy i").forEach((el, k) => el.classList.toggle("cur", k === S.timeIndex));
+  drawAir(st.t); renderNow(st.t); applyTimeFilter();
 }
 $("slider").addEventListener("input", (e) => { stopPlay(); showStep(e.target.value); });
 let playTimer = null;
 function stopPlay() { clearInterval(playTimer); playTimer = null; $("play").textContent = "▶"; }
 $("play").addEventListener("click", () => {
   if (playTimer) return stopPlay();
+  // Play animates the radar and the next 12 hours; drag the slider for the rest of the week.
+  const n = Math.min(S.steps.length, S.radarFrames.length + 12);
   $("play").textContent = "❚❚"; let i = 0;
-  playTimer = setInterval(() => { showStep(i); $("slider").value = i; i = (i + 1) % S.steps.length; }, 650);
+  playTimer = setInterval(() => { showStep(i); $("slider").value = i; i = (i + 1) % n; }, 650);
 });
 
 /* ---------- the lens: a second map, clipped to a draggable circle ---------- */
@@ -677,6 +742,7 @@ function lensSetData(id, data) { const s = lensMap?.getSource(id); if (s) s.setD
 /* ---------- Ask the city: answers computed in the browser from the live layers ---------- */
 const QUESTIONS = [
   { q: "Best picks today?", run: askPicksToday },
+  { q: "What's on at the slider time?", run: askThen },
   { q: "Free this week?", run: askFree },
   { q: "Northern lights tonight?", run: askAurora },
   { q: "Dry window for a run?", run: askRun },
@@ -721,6 +787,24 @@ async function askPicksToday() {
     headline: `<em>${list.length}</em> scout events on today${free ? `, ${free} free (AI estimate)` : ""}`,
     body: `<ol>${list.slice(0, 5).map(pickLi).join("")}</ol><div class="popup-sub">★ = auto-added by the scout. Ranked by scout score.</div>`,
     evidence: ["Event scouts (Songkick, Meetup, Luma, IDA, KU, venues)", "AI estimates"],
+  };
+}
+async function askThen() {
+  const w = timeWindow(), win = w || { from: Date.now(), to: Date.now() + WINDOW_S * 1000 };
+  const picks = S.picks.filter((e) => onDuring(evStart(e), evEnd(e), win)).sort(rankPick);
+  const demos = S.notices.filter((n) => n.haendelsestype !== "Vejarbejde" && onDuring(Date.parse(n.starttidspunkt), Date.parse(n.sluttidspunkt), win));
+  const day = dayKey(new Date(win.from));
+  const city = S.events.filter((e) => (e.aktivitet_start || "").slice(0, 10) <= day && (!e.aktivitet_slut || e.aktivitet_slut.slice(0, 10) >= day));
+  const wx = weatherAt(win.from / 1000), from = new Date(win.from), to = new Date(win.to);
+  showLayer("picks"); showLayer("happening");
+  fitTo([...picks.slice(0, 8).map((e) => [e.lon, e.lat]), ...demos.map((n) => centroid(n.geom)).filter(Boolean)]);
+  return {
+    headline: `${fmtDay(from)} ${fmtTime(from)}–${fmtTime(to)}: <em>${picks.length}</em> scout picks${demos.length ? `, <em>${demos.length}</em> demonstrations or street events` : ""}`,
+    body: `<ol>${picks.slice(0, 5).map(pickLi).join("")}
+      ${demos.slice(0, 2).map((n) => `<li>${n.haendelsestype === "Demonstration" ? "📣" : "🎪"} ${fmtTime(new Date(n.starttidspunkt))}: ${esc(String(n.stedfaestelse ?? "").slice(0, 70))}</li>`).join("")}
+      <li>${city.length} city permits for events that day${wx ? `; weather ${Math.round(wx.temp)}°, ${wx.precip > 0.05 ? `${wx.precip.toFixed(1)} mm rain` : "dry"}, wind ${Math.round(wx.wind)} m/s` : ""}.</li></ol>
+      ${w ? "" : `<div class="popup-sub">Drag the time slider to any evening this week, then ask again.</div>`}`,
+    evidence: ["Event scouts", "kk.dk permits and trafikmelding", "Open-Meteo forecast"],
   };
 }
 async function askFree() {
@@ -783,7 +867,7 @@ async function askHappening() {
   return {
     headline: `<em>${todays.length}</em> events on now, <em>${demos.length}</em> demonstrations or street events coming`,
     body: `<ol>${todays.slice(0, 4).map((e) => `<li><b>${esc(e.arrangementnavn)}</b>, ${esc(e.lokation)}</li>`).join("")}
-      ${demos.slice(0, 3).map((d) => `<li>${d.haendelsestype === "Demonstration" ? "📣" : "🎪"} ${fmtDay(new Date(d.starttidspunkt))} ${fmtTime(new Date(d.starttidspunkt))}: ${esc(d.stedfaestelse.slice(0, 70))}</li>`).join("")}</ol>`,
+      ${demos.slice(0, 3).map((d) => `<li>${d.haendelsestype === "Demonstration" ? "📣" : "🎪"} ${fmtDay(new Date(d.starttidspunkt))} ${fmtTime(new Date(d.starttidspunkt))}: ${esc(String(d.stedfaestelse ?? "").slice(0, 70))}</li>`).join("")}</ol>`,
     evidence: ["kk.dk råden over vej", "kk.dk trafikmelding"],
   };
 }
@@ -886,6 +970,7 @@ map.on("load", async () => {
   buildSteps();
   await Promise.all([loadHappening(), loadFlights(), loadCameras(), loadPicks(), loadPlaces(), loadAurora()]);
   Object.keys(LAZY).forEach((id) => layerOn[id] && LAZY[id]());
+  renderBusy(); applyTimeFilter();
   renderNow();
   // Refresh live layers every 5 minutes while the page is open.
   setInterval(() => { loadStations(); loadEnergy(); loadCameras(); }, 5 * 60000);
