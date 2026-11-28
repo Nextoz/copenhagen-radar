@@ -51,7 +51,7 @@ async function energy() {
 
 // Fallback copy of the forecast, used only if a visitor's own Open-Meteo call fails.
 async function weather() {
-  const d = await getJson("https://api.open-meteo.com/v1/forecast?latitude=55.683&longitude=12.568&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT");
+  const d = await getJson("https://api.open-meteo.com/v1/forecast?latitude=55.683&longitude=12.568&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cloud_cover&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT");
   return { ...d, source: "Open-Meteo", fetched: new Date().toISOString(), count: d.hourly.time.length };
 }
 

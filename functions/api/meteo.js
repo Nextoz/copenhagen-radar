@@ -6,7 +6,7 @@ const GRID = (() => {
   return pts;
 })();
 const URLS = {
-  weather: "https://api.open-meteo.com/v1/forecast?latitude=55.683&longitude=12.568&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT",
+  weather: "https://api.open-meteo.com/v1/forecast?latitude=55.683&longitude=12.568&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cloud_cover&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT",
   air: `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${GRID.map((p) => p[1].toFixed(3)).join(",")}&longitude=${GRID.map((p) => p[0].toFixed(3)).join(",")}&hourly=european_aqi,pm2_5,nitrogen_dioxide&forecast_days=2&past_days=1&timeformat=unixtime&timezone=GMT`,
   marine: "https://marine-api.open-meteo.com/v1/marine?latitude=55.70&longitude=12.66&current=wave_height,sea_surface_temperature&timeformat=unixtime&timezone=GMT",
 };

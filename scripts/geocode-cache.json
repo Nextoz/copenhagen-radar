@@ -1,0 +1,943 @@
+{
+ "hits": {
+  "25hours Hotel, Papirøen 25, 1436 Copenhagen, Copenhagen": {
+   "kind": "place",
+   "label": "25, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmark",
+   "lat": 55.679251,
+   "lon": 12.599663,
+   "query": "Papirøen 25, 1436 Copenhagen"
+  },
+  "A.C. Meyers Vænge 15, 2450 København SV": {
+   "kind": "place",
+   "label": "15, A.C. Meyers Vænge, Frederiks Brygge, Sydhavnen, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 2450, ",
+   "lat": 55.650467,
+   "lon": 12.542926,
+   "query": "A.C. Meyers Vænge 15, 2450 København SV"
+  },
+  "Aalborg University Copenhagen, Building B, Room 0.06": {
+   "kind": "amenity",
+   "label": "Aalborg Universitet i København, Sydhavnsgade, Sluseholmen, Sydhavnen, Carlsberg Byen, København, Københavns Kommune, Re",
+   "lat": 55.649255,
+   "lon": 12.543024,
+   "query": "Aalborg University Copenhagen"
+  },
+  "Absalonsgade 5, 1658 København V": {
+   "kind": "place",
+   "label": "5, Absalonsgade, Vestervold, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1658, Danmark",
+   "lat": 55.671976,
+   "lon": 12.554066,
+   "query": "Absalonsgade 5, 1658 København V"
+  },
+  "Absalonsgade 5, København": {
+   "kind": "place",
+   "label": "5, Absalonsgade, Vestervold, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1658, Danmark",
+   "lat": 55.671976,
+   "lon": 12.554066,
+   "query": "Absalonsgade 5, København"
+  },
+  "Amager Bio": {
+   "kind": "amenity",
+   "label": "Amager Bio, Strickersvej, Amagerbro, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.657698,
+   "lon": 12.609463,
+   "query": "Amager Bio"
+  },
+  "Amager Boulevard 70, 2300 København S": {
+   "kind": "place",
+   "label": "70, Amager Boulevard, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.667395,
+   "lon": 12.585784,
+   "query": "Amager Boulevard 70, 2300 København S"
+  },
+  "Amagerfælledvej 108, 2300 København S": {
+   "kind": "place",
+   "label": "108, Amagerfælledvej, Islands Brygge, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.65672,
+   "lon": 12.591758,
+   "query": "Amagerfælledvej 108, 2300 København S"
+  },
+  "Amagerfælledvej 108, København": {
+   "kind": "place",
+   "label": "108, Amagerfælledvej, Islands Brygge, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.65672,
+   "lon": 12.591758,
+   "query": "Amagerfælledvej 108, København"
+  },
+  "BLOX": {
+   "kind": "building",
+   "label": "BLOX, Christians Brygge, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmar",
+   "lat": 55.672041,
+   "lon": 12.57919,
+   "query": "BLOX"
+  },
+  "BRUS": {
+   "kind": "amenity",
+   "label": "BRUS, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.691866,
+   "lon": 12.555782,
+   "query": "BRUS"
+  },
+  "BarrDrew, Frederiksborggade 29, 1360 København, Denmark, København": {
+   "kind": "place",
+   "label": "29, Frederiksborggade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1360, Danmark",
+   "lat": 55.68499,
+   "lon": 12.567748,
+   "query": "Frederiksborggade 29, 1360 København"
+  },
+  "BarrDrew, Frederiksborggade 29,, Copenhagen": {
+   "kind": "place",
+   "label": "29, Frederiksborggade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1360, Danmark",
+   "lat": 55.68499,
+   "lon": 12.567748,
+   "query": "Frederiksborggade 29, Copenhagen"
+  },
+  "Bastard Café Nørrebro": {
+   "kind": "amenity",
+   "label": "Bastard Café Nørrebro, Hothers Plads, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "query": "Bastard Café Nørrebro"
+  },
+  "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg": {
+   "kind": "place",
+   "label": "54, Falkoner Allé, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 2000, Danmark",
+   "lat": 55.683541,
+   "lon": 12.53684,
+   "query": "Falkoner Alle 54, Frederiksberg"
+  },
+  "Beta": {
+   "kind": "building",
+   "label": "Beta, Øresundsvej, Amagerbro, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "query": "Beta"
+  },
+  "Bicycle Brewery Taproom, Ålborggade 20, København": {
+   "kind": "place",
+   "label": "20, Ålborggade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.705552,
+   "lon": 12.579377,
+   "query": "Ålborggade 20, København"
+  },
+  "Bien Contemporary, Vester Voldgade 8, 1552 København V, København V": {
+   "kind": "place",
+   "label": "8, Vester Voldgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1552, Danmark",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "query": "Vester Voldgade 8, 1552 København V"
+  },
+  "Bispetorvet": {
+   "kind": "square",
+   "label": "Bispetorvet, Pisserenden, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.67912,
+   "lon": 12.571726,
+   "query": "Bispetorvet"
+  },
+  "Bryghuspladsen 10, 1473 København K": {
+   "kind": "place",
+   "label": "10, Bryghuspladsen, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmark",
+   "lat": 55.672076,
+   "lon": 12.579179,
+   "query": "Bryghuspladsen 10, 1473 København K"
+  },
+  "Bryghuspladsen 8, 1473 København K": {
+   "kind": "place",
+   "label": "8, Bryghuspladsen, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmark",
+   "lat": 55.672104,
+   "lon": 12.578912,
+   "query": "Bryghuspladsen 8, 1473 København K"
+  },
+  "Bryghuspladsen 8, København": {
+   "kind": "place",
+   "label": "8, Bryghuspladsen, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmark",
+   "lat": 55.672104,
+   "lon": 12.578912,
+   "query": "Bryghuspladsen 8, København"
+  },
+  "CSS, Øster Farimagsgade 5, (lokale 26.1.21B), 1353 Kbh K": {
+   "kind": "place",
+   "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.6873,
+   "lon": 12.570653,
+   "query": "Øster Farimagsgade 5, 1353 Kbh K"
+  },
+  "CSS, Øster Farimagsgade 5, Building 26, room 26.2.21": {
+   "kind": "amenity",
+   "label": "Københavns Universitet - Center for Sundhed og Samfund, Bartholinsgade, Nørrevold, Indre By, København, Københavns Kommu",
+   "lat": 55.687523,
+   "lon": 12.569317,
+   "query": "CSS"
+  },
+  "CSS, Øster Farimagsgade 5a, SODAS Conference Room 1.1.12": {
+   "kind": "amenity",
+   "label": "Københavns Universitet - Center for Sundhed og Samfund, Bartholinsgade, Nørrevold, Indre By, København, Københavns Kommu",
+   "lat": 55.687523,
+   "lon": 12.569317,
+   "query": "CSS"
+  },
+  "CSS, Øster Farimagsgade 5a, room 1.1.18": {
+   "kind": "amenity",
+   "label": "Københavns Universitet - Center for Sundhed og Samfund, Bartholinsgade, Nørrevold, Indre By, København, Københavns Kommu",
+   "lat": 55.687523,
+   "lon": 12.569317,
+   "query": "CSS"
+  },
+  "Caféen (underetage)": {
+   "kind": "amenity",
+   "label": "Caféen på Naturvidenskab, Universitetsparken, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden,",
+   "lat": 55.702019,
+   "lon": 12.558526,
+   "query": "Caféen"
+  },
+  "Cafë Katz (http://indreby-koebenhavn.dk/language/en/butik/cafe-katz-2473.html), Frederiksholms Kanal 1, 1220 CPH. K., Copenhagen": {
+   "kind": "place",
+   "label": "1, Frederiksholms Kanal, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1220, Danmark",
+   "lat": 55.676071,
+   "lon": 12.575065,
+   "query": "Frederiksholms Kanal 1, 1220 CPH. K."
+  },
+  "Copenhagen Main Library, Krystalgade 15, Copenhagen": {
+   "kind": "place",
+   "label": "15, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
+   "lat": 55.680876,
+   "lon": 12.573653,
+   "query": "Krystalgade 15, Copenhagen"
+  },
+  "Copenhagen Opera House / Operaen": {
+   "kind": "amenity",
+   "label": "Operaen, Ekvipagemestervej, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1438, Danmark",
+   "lat": 55.681988,
+   "lon": 12.60074,
+   "query": "Copenhagen Opera House / Operaen"
+  },
+  "Danas Pl. 13, Frederiksberg": {
+   "kind": "square",
+   "label": "Danas Plads, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1915, Danmark",
+   "lat": 55.678743,
+   "lon": 12.553236,
+   "query": "Danas Pl. 13, Frederiksberg"
+  },
+  "Det Kgl. Bibliotek": {
+   "kind": "amenity",
+   "label": "Det Kgl. Bibliotek, Christians Brygge, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 12",
+   "lat": 55.673414,
+   "lon": 12.582633,
+   "query": "Det Kgl. Bibliotek"
+  },
+  "Drop inn": {
+   "kind": "amenity",
+   "label": "Drop Inn, Kompagnistræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1465, Danmark",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "query": "Drop inn"
+  },
+  "Ekvipagemestervej 10, 1438 København K": {
+   "kind": "place",
+   "label": "10, Ekvipagemestervej, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1438, Danmark",
+   "lat": 55.682035,
+   "lon": 12.602023,
+   "query": "Ekvipagemestervej 10, 1438 København K"
+  },
+  "Enghavevej 40, 1674 København V": {
+   "kind": "place",
+   "label": "40, Enghavevej, Humleby, Den Gule By, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1674, Danmark",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "query": "Enghavevej 40, 1674 København V"
+  },
+  "European School Copenhagen": {
+   "kind": "amenity",
+   "label": "European School Copenhagen, Ny Carlsberg Vej, Humleby, Den Gule By, Carlsberg Byen, København, Københavns Kommune, Regio",
+   "lat": 55.66691,
+   "lon": 12.533855,
+   "query": "European School Copenhagen"
+  },
+  "Faculty of Social Sciences, building 4, room 4.1.18, Øster Farimagsgade 5, 1353 Copenhagen": {
+   "kind": "place",
+   "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.6873,
+   "lon": 12.570653,
+   "query": "Øster Farimagsgade 5, 1353 Copenhagen"
+  },
+  "Falkoner Allé 54, 2000 Frederiksberg": {
+   "kind": "place",
+   "label": "54, Falkoner Allé, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 2000, Danmark",
+   "lat": 55.683541,
+   "lon": 12.53684,
+   "query": "Falkoner Allé 54, 2000 Frederiksberg"
+  },
+  "Fiolstræde 10, 1171 København K": {
+   "kind": "place",
+   "label": "10, Fiolstræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1171, Danmark",
+   "lat": 55.680331,
+   "lon": 12.573301,
+   "query": "Fiolstræde 10, 1171 København K"
+  },
+  "Flæsketorvet 13A, 1711 København V": {
+   "kind": "place",
+   "label": "13A, Flæsketorvet, Den Gule By, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1711, Danmark",
+   "lat": 55.668671,
+   "lon": 12.559499,
+   "query": "Flæsketorvet 13A, 1711 København V"
+  },
+  "Flæsketorvet 13A, København": {
+   "kind": "place",
+   "label": "13A, Flæsketorvet, Den Gule By, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1711, Danmark",
+   "lat": 55.668671,
+   "lon": 12.559499,
+   "query": "Flæsketorvet 13A, København"
+  },
+  "Frederiksborggade 29, 1360 København K": {
+   "kind": "place",
+   "label": "29, Frederiksborggade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1360, Danmark",
+   "lat": 55.68499,
+   "lon": 12.567748,
+   "query": "Frederiksborggade 29, 1360 København K"
+  },
+  "Frederiksholms Kanal 1, 1220 København K": {
+   "kind": "place",
+   "label": "1, Frederiksholms Kanal, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1220, Danmark",
+   "lat": 55.676071,
+   "lon": 12.575065,
+   "query": "Frederiksholms Kanal 1, 1220 København K"
+  },
+  "Fælledvej 12, 2200 København N": {
+   "kind": "place",
+   "label": "12, Fælledvej, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.689149,
+   "lon": 12.560283,
+   "query": "Fælledvej 12, 2200 København N"
+  },
+  "Fælledvej 12, København": {
+   "kind": "place",
+   "label": "12, Fælledvej, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.689149,
+   "lon": 12.560283,
+   "query": "Fælledvej 12, København"
+  },
+  "Guldbergsgade 29F, 2200 København N": {
+   "kind": "place",
+   "label": "29F, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.691874,
+   "lon": 12.555714,
+   "query": "Guldbergsgade 29F, 2200 København N"
+  },
+  "Guldbergsgade 8, 2200 København N": {
+   "kind": "place",
+   "label": "8, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.691249,
+   "lon": 12.559285,
+   "query": "Guldbergsgade 8, 2200 København N"
+  },
+  "HUSET": {
+   "kind": "building",
+   "label": "V-huset, Sivegade, Elmegården, Ørestad, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.633926,
+   "lon": 12.582875,
+   "query": "HUSET"
+  },
+  "Haifagade 3": {
+   "kind": "place",
+   "label": "3, Haifagade, Trælastholmen, Nordhavn, København, Københavns Kommune, Region Hovedstaden, 2150, Danmark",
+   "lat": 55.712559,
+   "lon": 12.595181,
+   "query": "Haifagade 3"
+  },
+  "Hovedbiblioteket": {
+   "kind": "amenity",
+   "label": "Hovedbiblioteket, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
+   "lat": 55.680767,
+   "lon": 12.573746,
+   "query": "Hovedbiblioteket"
+  },
+  "Højbro Pl. 8, København": {
+   "kind": "square",
+   "label": "Højbro Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1200, Danmark",
+   "lat": 55.678375,
+   "lon": 12.579851,
+   "query": "Højbro Pl. 8, København"
+  },
+  "Højbro Plads 8, 1200 København K": {
+   "kind": "place",
+   "label": "8, Højbro Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1200, Danmark",
+   "lat": 55.67812,
+   "lon": 12.579519,
+   "query": "Højbro Plads 8, 1200 København K"
+  },
+  "Ibsens Hotel, Vendersgade 23, 1363 København, Denmark, København": {
+   "kind": "place",
+   "label": "23, Vendersgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1363, Danmark",
+   "lat": 55.684708,
+   "lon": 12.566143,
+   "query": "Vendersgade 23, 1363 København"
+  },
+  "Jagtvej 227, 2100 København Ø": {
+   "kind": "place",
+   "label": "227, Jagtvej, Indre Østerbro, Lyngbyvejskvarteret, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Da",
+   "lat": 55.709166,
+   "lon": 12.576495,
+   "query": "Jagtvej 227, 2100 København Ø"
+  },
+  "Jernbane Allé 38, 2720 Vanløse": {
+   "kind": "place",
+   "label": "38, Jernbane Allé, Vanløse, København, Københavns Kommune, Region Hovedstaden, 2720, Danmark",
+   "lat": 55.686522,
+   "lon": 12.491309,
+   "query": "Jernbane Allé 38, 2720 Vanløse"
+  },
+  "Karen Blixens Pl. 16, København": {
+   "kind": "square",
+   "label": "Karen Blixens Plads, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.661827,
+   "lon": 12.588674,
+   "query": "Karen Blixens Pl. 16, København"
+  },
+  "Karen Blixens Plads 16, 2300 København S": {
+   "kind": "place",
+   "label": "16, Karen Blixens Plads, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.662101,
+   "lon": 12.588203,
+   "query": "Karen Blixens Plads 16, 2300 København S"
+  },
+  "Karen Blixens Plads 8, 2300 København S": {
+   "kind": "place",
+   "label": "8, Karen Blixens Plads, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.662659,
+   "lon": 12.589435,
+   "query": "Karen Blixens Plads 8, 2300 København S"
+  },
+  "Kejsergade 1, 1155 København K": {
+   "kind": "place",
+   "label": "1, Kejsergade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1155, Danmark",
+   "lat": 55.679993,
+   "lon": 12.57522,
+   "query": "Kejsergade 1, 1155 København K"
+  },
+  "Kejsergade 1, København": {
+   "kind": "place",
+   "label": "1, Kejsergade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1155, Danmark",
+   "lat": 55.679993,
+   "lon": 12.57522,
+   "query": "Kejsergade 1, København"
+  },
+  "Kildevæld Kulturcenter": {
+   "kind": "amenity",
+   "label": "Kildevæld Kulturcenter, Sibeliusgade, Lyngbyvejskvarteret, Østerbro, København, Københavns Kommune, Region Hovedstaden, ",
+   "lat": 55.715605,
+   "lon": 12.568423,
+   "query": "Kildevæld Kulturcenter"
+  },
+  "Kompagnistræde 11, 1208 København K": {
+   "kind": "place",
+   "label": "11, Kompagnistræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1208, Danmark",
+   "lat": 55.677372,
+   "lon": 12.576149,
+   "query": "Kompagnistræde 11, 1208 København K"
+  },
+  "Kompasset Bar, Østerbrogade 103, Copenhagen": {
+   "kind": "amenity",
+   "label": "Kompasset Ølbar, Østerbrogade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmar",
+   "lat": 55.709567,
+   "lon": 12.577217,
+   "query": "Kompasset Bar, Østerbrogade 103, Copenhagen"
+  },
+  "Krystalgade 15, 1172 København K": {
+   "kind": "place",
+   "label": "15, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
+   "lat": 55.680876,
+   "lon": 12.573653,
+   "query": "Krystalgade 15, 1172 København K"
+  },
+  "Kulturstationen Vanløse, Jernbane Allé 38, Copenhagen": {
+   "kind": "place",
+   "label": "38, Jernbane Allé, Vanløse, København, Københavns Kommune, Region Hovedstaden, 2720, Danmark",
+   "lat": 55.686522,
+   "lon": 12.491309,
+   "query": "Jernbane Allé 38, Copenhagen"
+  },
+  "La Fontaine": {
+   "kind": "amenity",
+   "label": "La Fontaine, Kompagnistræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1208, Danmark",
+   "lat": 55.677372,
+   "lon": 12.576151,
+   "query": "La Fontaine"
+  },
+  "Langebrogade 1C": {
+   "kind": "place",
+   "label": "1C, Langebrogade, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1411, Danmark",
+   "lat": 55.670586,
+   "lon": 12.580886,
+   "query": "Langebrogade 1C"
+  },
+  "Leifsgade 9, 2300 København S": {
+   "kind": "place",
+   "label": "9, Leifsgade, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.664315,
+   "lon": 12.58057,
+   "query": "Leifsgade 9, 2300 København S"
+  },
+  "Linnés Allé 2, 2630 Taastrup": {
+   "kind": "place",
+   "label": "2, Linnés Alle, Høje Taastrup, Taastrup, Høje-Taastrup Kommune, Region Hovedstaden, 2630, Danmark",
+   "lat": 55.645135,
+   "lon": 12.26493,
+   "query": "Linnés Allé 2, 2630 Taastrup"
+  },
+  "Linnés Allé 2, Høje Taastrup": {
+   "kind": "place",
+   "label": "2, Linnés Alle, Høje Taastrup, Taastrup, Høje-Taastrup Kommune, Region Hovedstaden, 2630, Danmark",
+   "lat": 55.645135,
+   "lon": 12.26493,
+   "query": "Linnés Allé 2, Høje Taastrup"
+  },
+  "Lygten 2C, 2400 København NV": {
+   "kind": "place",
+   "label": "2C, Lygten, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
+   "lat": 55.702154,
+   "lon": 12.537771,
+   "query": "Lygten 2C, 2400 København NV"
+  },
+  "Læderstræde 20, 1. floor": {
+   "kind": "place",
+   "label": "20, Læderstræde, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1201, Danmark",
+   "lat": 55.6782,
+   "lon": 12.578055,
+   "query": "Læderstræde 20"
+  },
+  "Læderstræde 20, 1201 København K": {
+   "kind": "place",
+   "label": "20, Læderstræde, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1201, Danmark",
+   "lat": 55.6782,
+   "lon": 12.578055,
+   "query": "Læderstræde 20, 1201 København K"
+  },
+  "Læderstræde 20, first floor (konferencesalen)": {
+   "kind": "place",
+   "label": "20, Læderstræde, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1201, Danmark",
+   "lat": 55.6782,
+   "lon": 12.578055,
+   "query": "Læderstræde 20"
+  },
+  "Løngangstræde 37, 1468 København K": {
+   "kind": "place",
+   "label": "37, Løngangstræde, Vestervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1468, Danmark",
+   "lat": 55.675243,
+   "lon": 12.572428,
+   "query": "Løngangstræde 37, 1468 København K"
+  },
+  "Løngangstræde 37, København": {
+   "kind": "place",
+   "label": "37, Løngangstræde, Vestervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1468, Danmark",
+   "lat": 55.675243,
+   "lon": 12.572428,
+   "query": "Løngangstræde 37, København"
+  },
+  "Malmö, Sweden": {
+   "kind": "industrial",
+   "label": "Copenhagen Malmö Port, Nordhavn, København, Københavns Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.711456,
+   "lon": 12.607006,
+   "query": "Malmö"
+  },
+  "Møllegade 7, 2200 København N": {
+   "kind": "place",
+   "label": "7, Møllegade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.690791,
+   "lon": 12.55569,
+   "query": "Møllegade 7, 2200 København N"
+  },
+  "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen": {
+   "kind": "place",
+   "label": "10, Nikolaj Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1067, Danmark",
+   "lat": 55.678791,
+   "lon": 12.581474,
+   "query": "Nikolaj Plads 10, Copenhagen"
+  },
+  "Nikolaj Plads 10, 1067 København K": {
+   "kind": "place",
+   "label": "10, Nikolaj Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1067, Danmark",
+   "lat": 55.678791,
+   "lon": 12.581474,
+   "query": "Nikolaj Plads 10, 1067 København K"
+  },
+  "Nybrogade 10, 1203 København K": {
+   "kind": "place",
+   "label": "10, Nybrogade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1203, Danmark",
+   "lat": 55.676735,
+   "lon": 12.576652,
+   "query": "Nybrogade 10, 1203 København K"
+  },
+  "Nybrogade 10, København": {
+   "kind": "place",
+   "label": "10, Nybrogade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1203, Danmark",
+   "lat": 55.676735,
+   "lon": 12.576652,
+   "query": "Nybrogade 10, København"
+  },
+  "Nybrogade 28, 1203 København K": {
+   "kind": "place",
+   "label": "28, Nybrogade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1203, Danmark",
+   "lat": 55.676045,
+   "lon": 12.575417,
+   "query": "Nybrogade 28, 1203 København K"
+  },
+  "Nybrogade 28, st, København": {
+   "kind": "place",
+   "label": "28, Nybrogade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1203, Danmark",
+   "lat": 55.676045,
+   "lon": 12.575417,
+   "query": "Nybrogade 28"
+  },
+  "Nyhavn 15, 1051 København K": {
+   "kind": "place",
+   "label": "15, Nyhavn, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1051, Danmark",
+   "lat": 55.680557,
+   "lon": 12.588972,
+   "query": "Nyhavn 15, 1051 København K"
+  },
+  "Nørre Allé 7, 2200 København N": {
+   "kind": "place",
+   "label": "7, Nørre Allé, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.691532,
+   "lon": 12.560564,
+   "query": "Nørre Allé 7, 2200 København N"
+  },
+  "Nørrebro Library": {
+   "kind": "amenity",
+   "label": "Nørrebro Bibliotek, Bragesgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.699332,
+   "lon": 12.54286,
+   "query": "Nørrebro Library"
+  },
+  "Nørrebrogade 208, 2200 København N": {
+   "kind": "place",
+   "label": "208, Nørrebrogade, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.699199,
+   "lon": 12.542721,
+   "query": "Nørrebrogade 208, 2200 København N"
+  },
+  "Nørrebrogade 208, Nørrebrogade 208, København": {
+   "kind": "place",
+   "label": "208, Nørrebrogade, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.699199,
+   "lon": 12.542721,
+   "query": "Nørrebrogade 208, Nørrebrogade 208, København"
+  },
+  "Oficina Mejeriet": {
+   "kind": "amenity",
+   "label": "Oficina Mejeriet, Rentemestervej, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
+   "lat": 55.704667,
+   "lon": 12.537383,
+   "query": "Oficina Mejeriet"
+  },
+  "Paludan Bog & Café, Fiolstræde 10, 1171 København, Denmark, København": {
+   "kind": "place",
+   "label": "10, Fiolstræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1171, Danmark",
+   "lat": 55.680331,
+   "lon": 12.573301,
+   "query": "Fiolstræde 10, 1171 København"
+  },
+  "Papirøen 25, 1436 København K": {
+   "kind": "place",
+   "label": "25, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmark",
+   "lat": 55.679251,
+   "lon": 12.599663,
+   "query": "Papirøen 25, 1436 København K"
+  },
+  "Pilestræde 65, 1112 København K": {
+   "kind": "place",
+   "label": "65, Pilestræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1112, Danmark",
+   "lat": 55.681665,
+   "lon": 12.577096,
+   "query": "Pilestræde 65, 1112 København K"
+  },
+  "Poolen": {
+   "kind": "amenity",
+   "label": "Poolen, Refshalevej, Refshaleøen, København, Københavns Kommune, Region Hovedstaden, 1432, Danmark",
+   "lat": 55.691037,
+   "lon": 12.622331,
+   "query": "Poolen"
+  },
+  "Prosa": {
+   "kind": "office",
+   "label": "PROSA Hovedkontor, Dahlerupsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1603, Danmark",
+   "lat": 55.679031,
+   "lon": 12.562845,
+   "query": "Prosa"
+  },
+  "Prosa (ADA lokale)": {
+   "kind": "office",
+   "label": "PROSA Hovedkontor, Dahlerupsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1603, Danmark",
+   "lat": 55.679031,
+   "lon": 12.562845,
+   "query": "Prosa"
+  },
+  "Radisson Blu Scandinavia Hotel, Copenhagen": {
+   "kind": "amenity",
+   "label": "Radisson Blu Scandinavia Hotel Personalekantine, Amager Boulevard, Islands Brygge, Christianshavn, København, Københavns",
+   "lat": 55.667423,
+   "lon": 12.585835,
+   "query": "Radisson Blu Scandinavia Hotel, Copenhagen"
+  },
+  "Refshalevej 6, 1432 København K": {
+   "kind": "place",
+   "label": "6, Refshalevej, Margretheholm, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1432, Danmark",
+   "lat": 55.674359,
+   "lon": 12.603437,
+   "query": "Refshalevej 6, 1432 København K"
+  },
+  "Rust": {
+   "kind": "amenity",
+   "label": "Rust, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1371, Danmark",
+   "lat": 55.691225,
+   "lon": 12.559252,
+   "query": "Rust"
+  },
+  "Rådhusstræde 13, 1466 København K": {
+   "kind": "place",
+   "label": "13, Rådhusstræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1466, Danmark",
+   "lat": 55.676411,
+   "lon": 12.574728,
+   "query": "Rådhusstræde 13, 1466 København K"
+  },
+  "Salen": {
+   "kind": "building",
+   "label": "Demant Salen, Lundtoftegårdsvej, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, 2800, Danmark",
+   "lat": 55.786885,
+   "lon": 12.525908,
+   "query": "Salen"
+  },
+  "Skaal": {
+   "kind": "amenity",
+   "label": "Skaal, Kultorvet, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1175, Danmark",
+   "lat": 55.682326,
+   "lon": 12.573648,
+   "query": "Skaal"
+  },
+  "Skolen på Islands Brygge, udskolingen": {
+   "kind": "amenity",
+   "label": "Skolen på Islands Brygge, Bergthorasgade, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstade",
+   "lat": 55.662032,
+   "lon": 12.583109,
+   "query": "Skolen på Islands Brygge"
+  },
+  "Solvang Bibliotek": {
+   "kind": "amenity",
+   "label": "Solvang Bibliotek, Urmagerstien, Sundbyvester, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.648732,
+   "lon": 12.595494,
+   "query": "Solvang Bibliotek"
+  },
+  "South Campus, 4A.0.68": {
+   "kind": "residential",
+   "label": "U2 Campus Apartments South, Ørholm, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.791099,
+   "lon": 12.520697,
+   "query": "South Campus"
+  },
+  "South Campus, Room 4A-0-68 (Building 4A, Ground Floor)": {
+   "kind": "residential",
+   "label": "U2 Campus Apartments South, Ørholm, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.791099,
+   "lon": 12.520697,
+   "query": "South Campus"
+  },
+  "South Campus, room 23.0.49": {
+   "kind": "residential",
+   "label": "U2 Campus Apartments South, Ørholm, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.791099,
+   "lon": 12.520697,
+   "query": "South Campus"
+  },
+  "South Campus, room 24.2.62": {
+   "kind": "residential",
+   "label": "U2 Campus Apartments South, Ørholm, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.791099,
+   "lon": 12.520697,
+   "query": "South Campus"
+  },
+  "South Campus, room 6B-4-04": {
+   "kind": "residential",
+   "label": "U2 Campus Apartments South, Ørholm, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.791099,
+   "lon": 12.520697,
+   "query": "South Campus"
+  },
+  "Strandlodsvej 11e, 2300 København S": {
+   "kind": "place",
+   "label": "11E, Strandlodsvej, Sundbyøster, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.665984,
+   "lon": 12.621475,
+   "query": "Strandlodsvej 11e, 2300 København S"
+  },
+  "Sydhavnens Bibliotek": {
+   "kind": "amenity",
+   "label": "Sydhavnens Bibliotek, Wagnersvej, Kongens Enghave, Valby, København, Københavns Kommune, Region Hovedstaden, 2450, Danma",
+   "lat": 55.646754,
+   "lon": 12.530036,
+   "query": "Sydhavnens Bibliotek"
+  },
+  "Sydområdet 4B, 1440 København K": {
+   "kind": "place",
+   "label": "4B, Sydområdet, Christiania, Gammelholm, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1440, Danmark",
+   "lat": 55.673891,
+   "lon": 12.597135,
+   "query": "Sydområdet 4B, 1440 København K"
+  },
+  "Thoravej 29, 2400 København NV": {
+   "kind": "place",
+   "label": "29, Thoravej, Utterslev, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
+   "lat": 55.706084,
+   "lon": 12.526846,
+   "query": "Thoravej 29, 2400 København NV"
+  },
+  "Union": {
+   "kind": "amenity",
+   "label": "Union, Ahornsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1371, Danmark",
+   "lat": 55.69154,
+   "lon": 12.560491,
+   "query": "Union"
+  },
+  "Unity Technologies": {
+   "kind": "office",
+   "label": "Unity Technologies, Niels Hemmingsens Gade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1151",
+   "lat": 55.679773,
+   "lon": 12.577025,
+   "query": "Unity Technologies"
+  },
+  "University’s City Campus, Øster Farimagsgade 5 1353 København K": {
+   "kind": "place",
+   "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.6873,
+   "lon": 12.570653,
+   "query": "Øster Farimagsgade 5, 1353 København K"
+  },
+  "VEGA": {
+   "kind": "amenity",
+   "label": "Vega, Rejsbygade, Humleby, Den Gule By, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1674, Danmark",
+   "lat": 55.668056,
+   "lon": 12.544096,
+   "query": "VEGA"
+  },
+  "Vandkunsten 5, 1467 København K": {
+   "kind": "place",
+   "label": "5, Vandkunsten, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1467, Danmark",
+   "lat": 55.675946,
+   "lon": 12.574262,
+   "query": "Vandkunsten 5, 1467 København K"
+  },
+  "Vandkunsten 5, Vandkunsten 5, 1467 København, Denmark, København": {
+   "kind": "place",
+   "label": "5, Vandkunsten, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1467, Danmark",
+   "lat": 55.675946,
+   "lon": 12.574262,
+   "query": "Vandkunsten 5, 1467 København"
+  },
+  "Vendersgade 23, 1363 København K": {
+   "kind": "place",
+   "label": "23, Vendersgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1363, Danmark",
+   "lat": 55.684708,
+   "lon": 12.566143,
+   "query": "Vendersgade 23, 1363 København K"
+  },
+  "Vester Farimagsgade 37A": {
+   "kind": "place",
+   "label": "37A, Vester Farimagsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1606, Danmark",
+   "lat": 55.67878,
+   "lon": 12.562658,
+   "query": "Vester Farimagsgade 37A"
+  },
+  "Vester Farimagsgade 37A, 1606 København V": {
+   "kind": "place",
+   "label": "37A, Vester Farimagsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1606, Danmark",
+   "lat": 55.67878,
+   "lon": 12.562658,
+   "query": "Vester Farimagsgade 37A, 1606 København V"
+  },
+  "Vester Voldgade 8, 1552 København V": {
+   "kind": "place",
+   "label": "8, Vester Voldgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1552, Danmark",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "query": "Vester Voldgade 8, 1552 København V"
+  },
+  "Wibrandtsvej 4, 2300 København S": {
+   "kind": "place",
+   "label": "4, Wibrandtsvej, Sundbyøster, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.645941,
+   "lon": 12.615711,
+   "query": "Wibrandtsvej 4, 2300 København S"
+  },
+  "Ålborggade 20, 2100 København Ø": {
+   "kind": "place",
+   "label": "20, Ålborggade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.705552,
+   "lon": 12.579377,
+   "query": "Ålborggade 20, 2100 København Ø"
+  },
+  "Øbro Jagtvej Library": {
+   "kind": "amenity",
+   "label": "Øbro Jagtvej Bibliotek, Jagtvej, Indre Østerbro, Lyngbyvejskvarteret, Østerbro, København, Københavns Kommune, Region Ho",
+   "lat": 55.709155,
+   "lon": 12.576374,
+   "query": "Øbro Jagtvej Library"
+  },
+  "Øster Farimagsgade 5, 1353 København K": {
+   "kind": "place",
+   "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.6873,
+   "lon": 12.570653,
+   "query": "Øster Farimagsgade 5, 1353 København K"
+  },
+  "Øster Farimagsgade 5A, 1353 København K": {
+   "kind": "place",
+   "label": "5A, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.687243,
+   "lon": 12.570471,
+   "query": "Øster Farimagsgade 5A, 1353 København K"
+  },
+  "Øster Farimagsgade 5a, 1353 København K": {
+   "kind": "place",
+   "label": "5A, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
+   "lat": 55.687243,
+   "lon": 12.570471,
+   "query": "Øster Farimagsgade 5a, 1353 København K"
+  },
+  "Østerbrogade 103, 2100 København Ø": {
+   "kind": "place",
+   "label": "103, Østerbrogade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.709675,
+   "lon": 12.577206,
+   "query": "Østerbrogade 103, 2100 København Ø"
+  }
+ },
+ "misses": {
+  "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
+  "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-11-28T19:10:54+00:00",
+  "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
+  "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
+  "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
+  "D15": "2026-11-28T19:13:08+00:00",
+  "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
+  "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
+  "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
+  "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
+  "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
+  "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
+  "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-11-28T19:11:57+00:00",
+  "Le Filou": "2026-11-28T19:10:37+00:00",
+  "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
+  "Minc": "2026-11-28T19:11:40+00:00",
+  "Musik Loppen": "2026-11-28T19:13:43+00:00",
+  "Online on Zoom": "2026-11-28T19:14:17+00:00",
+  "Ordkælv & Poesiens Hus @Thoravej 29": "2026-11-28T19:11:11+00:00",
+  "Paludan Bogcafe": "2026-11-28T19:10:47+00:00",
+  "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
+  "Store VEGA": "2026-11-28T19:13:51+00:00",
+  "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
+  "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-11-28T19:11:34+00:00",
+  "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
+  "Webinar · Online": "2026-11-28T19:10:41+00:00"
+ },
+ "overrides": {}
+}

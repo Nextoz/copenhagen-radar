@@ -113,6 +113,14 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
 .popup-sub { color: var(--muted); font-size: 12px; }
 .for-you { margin-top: 8px; color: var(--amber); font-size: 12.5px; }
 .popup-src { margin-top: 8px; color: var(--muted); font-size: 11px; }
+/* Scout picks: lists of events per place, with labelled AI estimates */
+.picks-pop { max-height: 46vh; overflow-y: auto; overflow-x: hidden; overflow-wrap: anywhere; margin-right: -6px; padding-right: 6px; }
+.pick-item + .pick-item { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); }
+.pick-item .popup-title a { color: #9ff0c0; text-decoration: none; }
+.pick-item .popup-title a:hover { text-decoration: underline; }
+.pick-item .for-you { color: #9ff0c0; margin-top: 6px; }
+.ai-est { margin-top: 6px; font-size: 12px; color: #c9d4de; }
+.ai-tag { display: inline-block; font-size: 10px; letter-spacing: .03em; text-transform: uppercase; color: #cdb8ff; border: 1px solid rgba(205,184,255,.45); border-radius: 6px; padding: 0 5px; margin-right: 4px; }
 .maplibregl-ctrl-attrib { background: rgba(11,17,23,.7) !important; color: var(--muted); font-size: 10px; }
 .maplibregl-ctrl-attrib a { color: var(--muted); }
 

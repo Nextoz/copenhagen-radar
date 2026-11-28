@@ -20,12 +20,15 @@ Static site plus a few small Cloudflare Pages Functions in `functions/api/`. The
 | Events on public space, demonstrations, roadworks, harbour baths, toilets | Københavns Kommune WFS (wfs-kbhkort.kk.dk) | live |
 | Discover | Wikipedia geosearch | live |
 | Flights | adsb.lol (ODbL) | `/api/flights`, live every 20 s; snapshot fallback |
-| CO₂ and spot price, DK2 | Energi Data Service | `/api/energy`, live; snapshot fallback |
+| CO₂ and spot price, DK2 | Energi Data Service | `/api/energy` (often HTTP 429 from Cloudflare's IPs; no browser CORS), snapshot fallback |
 | Public webcams (~78 within 80 km) | Windy Webcams API v3 | `/api/webcams`, needs `WINDY_API_KEY` |
 | Road cameras, Øresund side | Trafikverket | `/api/trafikcams`, needs `TRAFIKVERKET_API_KEY` |
+| Scout picks (events) | Owner's event scouts (Songkick, Meetup, Luma, IDA, KU, venues), places from OpenStreetMap Nominatim, AI estimates (DeepSeek or Claude) | `data/scout-events.json`, exported from the vault; AI values are labelled as estimates |
+| Places: libraries, culture houses, recycling, playgrounds, dog areas | Københavns Kommune WFS | live |
+| Northern lights (Kp) | NOAA SWPC planetary Kp forecast | live |
 | Basemap | © OpenStreetMap contributors, © CARTO | tiles |
 
-Everything on the map is real public data; nothing personal is published. The "for you" lines join each pin with the nearest live event or demonstration.
+Everything on the map is real public data. Scout picks reflect the owner's interests and are published by choice; AI-estimated fields are always marked as estimates. All layers are on from the first load. The "for you" lines join each pin with the nearest live event or demonstration.
 
 ## Run locally
 

@@ -78,17 +78,20 @@ const map = new maplibregl.Map({
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
 map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), "bottom-right");
 
+// Everything is on from the first load (owner's choice, 28 Nov 2026: as much data as possible from the start).
 const LAYERS = [
+  { id: "picks", label: "Picks", color: "#7ee7a8", on: true },
   { id: "happening", label: "Happening", color: "#f2b33d", on: true },
   { id: "rain", label: "Rain", color: "#5aa9ff", on: true },
-  { id: "air", label: "Air", color: "#4fd1b5", on: false },
+  { id: "air", label: "Air", color: "#4fd1b5", on: true },
   { id: "water", label: "Water", color: "#1f6fd1", on: true },
   { id: "weather", label: "Stations", color: "#e8eef3", on: true },
   { id: "flights", label: "Flights", color: "#ff9f6b", on: true },
   { id: "cameras", label: "Cameras", color: "#ff5fa2", on: true },
-  { id: "roadworks", label: "Roadworks", color: "#ff6b5a", on: false },
-  { id: "toilets", label: "Toilets", color: "#b9c4cf", on: false },
-  { id: "discover", label: "Discover", color: "#cdb8ff", on: false },
+  { id: "places", label: "Places", color: "#9fb7ff", on: true },
+  { id: "roadworks", label: "Roadworks", color: "#ff6b5a", on: true },
+  { id: "toilets", label: "Toilets", color: "#b9c4cf", on: true },
+  { id: "discover", label: "Discover", color: "#cdb8ff", on: true },
   { id: "lens", label: "◎ Lens", color: "#ffffff", on: false },
 ];
 const layerOn = Object.fromEntries(LAYERS.map((l) => [l.id, l.on]));
@@ -133,6 +136,7 @@ function forYou(lngLat, coords, selfName) {
   const happenings = [
     ...S.events.filter((e) => e.c && e.arrangementnavn !== selfName).map((e) => ({ key: e.arrangementnavn, name: e.arrangementnavn, ll: e.c, when: "" })),
     ...S.notices.filter((n) => n.haendelsestype !== "Vejarbejde").map((n) => ({ key: n.haendelsestype + "|" + n.starttidspunkt + "|" + n.stedfaestelse, name: n.haendelsestype === "Demonstration" ? "Demonstration" : "Street event", ll: centroid(n.geom), when: ` ${fmtDay(new Date(n.starttidspunkt))} ${fmtTime(new Date(n.starttidspunkt))}` })),
+    ...picksTonight().map((e) => ({ key: e.id, name: e.title, ll: [e.lon, e.lat], when: ` today ${fmtTime(evStart(e))}` })),
   ].filter((h) => h.ll && h.key !== selfName).map((h) => ({ ...h, d: d(h.ll) })).sort((a, b) => a.d - b.d);
   if (happenings[0] && happenings[0].d <= 0.8) lines.push(`${esc(happenings[0].name)}${esc(happenings[0].when)} is ${Math.round(happenings[0].d * 1000)} m away`);
   return lines.length ? `<div class="for-you">✦ ${lines.join(" · ")}.</div>` : "";
@@ -142,7 +146,7 @@ function forYou(lngLat, coords, selfName) {
 async function loadWeather() {
   source("weather", "Forecast", "Open-Meteo (DMI HARMONIE + ECMWF)");
   try {
-    const u = `https://api.open-meteo.com/v1/forecast?latitude=${CPH[1]}&longitude=${CPH[0]}&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT`;
+    const u = `https://api.open-meteo.com/v1/forecast?latitude=${CPH[1]}&longitude=${CPH[0]}&current=temperature_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m,wind_gusts_10m&hourly=temperature_2m,precipitation,precipitation_probability,wind_speed_10m,weather_code,cloud_cover&minutely_15=precipitation&daily=sunrise,sunset&forecast_days=2&past_hours=3&timeformat=unixtime&wind_speed_unit=ms&timezone=GMT`;
     S.weather = await getJSON(u);
     ok("weather", `${S.weather.current.temperature_2m}°C now`);
   } catch (e) {
@@ -341,6 +345,9 @@ async function loadFlights() {
     <div style="margin-top:6px">${esc(p.altTxt)}${p.gs != null && p.gs !== "null" ? ` · ${Math.round(p.gs)} kt` : ""}${p.track != null && p.track !== "null" ? ` · heading ${Math.round(p.track)}°` : ""}</div>${srcLine("adsb.lol (ODbL) · " + fmtTime(new Date(S.flights.fetched)))}`); }
 }
 
+/* Energi Data Service: no usable CORS for browsers (it sends Access-Control-Allow-Origin
+ * only when the request has no Origin header; checked 28 Nov 2026), so the Cloudflare
+ * function first, the snapshot second. */
 async function loadEnergy() {
   const d = await loadLive("energy", "Electricity", "Energi Data Service DK2");
   if (!d) return;
@@ -401,6 +408,115 @@ async function loadLightning() {
   } catch (e) { fail("lightning", e); }
 }
 
+/* Picks: events found by the owner's event scouts (Songkick, Meetup, Luma, IDA, KU, libraries,
+ * venues), exported from the vault with places from OpenStreetMap. The "AI estimate" fields
+ * (indoor/outdoor, language, crowd, price, tags, what to expect) come from a language model
+ * and are always shown labelled as estimates. */
+S.picks = []; S.pickGroups = [];
+const evStart = (e) => new Date(e.start);
+const evEnd = (e) => (e.end ? new Date(e.end) : new Date(evStart(e).getTime() + 3 * 3600e3));
+const dayKey = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(d); // YYYY-MM-DD in Copenhagen
+const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
+const rankPick = (a, b) => (b.pick - a.pick) || ((b.score ?? 0) - (a.score ?? 0)) || (evStart(a) - evStart(b));
+function picksTonight() {
+  const now = new Date(), today = dayKey(now);
+  return S.picks.filter((e) => evEnd(e) > now && dayKey(evStart(e)) <= today).sort(rankPick);
+}
+function aiLine(a) {
+  if (!a) return "";
+  const lang = { da: "in Danish", en: "in English", mixed: "Danish/English" }[a.language];
+  const bits = [a.setting !== "unknown" && a.setting, lang, a.crowd !== "unknown" && `${a.crowd} crowd`,
+    a.price_dkk === 0 ? "free" : a.price_dkk != null && `from ${Math.round(a.price_dkk)} kr`, ...(a.good_for || [])].filter(Boolean);
+  if (!bits.length && !a.expect) return "";
+  return `<div class="ai-est"><span class="ai-tag">AI estimate</span> ${esc(bits.join(" · "))}${a.expect ? `<div>${esc(a.expect)}</div>` : ""}</div>`;
+}
+function pickItem(e) {
+  const url = safeUrl(e.url), s = evStart(e);
+  const title = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title);
+  const cost = e.cost && !/unknown|verify/i.test(e.cost) ? ` · ${esc(e.cost)}` : "";
+  return `<div class="pick-item"><div class="popup-title">${e.pick ? "★ " : ""}${title}</div>
+    <div class="popup-sub">${fmtDay(s)} ${fmtTime(s)} · ${esc(e.location)}${cost}${e.placedBy === "ai-address" ? " · <i>place estimated by AI</i>" : ""}</div>
+    ${e.summary ? `<div class="popup-sub">${esc(e.summary.slice(0, 170))}</div>` : ""}${aiLine(e.ai)}
+    ${e.why ? `<div class="for-you">✦ Why the scout picked it: ${esc(e.why.slice(0, 170))}</div>` : ""}</div>`;
+}
+function picksPopup(g) {
+  const head = g.length > 1 ? `<div class="popup-sub"><b>${g.length} events here</b>, soonest first</div>` : "";
+  const more = g.length > 6 ? `<div class="popup-sub">+ ${g.length - 6} more at this place</div>` : "";
+  return `<div class="picks-pop">${head}${g.slice(0, 6).map(pickItem).join("")}${more}</div>${srcLine("Event scouts · " + esc(g[0].source))}`;
+}
+async function loadPicks() {
+  source("picks", "Event scouts", "Songkick, Meetup, Luma, IDA, KU, venues · AI estimates");
+  try {
+    const d = await getJSON(`data/scout-events.json?t=${Math.floor(Date.now() / 600000)}`);
+    const now = new Date(), today = dayKey(now), groups = {};
+    S.picks = d.events.filter((e) => evEnd(e) > now);
+    S.picks.forEach((e) => (groups[e.lat.toFixed(4) + "," + e.lon.toFixed(4)] ||= []).push(e));
+    S.pickGroups = Object.values(groups).map((g) => g.sort((a, b) => evStart(a) - evStart(b)));
+    setGeo("picks", fc(S.pickGroups.map((g, i) => pointF(g[0].lon, g[0].lat, {
+      g: i, n: g.length, pick: g.some((e) => e.pick) ? 1 : 0, today: g.some((e) => dayKey(evStart(e)) <= today) ? 1 : 0,
+      label: (g[0].pick ? "★ " : "") + g[0].title.slice(0, 42) + (g.length > 1 ? `  +${g.length - 1}` : ""),
+    }))));
+    addGL("picks", { id: "picks-dot", type: "circle", source: "picks", paint: {
+      "circle-color": ["case", ["==", ["get", "pick"], 1], "#7ee7a8", "rgba(126,231,168,0.45)"],
+      "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, ["+", 3, ["min", ["get", "n"], 5]], 15, ["+", 7, ["*", 1.4, ["min", ["get", "n"], 8]]]],
+      "circle-stroke-color": ["case", ["==", ["get", "today"], 1], "#ffffff", "#0b2416"],
+      "circle-stroke-width": ["case", ["==", ["get", "today"], 1], 2, 1.2] } });
+    addGL("picks", { id: "picks-label", type: "symbol", source: "picks", minzoom: 13.8, layout: {
+      "text-field": ["get", "label"], "text-font": ["Montserrat SemiBold", "Open Sans Bold"], "text-size": 11, "text-offset": [0, 1.2],
+      "text-anchor": "top", "text-max-width": 11, "text-optional": true }, paint: { "text-color": "#9ff0c0", "text-halo-color": "#0b1117", "text-halo-width": 1.6 } });
+    if (!loadPicks.wired) { loadPicks.wired = true; popupOnClick("picks-dot", (p) => picksPopup(S.pickGroups[p.g])); }
+    ok("picks", `${S.picks.length} events · ${picksTonight().length} today · ${d.unplaced} without a place`, new Date(d.exported));
+  } catch (e) { fail("picks", e); }
+}
+
+/* Places: municipal points of interest from the same kk.dk WFS. */
+const PLACE_KINDS = [
+  { t: "biblioteker", kind: "Library", plural: "libraries", icon: "📚", color: "#9fb7ff", name: (p) => p.navn, sub: (p) => `${p.adresse}, ${p.post_nr} ${p.postdistrikt}`, link: (p) => p.link },
+  { t: "kulturhus", kind: "Culture house", plural: "culture houses", icon: "🎭", color: "#c9a7ff", name: (p) => p.navn, sub: (p) => `${p.adresse}, ${p.post_nr} ${p.postdistrikt}`, link: (p) => p.link },
+  { t: "genbrugsstation", kind: "Recycling station", plural: "recycling stations", icon: "♻️", color: "#7fd38a", name: (p) => p.navn, sub: (p) => p.adresse, extra: (p) => [p.aabningstider_1, p.aabningstider_2, p.lukket].filter(Boolean).join(" · ") },
+  { t: "legeplads", kind: "Playground", plural: "playgrounds", icon: "🛝", color: "#ffd48a", name: (p) => p.navn, sub: (p) => [p.adressebeskrivelse, p.bydel].filter(Boolean).join(" · "), extra: (p) => (p.beskrivelse || "").slice(0, 160), link: (p) => p.link },
+  { t: "hundeomraader", kind: "Dog area", plural: "dog areas", icon: "🐕", color: "#d9b38c", name: (p) => p.parknavn, sub: (p) => p.omraade_type },
+];
+async function loadPlaces() {
+  source("places", "Places", "kk.dk: libraries, culture houses, recycling, playgrounds, dog areas");
+  const res = await Promise.allSettled(PLACE_KINDS.map((k) => getJSON(`${KK}&typeName=k101:${k.t}`)));
+  const feats = [], counts = [];
+  res.forEach((r, i) => {
+    if (r.status !== "fulfilled") return;
+    const k = PLACE_KINDS[i]; let n = 0;
+    r.value.features.forEach((f) => {
+      const c = f.geometry?.type === "MultiPoint" ? f.geometry.coordinates[0] : f.geometry?.type === "Point" ? f.geometry.coordinates : null;
+      if (!c) return; n++;
+      const p = f.properties;
+      feats.push(pointF(c[0], c[1], { kind: k.kind, icon: k.icon, color: k.color, name: k.name(p) || k.kind, sub: k.sub(p) || "", extra: k.extra?.(p) || "", link: safeUrl(k.link?.(p)) }));
+    });
+    counts.push(`${n} ${k.plural}`);
+  });
+  if (!feats.length) return fail("places", res.find((r) => r.status === "rejected")?.reason || new Error("no places"));
+  setGeo("places", fc(feats));
+  addGL("places", { id: "places", type: "circle", source: "places", paint: { "circle-color": ["get", "color"], "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 2, 15, 6], "circle-opacity": 0.85, "circle-stroke-color": "#0b1117", "circle-stroke-width": 1 } }, firstSymbol());
+  addGL("places", { id: "places-label", type: "symbol", source: "places", minzoom: 15, layout: { "text-field": ["concat", ["get", "icon"], " ", ["get", "name"]], "text-font": ["Montserrat SemiBold", "Open Sans Bold"], "text-size": 10.5, "text-offset": [0, 1], "text-anchor": "top", "text-max-width": 10, "text-optional": true }, paint: { "text-color": "#c3cfdb", "text-halo-color": "#0b1117", "text-halo-width": 1.4 } });
+  popupOnClick("places", (p, f) => `<div class="popup-title">${p.icon} ${esc(p.name)}</div><div class="popup-sub">${esc(p.kind)} · ${esc(p.sub)}</div>
+    ${p.extra ? `<div class="popup-sub" style="margin-top:4px">${esc(p.extra)}</div>` : ""}${forYou(f.geometry.coordinates)}
+    ${p.link ? `<div class="popup-src"><a style="color:#9fb7ff" target="_blank" rel="noopener" href="${esc(p.link)}">Website ↗</a></div>` : srcLine("Københavns Kommune")}`);
+  ok("places", counts.join(" · "));
+}
+
+/* Northern lights: NOAA's planetary Kp forecast (3-hour blocks), joined with Open-Meteo cloud cover. */
+async function loadAurora() {
+  source("aurora", "Northern lights", "NOAA SWPC planetary Kp forecast");
+  try {
+    const d = await getJSON("https://services.swpc.noaa.gov/products/noaa-planetary-k-index-forecast.json");
+    const rows = (Array.isArray(d[0]) ? d.slice(1).map((r) => ({ time_tag: r[0], kp: r[1], observed: r[2] })) : d)
+      .map((r) => ({ t: new Date(r.time_tag.replace(" ", "T") + "Z"), kp: +r.kp, kind: r.observed })).filter((r) => !isNaN(r.kp));
+    const now = Date.now(), next = rows.filter((r) => r.t.getTime() >= now - 3 * 3600e3 && r.t.getTime() <= now + 18 * 3600e3);
+    const peak = next.reduce((a, b) => (b.kp > a.kp ? b : a), next[0] || rows.at(-1));
+    const cur = [...rows].reverse().find((r) => r.t.getTime() <= now) || rows[0];
+    S.aurora = { rows, tonightMax: peak.kp, peakT: peak.t, nowKp: cur.kp };
+    ok("aurora", `Kp ${cur.kp.toFixed(1)} now · up to ${peak.kp.toFixed(1)} in the next 18 h`);
+  } catch (e) { fail("aurora", e); }
+}
+
 const LAZY = {
   toilets: once(async () => {
     source("toilets", "Public toilets", "kk.dk toiletafdelinger");
@@ -450,6 +566,8 @@ function renderNow(t = currentT()) {
   if (w) parts.push(`harbour ${w.temp.toFixed(1)}°`);
   if (S.co2) parts.push(`grid ${Math.round(S.co2.CO2Emission)} g CO₂/kWh`);
   if (S.lightning.length) parts.push(`⚡ ${S.lightning.length} strikes 24 h`);
+  if (S.picks.length && isNow) { const n = picksTonight().length; if (n) parts.push(`${n} scout picks tonight`); }
+  if (S.aurora && isNow) parts.push(`aurora Kp ${S.aurora.nowKp.toFixed(1)}${S.aurora.tonightMax >= 5 ? ` → ${S.aurora.tonightMax.toFixed(1)} ✦` : ""}`);
   if (S.weather?.daily && isNow) parts.push(`sunset ${fmtTime(new Date(S.weather.daily.sunset[0] * 1000))}`);
   $("now-line").innerHTML = parts.join(" · ") || "Live data unavailable right now";
 }
@@ -558,6 +676,9 @@ function lensSetData(id, data) { const s = lensMap?.getSource(id); if (s) s.setD
 
 /* ---------- Ask the city: answers computed in the browser from the live layers ---------- */
 const QUESTIONS = [
+  { q: "Best picks today?", run: askPicksToday },
+  { q: "Free this week?", run: askFree },
+  { q: "Northern lights tonight?", run: askAurora },
   { q: "Dry window for a run?", run: askRun },
   { q: "What's on in the city?", run: askHappening },
   { q: "Winter dip today?", run: askDip },
@@ -578,6 +699,61 @@ $("ask-options").addEventListener("click", async (e) => {
 });
 function ensure(cond, msg) { if (!cond) throw new Error(msg); }
 function showLayer(id) { if (!layerOn[id]) { layerOn[id] = true; document.querySelector(`.chip[data-id="${id}"]`)?.setAttribute("aria-pressed", "true"); applyVisibility(id); LAZY[id]?.(); } }
+
+function fitTo(pts) {
+  if (!pts.length) return;
+  const b = new maplibregl.LngLatBounds(pts[0], pts[0]); pts.forEach((p) => b.extend(p));
+  map.fitBounds(b, { padding: 90, maxZoom: 14 });
+}
+const pickLi = (e) => `<li><b>${e.pick ? "★ " : ""}${esc(e.title)}</b>, ${fmtDay(evStart(e))} ${fmtTime(evStart(e))} · ${esc(e.location.split(",")[0])}${e.ai?.expect ? `<div class="popup-sub">${esc(e.ai.expect)}</div>` : ""}</li>`;
+async function askPicksToday() {
+  ensure(S.picks.length, "The scout events file is unavailable.");
+  showLayer("picks");
+  const list = picksTonight();
+  const now = new Date(), later = S.picks.filter((e) => evStart(e) > now).sort((a, b) => evStart(a) - evStart(b));
+  if (!list.length) {
+    const next = later.slice(0, 4); fitTo(next.map((e) => [e.lon, e.lat]));
+    return { headline: "No scout picks left today; <em>next up</em>:", body: `<ol>${next.map(pickLi).join("")}</ol>`, evidence: ["Event scouts", "AI estimates"] };
+  }
+  fitTo(list.slice(0, 6).map((e) => [e.lon, e.lat]));
+  const free = list.filter((e) => e.ai?.price_dkk === 0).length;
+  return {
+    headline: `<em>${list.length}</em> scout events on today${free ? `, ${free} free (AI estimate)` : ""}`,
+    body: `<ol>${list.slice(0, 5).map(pickLi).join("")}</ol><div class="popup-sub">★ = auto-added by the scout. Ranked by scout score.</div>`,
+    evidence: ["Event scouts (Songkick, Meetup, Luma, IDA, KU, venues)", "AI estimates"],
+  };
+}
+async function askFree() {
+  ensure(S.picks.length, "The scout events file is unavailable.");
+  showLayer("picks");
+  const now = Date.now(), week = now + 7 * 864e5;
+  const free = S.picks.filter((e) => evEnd(e) > now && evStart(e) < week && (e.ai?.price_dkk === 0 || /\b(free|gratis)\b/i.test(e.cost)))
+    .sort((a, b) => evStart(a) - evStart(b));
+  ensure(free.length, "No free events found in the next 7 days.");
+  fitTo(free.slice(0, 8).map((e) => [e.lon, e.lat]));
+  const stated = free.filter((e) => /\b(free|gratis)\b/i.test(e.cost)).length;
+  return {
+    headline: `<em>${free.length}</em> free events in the next 7 days`,
+    body: `<ol>${free.slice(0, 6).map(pickLi).join("")}</ol><div class="popup-sub">${stated} say "free" in the listing; ${free.length - stated} are free by AI estimate, so check the event page.</div>`,
+    evidence: ["Event scouts", "AI price estimates"],
+  };
+}
+async function askAurora() {
+  ensure(S.aurora, "The NOAA Kp forecast is unavailable.");
+  const { tonightMax: kp, peakT, nowKp } = S.aurora;
+  const verdict = kp >= 7 ? "Good chance" : kp >= 6 ? "Possible" : kp >= 5 ? "Faint chance, low in the north" : "Unlikely";
+  const now = Date.now() / 1000, h = S.weather?.hourly, dl = S.weather?.daily;
+  const dark = h && dl ? h.time.map((t, k) => ({ t, c: h.cloud_cover?.[k] }))
+    .filter((x) => x.c != null && x.t >= now - 1800 && (x.t < dl.sunrise[0] || (x.t > dl.sunset[0] && x.t < dl.sunrise[1]))) : [];
+  const clearest = [...dark].sort((a, b) => a.c - b.c)[0];
+  return {
+    headline: `${verdict}: Kp up to <em>${kp.toFixed(1)}</em> around ${fmtTime(peakT)}`,
+    body: `<ol><li>Kp now ${nowKp.toFixed(1)}. Copenhagen usually needs Kp 6 or more; at Kp 5 the aurora can show low on the northern horizon from a dark spot.</li>
+      <li>${clearest ? `Clearest dark hour in the forecast: ${fmtTime(new Date(clearest.t * 1000))}, ${clearest.c}% cloud.` : "Cloud cover for tonight isn't available right now."}</li>
+      <li>Look north, away from city lights; the coast north of the city is darker than the centre.</li></ol>`,
+    evidence: ["NOAA SWPC Kp forecast", "Open-Meteo cloud cover"],
+  };
+}
 
 async function askRun() {
   ensure(S.weather, "The forecast source is unavailable.");
@@ -708,7 +884,8 @@ map.on("load", async () => {
   // Water first (plans and baths use it), weather alongside.
   await Promise.all([loadRadar(), loadWeather(), loadAir(), loadStations(), loadWater(), loadEnergy(), loadLightning()]);
   buildSteps();
-  await Promise.all([loadHappening(), loadFlights(), loadCameras()]);
+  await Promise.all([loadHappening(), loadFlights(), loadCameras(), loadPicks(), loadPlaces(), loadAurora()]);
+  Object.keys(LAZY).forEach((id) => layerOn[id] && LAZY[id]());
   renderNow();
   // Refresh live layers every 5 minutes while the page is open.
   setInterval(() => { loadStations(); loadEnergy(); loadCameras(); }, 5 * 60000);

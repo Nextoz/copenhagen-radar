@@ -1,0 +1,2058 @@
+{
+ "events": {
+  "0038c5dc9bf17064c5f7": {
+   "address": "Frederiksborggade 29, 1360 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Study and play poker with play money in a casual group.",
+   "good_for": [
+    "games",
+    "learning",
+    "meet people"
+   ],
+   "id": "0038c5dc9bf17064c5f7",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 30,
+   "setting": "indoor"
+  },
+  "0423244a02e92058193b": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "unknown",
+   "expect": "Charity fun run in Ahmedabad, India; not a Copenhagen event.",
+   "good_for": [
+    "outdoors"
+   ],
+   "id": "0423244a02e92058193b",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
+  "056206a01dc2af877d80": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Electro rock concert by Carpark North in Store VEGA.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "056206a01dc2af877d80",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "05978f7d9da19a7da641": {
+   "address": "Wibrandtsvej 4, 2300 København S",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Free Christmas poetry reading with atmospheric live soundscapes.",
+   "good_for": [
+    "poetry",
+    "music",
+    "christmas"
+   ],
+   "id": "05978f7d9da19a7da641",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "05ca26ee0e81aacdb8cd": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by City of the Sun at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "05ca26ee0e81aacdb8cd",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "08156d3764f643233ef3": {
+   "address": "Danas Pl. 13, 2000 Frederiksberg",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Christmas book swap social gathering hosted by Slow Burn Social.",
+   "good_for": [
+    "meet people",
+    "food"
+   ],
+   "id": "08156d3764f643233ef3",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 250,
+   "setting": "indoor"
+  },
+  "0877adbc8cbbf83b76a8": {
+   "address": "Kejsergade 1, 1155 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Romanian community Christmas drinks with a Secret Santa gift exchange.",
+   "good_for": [
+    "meet people",
+    "networking",
+    "food"
+   ],
+   "id": "0877adbc8cbbf83b76a8",
+   "language": "mixed",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "08bd7ec0c4668504a311": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters meeting with public speaking practice; registration required.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "08bd7ec0c4668504a311",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "09696a46e87fe8ae9d5b": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Proust reading salon with an actor reading from Sodoma og Gomorra II.",
+   "good_for": [
+    "literature",
+    "reading",
+    "culture"
+   ],
+   "id": "09696a46e87fe8ae9d5b",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0b22732b993d15506f7f": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Academic economics seminar with NYU researcher Sevgi Yuksel.",
+   "good_for": [
+    "learning",
+    "research",
+    "economics"
+   ],
+   "id": "0b22732b993d15506f7f",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0b7c0d5365e1f8062420": {
+   "address": "Guldbergsgade 8, 2200 København N",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Live concert with Joshua Idehen at Rust music venue.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "0b7c0d5365e1f8062420",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0c500161197faad89706": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Biga*Ranx at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "0c500161197faad89706",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0c6a4fcbdf066abc253f": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Draw quick portraits and mingle over cocktails in a creative setting.",
+   "good_for": [
+    "meet people",
+    "creative",
+    "dating"
+   ],
+   "id": "0c6a4fcbdf066abc253f",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "0cc19d21c2d2f861083f": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Live concert by Dylan LeBlanc at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "0cc19d21c2d2f861083f",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0e425c4d241e508d3291": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "large",
+   "expect": "Nordic music festival night showcasing four promising Scandinavian acts.",
+   "good_for": [
+    "live music",
+    "festival",
+    "discover artists"
+   ],
+   "id": "0e425c4d241e508d3291",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "10c33ce5ad2b43692644": {
+   "address": "Nikolaj Plads 10, 1067 København K",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Guided tour through the current exhibitions at Nikolaj Kunsthal.",
+   "good_for": [
+    "art",
+    "learning"
+   ],
+   "id": "10c33ce5ad2b43692644",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "11a79cdf0f22bf78e434": {
+   "address": "Papirøen 25, 1436 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Social city run starting at 25hours Hotel to meet new people.",
+   "good_for": [
+    "running",
+    "meet people",
+    "outdoors"
+   ],
+   "id": "11a79cdf0f22bf78e434",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
+  "143d733c7e4a1f97ee7e": {
+   "address": "Refshalevej 6, 1432 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Portugal. The Man at Amager Bio.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "143d733c7e4a1f97ee7e",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "179959725f4c060d107b": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Live concert by Mae at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "179959725f4c060d107b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "18811709df71866bf624": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Coworking session for the Copenhagen tech community to work and connect.",
+   "good_for": [
+    "networking",
+    "meet people"
+   ],
+   "id": "18811709df71866bf624",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "1b891a8393039bafc7ca": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Online talk on acoustical heritage in maritime history via Zoom.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "1b891a8393039bafc7ca",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "1c3189636ef4392143a4": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Artemas at VEGA.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "1c3189636ef4392143a4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "1c419606eefdfbd618ec": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Terra at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "1c419606eefdfbd618ec",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "1e0b3da4c9d28ab14541": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Anders Knudsen performs a Christmas special concert at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "1e0b3da4c9d28ab14541",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "246fe390ece634fc7d75": {
+   "address": "Øster Farimagsgade 5a, 1353 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Academic lecture on green transition, climate attitudes and radical right support.",
+   "good_for": [
+    "learning",
+    "research",
+    "politics"
+   ],
+   "id": "246fe390ece634fc7d75",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "2acdebd1c0efea3a73d4": {
+   "address": "Sydområdet 4B, 1440 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Metal concert with Tungsind, Offernat and Heksproces at Loppen.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "2acdebd1c0efea3a73d4",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 100,
+   "setting": "indoor"
+  },
+  "2d90463c4fadb63cfd6c": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Intimate duo blending synths and drums over jazzy, atmospheric grooves.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "2d90463c4fadb63cfd6c",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 100,
+   "setting": "indoor"
+  },
+  "2da9472e03591bf701c4": {
+   "address": "Ålborggade 20, 2100 København Ø",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Book club discussing Victorian Psycho over drinks at a brewery taproom.",
+   "good_for": [
+    "books",
+    "discussion",
+    "meet people"
+   ],
+   "id": "2da9472e03591bf701c4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "2dc58bf7425463b31842": {
+   "address": "Nyhavn 15, 1051 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Concert with Iranian kamancheh master Kayhan Kalhor at D15.",
+   "good_for": [
+    "live music",
+    "world music",
+    "late night"
+   ],
+   "id": "2dc58bf7425463b31842",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 49,
+   "setting": "indoor"
+  },
+  "2dd056c344ac15f27a0c": {
+   "address": "Ekvipagemestervej 10, 1438 København K",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "large",
+   "expect": "Christmas concert with Sissel Kyrkjebø at the Copenhagen Opera House.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "2dd056c344ac15f27a0c",
+   "language": "mixed",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "2ec6efdfb168709e0e1e": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Game industry session on making the most of conferences.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "2ec6efdfb168709e0e1e",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "2f718e0850dd11959f63": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Goodnight Texas at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "2f718e0850dd11959f63",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "3321f544360727bbd1c4": {
+   "address": "Bryghuspladsen 10, 1473 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "CopenhagenJS December edition with talks, food and community socialising.",
+   "good_for": [
+    "networking",
+    "learning",
+    "food"
+   ],
+   "id": "3321f544360727bbd1c4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "336934f014b381cf64fb": {
+   "address": "Fiolstræde 10, 1171 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Casual philosophy discussion group with rotating topics at a café.",
+   "good_for": [
+    "discussion",
+    "philosophy",
+    "meet people"
+   ],
+   "id": "336934f014b381cf64fb",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "342eed6e0400ed000e47": {
+   "address": "Lygten 2C, 2400 København NV",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Sustainability professionals meetup for changemakers to connect over drinks.",
+   "good_for": [
+    "networking",
+    "meet people"
+   ],
+   "id": "342eed6e0400ed000e47",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "34c696bd0d7074d3e1ba": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Discussion on AI governance as an enabler for value realisation.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "34c696bd0d7074d3e1ba",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "3546c5ad7a9e68fbc51d": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Widowspeak at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "3546c5ad7a9e68fbc51d",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "364ee013b76f0dea7fbf": {
+   "address": "Højbro Plads 8, 1200 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Free group run combined with networking for founders and operators.",
+   "good_for": [
+    "outdoors",
+    "networking",
+    "meet people"
+   ],
+   "id": "364ee013b76f0dea7fbf",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "outdoor"
+  },
+  "38b23e1bf2eed1e63829": {
+   "address": "Vestre Havnepromenade 9, 9000 Aalborg",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Leadership course module for students, held at IDA in Aalborg.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "38b23e1bf2eed1e63829",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "3a82c7040de8f2bca0f3": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Academic seminar on gender, class and mobility of domestic servants.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "3a82c7040de8f2bca0f3",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "3b051936d3ec2b10e723": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Librarians share winter reading tips over free refreshments.",
+   "good_for": [
+    "books",
+    "learning",
+    "meet people"
+   ],
+   "id": "3b051936d3ec2b10e723",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "3c3764e3a89db18d6be4": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Opening event for an innovation studio network focused on retail.",
+   "good_for": [
+    "networking",
+    "innovation",
+    "meet people"
+   ],
+   "id": "3c3764e3a89db18d6be4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "44c4d2b25ee1975e7529": {
+   "address": "Læderstræde 20, 1201 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Talk on authoritarianism, fossil capitalism and liberal-right alliances.",
+   "good_for": [
+    "learning",
+    "politics",
+    "discussion"
+   ],
+   "id": "44c4d2b25ee1975e7529",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "4552412d6911934dd5be": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Tara at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "4552412d6911934dd5be",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "4622315a77458241ce94": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Christmas songs reworked into groovy funk and soul-jazz by a quartet.",
+   "good_for": [
+    "live music",
+    "funk",
+    "christmas"
+   ],
+   "id": "4622315a77458241ce94",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 180,
+   "setting": "indoor"
+  },
+  "4c558ae5907807e2e5c0": {
+   "address": "Vester Farimagsgade 37A, 1606 København V",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Rust hack night themed around Advent of Code, with sponsored food.",
+   "good_for": [
+    "learning",
+    "food",
+    "networking"
+   ],
+   "id": "4c558ae5907807e2e5c0",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "54ba97e50db5e5d564da": {
+   "address": "Jernbane Allé 38, 2720 Vanløse",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters guest night to practice public speaking in a supportive group.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "54ba97e50db5e5d564da",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "568a434d9d5ca3463bfb": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Game industry talk on publishers and investors for indie developers.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "568a434d9d5ca3463bfb",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "57a83c115e62c3751a91": {
+   "address": "Vester Farimagsgade 37A, 1606 København V",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Scala talks with æbleskiver and gløgg in a relaxed holiday setting.",
+   "good_for": [
+    "learning",
+    "networking",
+    "food"
+   ],
+   "id": "57a83c115e62c3751a91",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "59edf178f6cbde3b2f06": {
+   "address": "Nørrebrogade 208, 2200 København N",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Talk on Danish culture with networking at Nørrebro Library.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "59edf178f6cbde3b2f06",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "5a3c80f0b4eccd697ff3": {
+   "address": "Søren Kierkegaards Plads 1, 1221 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Author talk on AI, political power and Europe's democratic future.",
+   "good_for": [
+    "learning",
+    "politics",
+    "discussion"
+   ],
+   "id": "5a3c80f0b4eccd697ff3",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "5a48fc4d8890200ba989": {
+   "address": "Bryghuspladsen 8, 1473 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "36-hour AI venture sprint taking founders from idea to MVP over a weekend.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "5a48fc4d8890200ba989",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "5b15596cf009b48defa8": {
+   "address": "Absalonsgade 5, 1658 København V",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Casual film discussion club meeting to talk about a chosen movie.",
+   "good_for": [
+    "film",
+    "meet people"
+   ],
+   "id": "5b15596cf009b48defa8",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "5d4e496257f06b3d0155": {
+   "address": "Læderstræde 20, 1201 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Academic talk on land, film and extraction politics with Becca Voelcker.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "5d4e496257f06b3d0155",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "61b86d115f01e928defb": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Product meetup on AI agents and security risks, with drinks and networking.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "61b86d115f01e928defb",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "67e470b61c50753fbb66": {
+   "address": "A.C. Meyers Vænge 15, 2450 København SV",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Bi-weekly hands-on hacking evening with pizza, open to beginners and experienced alike.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "food"
+   ],
+   "id": "67e470b61c50753fbb66",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "69f3c0ddc0587a3a67ad": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Collaborative evening working on Unity game projects with fellow developers.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "69f3c0ddc0587a3a67ad",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "6e49ae9d5dc960daf882": {
+   "address": "Karen Blixens Plads 16, 2300 København S",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "medium",
+   "expect": "Legal tech community meetup with talks on AI and the future of law.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "6e49ae9d5dc960daf882",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "6ef24b9abe6542dbf8ea": {
+   "address": "Fiolstræde 10, 1171 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Weekly practical philosophy meetup for critical thinkers to discuss ideas.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "6ef24b9abe6542dbf8ea",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "709ea0b1098f9e01c8a1": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Copenhagen blues quintet playing raw southern-style blues.",
+   "good_for": [
+    "live music",
+    "blues",
+    "late night"
+   ],
+   "id": "709ea0b1098f9e01c8a1",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 100,
+   "setting": "indoor"
+  },
+  "70f2acd7cd94e3d05aae": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Social fitness and networking event hosted by Hybrid Social in Copenhagen.",
+   "good_for": [
+    "networking",
+    "meet people"
+   ],
+   "id": "70f2acd7cd94e3d05aae",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 175,
+   "setting": "unknown"
+  },
+  "72a4f9229c7b680d534c": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Academic workshop on attention and distraction in the digital age.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "72a4f9229c7b680d534c",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "751cafa06b9aa69ab3dc": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Criminology lunch talk on prison renovation and carceral borders.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "751cafa06b9aa69ab3dc",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "78b53a90c39296439fa3": {
+   "address": "Rådhusstræde 13, 1466 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Open poetry slam welcoming both performers and audience.",
+   "good_for": [
+    "poetry",
+    "performance",
+    "meet people"
+   ],
+   "id": "78b53a90c39296439fa3",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "7cf583be38f9dc39d6a1": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Beginner course on getting started with AI tools, at IDA Hillerød.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "7cf583be38f9dc39d6a1",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "7fbc0ba2f349a8767290": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Lunch seminar on whether law leads or follows social trends.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "7fbc0ba2f349a8767290",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "81adf18f8937266c81d2": {
+   "address": "Nikolaj Plads 10, 1067 København K",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Evening art event exploring hidden connections at Nikolaj Kunsthal.",
+   "good_for": [
+    "art",
+    "meet people"
+   ],
+   "id": "81adf18f8937266c81d2",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "839eb74c1b175be5f744": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Inaugural lecture on social networks and how they sort people and things.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "839eb74c1b175be5f744",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "83ac4123223396b691af": {
+   "address": "Bispetorvet, 1167 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Guided walking tour exploring hygge culture while meeting new people.",
+   "good_for": [
+    "meet people",
+    "outdoors",
+    "learning"
+   ],
+   "id": "83ac4123223396b691af",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
+  "8a6b5b6c35450f0ac739": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Intimate dinner at a senior's lakeside home sharing Jamaican culture.",
+   "good_for": [
+    "food",
+    "meet people"
+   ],
+   "id": "8a6b5b6c35450f0ac739",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "8ab6ce6d44fad3972815": {
+   "address": "Flæsketorvet 13A, 1711 København V",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Casual bar night with games hosted by Dear World; free entry.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "games"
+   ],
+   "id": "8ab6ce6d44fad3972815",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "8d22815741f0d05423df": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Seminar on multigenerational effects of a natural disaster.",
+   "good_for": [
+    "learning",
+    "research",
+    "economics"
+   ],
+   "id": "8d22815741f0d05423df",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "91fa605e413bfe81c881": {
+   "address": "Vandkunsten 5, 1467 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Pyjamas-themed party with games, music and drinks.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "games"
+   ],
+   "id": "91fa605e413bfe81c881",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "93c6707957ad01a0a761": {
+   "address": "Falkoner Allé 54, 2000 Frederiksberg",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Small-group coffee talk on life fulfillment and personal reflection.",
+   "good_for": [
+    "meet people",
+    "reflection",
+    "conversation"
+   ],
+   "id": "93c6707957ad01a0a761",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9495a272de816f1f1631": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Academic sociology seminar on the moral constraints of social interaction.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "9495a272de816f1f1631",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9658c43457334c6fd319": {
+   "address": "Guldbergsgade 29F, 2200 København N",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Relaxed Christmas social for Python developers over drinks at BRUS.",
+   "good_for": [
+    "networking",
+    "meet people",
+    "learning"
+   ],
+   "id": "9658c43457334c6fd319",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "97771af2384517c99331": {
+   "address": "Vendersgade 23, 1363 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Quiet hour of focused writing alongside other writers at a hotel.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "97771af2384517c99331",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9847e3029c1b38b3751b": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Free author conversation with poet Janus Kodal about his new book.",
+   "good_for": [
+    "literature",
+    "talk",
+    "meet people"
+   ],
+   "id": "9847e3029c1b38b3751b",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "9a2d11f1e560144bd3af": {
+   "address": "Øster Farimagsgade 5A, 1353 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "SODAS data discussion with two researchers on computational social science.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "9a2d11f1e560144bd3af",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9b331469921344912d9d": {
+   "address": "Løngangstræde 37, 1468 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Talk on UX for business impact plus networking with French Tech Copenhagen.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "9b331469921344912d9d",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "9dda835c1a0a45097849": {
+   "address": "Jagtvej 227, 2100 København Ø",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Talk on how language shapes reality, meaning and politics.",
+   "good_for": [
+    "learning",
+    "discussion",
+    "language"
+   ],
+   "id": "9dda835c1a0a45097849",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9f7add6d19e9de41601d": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Swinging soul-jazz band playing straight to the dance floor.",
+   "good_for": [
+    "live music",
+    "soul",
+    "dancing"
+   ],
+   "id": "9f7add6d19e9de41601d",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a24ca154418e4b8c9c24": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Sitecore community event; separate official registration required to attend.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "a24ca154418e4b8c9c24",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a55e9ef1f31679d0d79c": {
+   "address": "Fælledvej 12, 2200 København N",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Casual Nørrebro meetup for neighbours to connect and chat.",
+   "good_for": [
+    "meet people",
+    "networking"
+   ],
+   "id": "a55e9ef1f31679d0d79c",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "a77c2cbcbb123891970e": {
+   "address": "Frederiksborggade 29, 1360 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Play-money Texas Hold'em poker night for learning and fun.",
+   "good_for": [
+    "games",
+    "learning",
+    "meet people"
+   ],
+   "id": "a77c2cbcbb123891970e",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 30,
+   "setting": "indoor"
+  },
+  "a77f2785ec1edcb3923e": {
+   "address": "Thoravej 29, 2400 København NV",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Poetry readings and discussion with British and Danish poets.",
+   "good_for": [
+    "live music",
+    "learning"
+   ],
+   "id": "a77f2785ec1edcb3923e",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 225,
+   "setting": "indoor"
+  },
+  "a8299d3b65795d1ef674": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Inaugural lecture on sociolinguistics in multilingual communities.",
+   "good_for": [
+    "learning",
+    "language",
+    "research"
+   ],
+   "id": "a8299d3b65795d1ef674",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a8d8ee03f979f173b47b": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Supper club for women discussing real estate and money over food.",
+   "good_for": [
+    "networking",
+    "finance",
+    "food"
+   ],
+   "id": "a8d8ee03f979f173b47b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "aa075c6d2498b3309190": {
+   "address": "Amagerfælledvej 108, 2300 København S",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Free knitting club to craft and connect at Zoku hotel.",
+   "good_for": [
+    "crafts",
+    "meet people",
+    "social"
+   ],
+   "id": "aa075c6d2498b3309190",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "ac96bb07ca24b7929d3b": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Sociology seminar on third-generation assimilation and second-generation union patterns.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "ac96bb07ca24b7929d3b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ada5f4c77476c34c9442": {
+   "address": "Pilestræde 65, 1112 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Classic book club meeting to discuss Steinbeck's East of Eden.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "ada5f4c77476c34c9442",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "afbfb507831d06aa3368": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Sonika at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "afbfb507831d06aa3368",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b0fb8801edad86e14d9d": {
+   "address": "Haifagade 3, 2150 København N",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Fintech pitches followed by networking with gløgg and Christmas cookies.",
+   "good_for": [
+    "networking",
+    "meet people",
+    "learning"
+   ],
+   "id": "b0fb8801edad86e14d9d",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b26c1f5aeb9797f2bcdd": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "In-person speed dating for singles aged 30-45 with 6-12 short dates.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "b26c1f5aeb9797f2bcdd",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 175,
+   "setting": "indoor"
+  },
+  "b2956bcb4b411fd67176": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Los Fabulosos Cadillacs at Poolen.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "b2956bcb4b411fd67176",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "b36225ccc0d81887d206": {
+   "address": "",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "German-language embodiment workshop on leadership via tango, held in Germany.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "b36225ccc0d81887d206",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "b368d79491169cdd7d58": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Moon Walker at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "b368d79491169cdd7d58",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b46709979886e3cd1f15": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Environmental economics seminar with guest researcher Florian Diekert.",
+   "good_for": [
+    "learning",
+    "research",
+    "economics"
+   ],
+   "id": "b46709979886e3cd1f15",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b84308b280d7d93a132b": {
+   "address": "Strandlodsvej 11e, 2300 København S",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Quiet focused writing session with other writers at a café.",
+   "good_for": [
+    "writing",
+    "focus",
+    "meet people"
+   ],
+   "id": "b84308b280d7d93a132b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b9d923da269371792017": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Free open jam night with a house band; bring your instrument.",
+   "good_for": [
+    "live music",
+    "jam session",
+    "late night"
+   ],
+   "id": "b9d923da269371792017",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "bbccaa1a9e260510fd05": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Live concert by Willow and Ski at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "bbccaa1a9e260510fd05",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "bec97c6ce16afddd0781": {
+   "address": "Linnés Allé 2, 2630 Taastrup",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Session on authorities, services and marketing for small businesses.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "bec97c6ce16afddd0781",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "c1d4208415bd32d0ac6e": {
+   "address": "Krystalgade 15, 1172 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Free author talk with poet Søren Ulrik Thomsen on time and memory.",
+   "good_for": [
+    "literature",
+    "talk",
+    "learning"
+   ],
+   "id": "c1d4208415bd32d0ac6e",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "c29091640b5d639fb3c4": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Draw portraits of new people over cocktails in a relaxed gallery setting.",
+   "good_for": [
+    "meet people",
+    "food"
+   ],
+   "id": "c29091640b5d639fb3c4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "c3258f2e32f31e168994": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Live concert by Deadnate at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "c3258f2e32f31e168994",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "c3703843bddafdb71ff1": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Online personality-matched speed dating for Copenhagen locals via Zoom.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "c3703843bddafdb71ff1",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "c5f0586006c9f9971c83": {
+   "address": "Krystalgade 15, 1172 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Book club discussion of Chaucer's Canterbury Tales and its influence on Shakespeare.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "c5f0586006c9f9971c83",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "cbb307b15051f6afffe9": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "unknown",
+   "expect": "Online webinar on why AI coding agents fail in production over time.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "cbb307b15051f6afffe9",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "cbe9edeb33e82874b5f6": {
+   "address": "Nybrogade 10, 1203 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Small curated roundtable discussion on AI topics in central Copenhagen.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "cbe9edeb33e82874b5f6",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "cc586f7cddaea4a2509b": {
+   "address": "Nørre Allé 7, 2200 København N",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "International poetry night with themed readings from various poets.",
+   "good_for": [
+    "poetry",
+    "performance",
+    "meet people"
+   ],
+   "id": "cc586f7cddaea4a2509b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 60,
+   "setting": "indoor"
+  },
+  "d5a8381119689f2e4a8e": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Jakob Sveistrup performs a Christmas show with seasonal songs.",
+   "good_for": [
+    "live music",
+    "family"
+   ],
+   "id": "d5a8381119689f2e4a8e",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 180,
+   "setting": "indoor"
+  },
+  "d7558f7086755e17822f": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Workshop on Danish meeting vocabulary and phrases for everyday use.",
+   "good_for": [
+    "learning",
+    "language",
+    "workshop"
+   ],
+   "id": "d7558f7086755e17822f",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "d852e994e7dfe455c342": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Open house giving insight into startup incubator life and entrepreneurship.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "d852e994e7dfe455c342",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "dd63b7dd59382b03fe9a": {
+   "address": "Leifsgade 9, 2300 København S",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Friendly Toastmasters meeting to practise public speaking and meet people.",
+   "good_for": [
+    "public speaking",
+    "learning",
+    "meet people"
+   ],
+   "id": "dd63b7dd59382b03fe9a",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "de599f17d1fb76ad71d6": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Paint miniature figurines with paints and figures provided at Bastard Café.",
+   "good_for": [
+    "crafts",
+    "games",
+    "meet people"
+   ],
+   "id": "de599f17d1fb76ad71d6",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "de8b6c771a9b21ba00c5": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "medium",
+   "expect": "Live concert by In Gowan Ring at Beta.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "de8b6c771a9b21ba00c5",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e08a91d177f97db9d0ee": {
+   "address": "Vester Farimagsgade 37A, 1606 København V",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Afternoon meetup for Scala developers to connect and share knowledge.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "e08a91d177f97db9d0ee",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e23aadad10d61fe95498": {
+   "address": "Frederiksholms Kanal 1, 1220 København K",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Relaxed coffee meetup for photographers to chat and network.",
+   "good_for": [
+    "meet people",
+    "networking",
+    "photography"
+   ],
+   "id": "e23aadad10d61fe95498",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e6450e1c77b5f9cbefe9": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Meetup for app founders on adapting to new FTC, Meta and Apple rules.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "e6450e1c77b5f9cbefe9",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "e73ddc0a0858ec084faf": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Hands-on workshop building off-grid LoRa messaging with MeshCore; ages 15+.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "e73ddc0a0858ec084faf",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "e833bfacc379efe616dc": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by nykolaes & Daniël Paul at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "e833bfacc379efe616dc",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e94a008f76376960c3dc": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Talk in Spanish on Zapatista rebellion and present-day politics.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "e94a008f76376960c3dc",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ec01547fdf1a8eedf3da": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Online video speed dating for career-minded Copenhagen singles via Zoom.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "ec01547fdf1a8eedf3da",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "ed1159aea7d3baf624dd": {
+   "address": "",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "small",
+   "expect": "Book launch reception for a new book on societal values.",
+   "good_for": [
+    "books",
+    "discussion",
+    "culture"
+   ],
+   "id": "ed1159aea7d3baf624dd",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ed535ccb6518772b3dbc": {
+   "address": "Nybrogade 28, 1203 København K",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Social club evening combining clay crafting with tiramisù.",
+   "good_for": [
+    "meet people",
+    "food"
+   ],
+   "id": "ed535ccb6518772b3dbc",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 295,
+   "setting": "indoor"
+  },
+  "ef11fedce8297c9af001": {
+   "address": "Amager Boulevard 70, 2300 København S",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "large",
+   "expect": "Red Hat conference on AI, automation and cloud with expert networking.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "ef11fedce8297c9af001",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ef25dcf096e59ba71d6d": {
+   "address": "",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Demo session followed by after-work networking at Minc.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "ef25dcf096e59ba71d6d",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "f13301fa662be46e4fdd": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "large",
+   "expect": "Live concert by Tony Bontana at Rust nightclub.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "f13301fa662be46e4fdd",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "f1573f632ad955c4555f": {
+   "address": "Øster Farimagsgade 5, 1353 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "medium",
+   "expect": "Book launch seminar on international politics of sex and Russian state homophobia.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "f1573f632ad955c4555f",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "f268127e34fa968a8fec": {
+   "address": "Nørrebrogade 208, 2200 København N",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Workshop on handling disagreement and communication in everyday situations.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "f268127e34fa968a8fec",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "f37bd6f2adf9c7bbd944": {
+   "address": "Kompagnistræde 11, 1208 København K",
+   "at": "2026-11-28T19:15:25+00:00",
+   "crowd": "small",
+   "expect": "Open mic poetry and spoken word night with sign-ups managed by hosts.",
+   "good_for": [
+    "live music",
+    "meet people",
+    "late night"
+   ],
+   "id": "f37bd6f2adf9c7bbd944",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "faad6a79a0ebc972b124": {
+   "address": "",
+   "at": "2026-11-28T19:15:49+00:00",
+   "crowd": "small",
+   "expect": "Intimate duo concert with guitarist Aske Jacoby and bassist Oliver McEwan.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "faad6a79a0ebc972b124",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 120,
+   "setting": "indoor"
+  },
+  "fab853fdc49e25092d47": {
+   "address": "Nikolaj Plads 10, 1067 København K",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "medium",
+   "expect": "Winter market with art and seasonal stalls inside Nikolaj Kunsthal.",
+   "good_for": [
+    "art",
+    "family",
+    "food"
+   ],
+   "id": "fab853fdc49e25092d47",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fc2cfd808ac146aa9875": {
+   "address": "Nikolaj Plads 10, 1067 København K",
+   "at": "2026-11-28T19:15:54+00:00",
+   "crowd": "small",
+   "expect": "Drop-in art workshop where visitors make their own creative work.",
+   "good_for": [
+    "art",
+    "family"
+   ],
+   "id": "fc2cfd808ac146aa9875",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fd1f62e8e85dd3fba681": {
+   "address": "Østerbrogade 103, 2100 København Ø",
+   "at": "2026-11-28T19:15:38+00:00",
+   "crowd": "medium",
+   "expect": "Free English improv comedy show with a Christmas theme.",
+   "good_for": [
+    "comedy",
+    "live performance",
+    "meet people"
+   ],
+   "id": "fd1f62e8e85dd3fba681",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  }
+ }
+}
