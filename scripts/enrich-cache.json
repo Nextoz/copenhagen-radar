@@ -16,6 +16,21 @@
    "price_dkk": 30,
    "setting": "indoor"
   },
+  "029264bd647e12a6fe02": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Free book club meeting on the fourth floor of the Central Library.",
+   "good_for": [
+    "meet people",
+    "learning"
+   ],
+   "id": "029264bd647e12a6fe02",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "0423244a02e92058193b": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -262,6 +277,21 @@
    "price_dkk": null,
    "setting": "outdoor"
   },
+  "13542f95af2fb710c1f4": {
+   "address": "Bernstorffsgade 5, 1577 København V",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Free breakfast talk on payroll platforms at Nimb Hotel.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "13542f95af2fb710c1f4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "143d733c7e4a1f97ee7e": {
    "address": "Refshalevej 6, 1432 København K",
    "at": "2026-11-28T19:15:49+00:00",
@@ -486,6 +516,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "327c1bcca1c3e1358b63": {
+   "address": "Gammel Strand 26, 1202 København K",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Free Christmas social with tech talk for psychologists.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "327c1bcca1c3e1358b63",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "3321f544360727bbd1c4": {
    "address": "Bryghuspladsen 10, 1473 København K",
    "at": "2026-11-28T19:15:25+00:00",
@@ -688,6 +734,21 @@
    "price_dkk": 180,
    "setting": "indoor"
   },
+  "477660828cf329e8f745": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Free hacking evening with PROSA at Aalborg University Copenhagen.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "477660828cf329e8f745",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "4c558ae5907807e2e5c0": {
    "address": "Vester Farimagsgade 37A, 1606 København V",
    "at": "2026-11-28T19:15:25+00:00",
@@ -747,6 +808,21 @@
    ],
    "id": "57a83c115e62c3751a91",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "57d641ef8686bb78181e": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Kontravoid and Spike Hellis play live at Beta.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "57d641ef8686bb78181e",
+   "language": "unknown",
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
@@ -935,6 +1011,22 @@
    "price_dkk": 175,
    "setting": "unknown"
   },
+  "723495dd288d0d13b25a": {
+   "address": "Krystalgade 22, 1172 København K",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Free event for mission-driven founders with talks and networking.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "723495dd288d0d13b25a",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "72a4f9229c7b680d534c": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -1052,6 +1144,21 @@
    "price_dkk": null,
    "setting": "outdoor"
   },
+  "88b68b49eb1a69b04e72": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Casual art-making session with cocktails and shared materials.",
+   "good_for": [
+    "meet people",
+    "learning"
+   ],
+   "id": "88b68b49eb1a69b04e72",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "8a6b5b6c35450f0ac739": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1081,6 +1188,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "8c4006a124fa612f661e": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Caroline Henderson performs a concert at Eliaskirken.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "8c4006a124fa612f661e",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "8d22815741f0d05423df": {
@@ -1115,6 +1236,37 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "92c771ee463809dcbf39": {
+   "address": "Charlotte Ammundsens Pl. 3, 1359 København K",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Poetry slam qualifier for the Danish championships with ten performers.",
+   "good_for": [
+    "live music",
+    "meet people",
+    "late night"
+   ],
+   "id": "92c771ee463809dcbf39",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "9335646e9d0ebaea685c": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Weekly social with easy board games and matched groups at Bastard Café.",
+   "good_for": [
+    "meet people",
+    "family"
+   ],
+   "id": "9335646e9d0ebaea685c",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "93c6707957ad01a0a761": {
    "address": "Falkoner Allé 54, 2000 Frederiksberg",
    "at": "2026-11-28T19:15:38+00:00",
@@ -1130,6 +1282,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "94187a9192fd584059aa": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "unknown",
+   "expect": "Watch party for AWS re:Invent sessions with fellow cloud enthusiasts.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "94187a9192fd584059aa",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "unknown"
   },
   "9495a272de816f1f1631": {
    "address": "Øster Farimagsgade 5, 1353 København K",
@@ -1253,6 +1420,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "9fc19820b35233d11fc6": {
+   "address": "Danneskiold-Samsøes Allé 51, 1434 København K",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Free game-industry gathering with talks and mingling for developers.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "9fc19820b35233d11fc6",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "a24ca154418e4b8c9c24": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1282,6 +1465,20 @@
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "indoor"
+  },
+  "a5d3d84d602e3271c455": {
+   "address": "Helgonavägen 3, Lund, Sweden",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Academic seminar on borders and political pedagogy, in Lund or on Zoom.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "a5d3d84d602e3271c455",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "mixed"
   },
   "a77c2cbcbb123891970e": {
    "address": "Frederiksborggade 29, 1360 København K",
@@ -1387,6 +1584,20 @@
    ],
    "id": "ada5f4c77476c34c9442",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ae20e17c1dfcb90d0fc9": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Jazz vocalist Sinne Eeg performs a concert at Christians Kirke.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "ae20e17c1dfcb90d0fc9",
+   "language": "unknown",
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
@@ -1542,6 +1753,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "bc30047af45a146c5f78": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Soul, R&B and danceable grooves at a festive music night.",
+   "good_for": [
+    "live music",
+    "late night",
+    "meet people"
+   ],
+   "id": "bc30047af45a146c5f78",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 120,
+   "setting": "indoor"
+  },
   "bec97c6ce16afddd0781": {
    "address": "Linnés Allé 2, 2630 Taastrup",
    "at": "2026-11-28T19:15:54+00:00",
@@ -1677,6 +1904,22 @@
    "price_dkk": 60,
    "setting": "indoor"
   },
+  "cda114b39cf89b66e821": {
+   "address": "Vester Farimagsgade 37A, 1606 København V",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "NixOS user group evening with talks or a casual hack session.",
+   "good_for": [
+    "learning",
+    "networking",
+    "meet people"
+   ],
+   "id": "cda114b39cf89b66e821",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "d5a8381119689f2e4a8e": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -1800,6 +2043,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "e5b0c99acadc6190e309": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters evening to practise public speaking in a supportive club.",
+   "good_for": [
+    "learning",
+    "networking",
+    "meet people"
+   ],
+   "id": "e5b0c99acadc6190e309",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "e6450e1c77b5f9cbefe9": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1825,6 +2084,21 @@
    ],
    "id": "e73ddc0a0858ec084faf",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "e757d4bd8f1322a46f0d": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Monthly free book club with refreshments at Sydhavnens Bibliotek.",
+   "good_for": [
+    "meet people",
+    "learning"
+   ],
+   "id": "e757d4bd8f1322a46f0d",
+   "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "indoor"
@@ -1993,6 +2267,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "f4e30c91eb26b6e09bbf": {
+   "address": "",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "medium",
+   "expect": "Nordic interdisciplinary conference on discourse and interaction.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "f4e30c91eb26b6e09bbf",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "faad6a79a0ebc972b124": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -2050,6 +2339,20 @@
    ],
    "id": "fd1f62e8e85dd3fba681",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fd3b9a927a6d7cfc0e66": {
+   "address": "Halfdansgade 1, 2300 København S",
+   "at": "2026-11-29T17:09:08+00:00",
+   "crowd": "small",
+   "expect": "Free yoga-related session with sign-up via Zen Lemon Yoga.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "fd3b9a927a6d7cfc0e66",
+   "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "indoor"

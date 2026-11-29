@@ -14,6 +14,13 @@
    "lon": 12.542926,
    "query": "A.C. Meyers Vænge 15, 2450 København SV"
   },
+  "Aalborg University Copenhagen": {
+   "kind": "amenity",
+   "label": "Aalborg Universitet i København, Frederikskaj, Sluseholmen, Sydhavnen, Carlsberg Byen, København, Københavns Kommune, Re",
+   "lat": 55.649255,
+   "lon": 12.543024,
+   "query": "Aalborg University Copenhagen"
+  },
   "Aalborg University Copenhagen, Building B, Room 0.06": {
    "kind": "amenity",
    "label": "Aalborg Universitet i København, Sydhavnsgade, Sluseholmen, Sydhavnen, Carlsberg Byen, København, Københavns Kommune, Re",
@@ -196,6 +203,13 @@
    "lon": 12.575065,
    "query": "Frederiksholms Kanal 1, 1220 CPH. K."
   },
+  "Christians Kirke": {
+   "kind": "amenity",
+   "label": "Christians Kirke, Strandgade, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1409, Danma",
+   "lat": 55.67233,
+   "lon": 12.58718,
+   "query": "Christians Kirke"
+  },
   "Copenhagen Main Library, Krystalgade 15, Copenhagen": {
    "kind": "place",
    "label": "15, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
@@ -217,6 +231,13 @@
    "lon": 12.553236,
    "query": "Danas Pl. 13, Frederiksberg"
   },
+  "Danneskiold-Samsøes Allé 51, København": {
+   "kind": "place",
+   "label": "51, Danneskiold-Samsøes Allé, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1434, Danmark",
+   "lat": 55.681496,
+   "lon": 12.604536,
+   "query": "Danneskiold-Samsøes Allé 51, København"
+  },
   "Det Kgl. Bibliotek": {
    "kind": "amenity",
    "label": "Det Kgl. Bibliotek, Christians Brygge, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 12",
@@ -237,6 +258,13 @@
    "lat": 55.682035,
    "lon": 12.602023,
    "query": "Ekvipagemestervej 10, 1438 København K"
+  },
+  "Eliaskirken": {
+   "kind": "amenity",
+   "label": "Eliaskirken, Vesterbro Torv, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1659, Danmark",
+   "lat": 55.671829,
+   "lon": 12.555426,
+   "query": "Eliaskirken"
   },
   "Enghavevej 40, 1674 København V": {
    "kind": "place",
@@ -315,6 +343,13 @@
    "lon": 12.560283,
    "query": "Fælledvej 12, København"
   },
+  "Gammel Strand 26, København": {
+   "kind": "place",
+   "label": "26, Gammel Strand, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1202, Danmark",
+   "lat": 55.677959,
+   "lon": 12.579199,
+   "query": "Gammel Strand 26, København"
+  },
   "Guldbergsgade 29F, 2200 København N": {
    "kind": "place",
    "label": "29F, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
@@ -343,6 +378,13 @@
    "lon": 12.595181,
    "query": "Haifagade 3"
   },
+  "Halfdansgade 1, København S": {
+   "kind": "place",
+   "label": "1, Halfdansgade, Postbyen, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 2300, Danmar",
+   "lat": 55.665582,
+   "lon": 12.575545,
+   "query": "Halfdansgade 1, København S"
+  },
   "Hovedbiblioteket": {
    "kind": "amenity",
    "label": "Hovedbiblioteket, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
@@ -363,6 +405,13 @@
    "lat": 55.67812,
    "lon": 12.579519,
    "query": "Højbro Plads 8, 1200 København K"
+  },
+  "Ibsens Hotel": {
+   "kind": "tourism",
+   "label": "Ibsens Hotel, Nansensgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1359, Danmark",
+   "lat": 55.684652,
+   "lon": 12.566266,
+   "query": "Ibsens Hotel"
   },
   "Ibsens Hotel, Vendersgade 23, 1363 København, Denmark, København": {
    "kind": "place",
@@ -447,6 +496,27 @@
    "lat": 55.680876,
    "lon": 12.573653,
    "query": "Krystalgade 15, 1172 København K"
+  },
+  "Krystalgade 22, København": {
+   "kind": "place",
+   "label": "22, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
+   "lat": 55.680678,
+   "lon": 12.571926,
+   "query": "Krystalgade 22, København"
+  },
+  "Kulturhuset Indre By": {
+   "kind": "amenity",
+   "label": "Kulturhuset Indre By, Charlotte Ammundsens Plads, Nørrevold, Kødbyen, København, Københavns Kommune, Region Hovedstaden,",
+   "lat": 55.683482,
+   "lon": 12.563874,
+   "query": "Kulturhuset Indre By"
+  },
+  "Kulturstationen Vanløse": {
+   "kind": "amenity",
+   "label": "Kulturstationen Vanløse, Frode Jakobsens Plads, Vanløse, København, Københavns Kommune, Region Hovedstaden, 2720, Danmar",
+   "lat": 55.686769,
+   "lon": 12.491679,
+   "query": "Kulturstationen Vanløse"
   },
   "Kulturstationen Vanløse, Jernbane Allé 38, Copenhagen": {
    "kind": "place",
@@ -559,6 +629,13 @@
    "lat": 55.678791,
    "lon": 12.581474,
    "query": "Nikolaj Plads 10, 1067 København K"
+  },
+  "Nimb Hotel, Bernstorffsgade 5, København": {
+   "kind": "place",
+   "label": "5, Bernstorffsgade, Postbyen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1577, Danmark",
+   "lat": 55.673606,
+   "lon": 12.566004,
+   "query": "Bernstorffsgade 5, København"
   },
   "Nybrogade 10, 1203 København K": {
    "kind": "place",
@@ -917,8 +994,12 @@
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
+  "Central Library": "2026-11-29T17:09:24+00:00",
+  "Cloud2 Denmark": "2026-11-29T17:09:12+00:00",
+  "Copenhagen Main Library": "2026-11-29T17:09:18+00:00",
   "D15": "2026-11-28T19:13:08+00:00",
   "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
+  "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
