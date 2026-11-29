@@ -1,41 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-11-29T03:01:57+01:00",
- "exported": "2026-11-29T17:07:00+00:00",
- "count": 98,
- "unplaced": 21,
+ "exported": "2026-11-29T19:50:51+00:00",
+ "count": 97,
+ "unplaced": 20,
  "placedByAiAddress": 11,
  "online_or_no_place": 17,
  "events": [
-  {
-   "id": "c3703843bddafdb71ff1",
-   "title": "Copenhagen Local Singles Interactive Speed Dating",
-   "start": "2026-11-29T19:00:00+01:00",
-   "end": "2026-11-29T20:00:00+01:00",
-   "location": "Langebrogade 1C",
-   "lat": 55.670586,
-   "lon": 12.580886,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "community",
-   "summary": "**💝 Speed Dating on Zoom – Personality Matched for Copenhagen Locals** Meet Copenhagen singles from home. We sort the matching, you just turn up. We match",
-   "why": "**💝 Speed Dating on Zoom – Personality Matched for Copenhagen Locals** Meet Copenhagen singles from home.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/snowshoe-strolls-and-socials/events/317465582/",
-   "ai": {
-    "setting": "unknown",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "meet people"
-    ],
-    "expect": "Online personality-matched speed dating for Copenhagen locals via Zoom.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "c5f0586006c9f9971c83",
    "title": "The Canterbury Tales",
