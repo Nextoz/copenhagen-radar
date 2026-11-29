@@ -122,8 +122,16 @@ function addMarker(group, lngLat, html, cls, popupHtml) {
   m.addTo(map); if (!layerOn[group]) el.style.display = "none";
   (htmlMarkers[group] ||= []).push(m); return m;
 }
+const popupLayers = [];
 function popupOnClick(layerId, html) {
-  map.on("click", layerId, (e) => { const f = e.features[0]; new maplibregl.Popup({ offset: 8, maxWidth: "290px" }).setLngLat(e.lngLat).setHTML(html(f.properties, f)).addTo(map); });
+  map.on("click", layerId, (e) => {
+    // With every layer on, one tap can hit several layers; only the topmost one opens a popup.
+    const hits = map.queryRenderedFeatures(e.point, { layers: popupLayers.filter((id) => map.getLayer(id)) });
+    if (hits.length && hits[0].layer.id !== layerId) return;
+    const f = e.features[0];
+    new maplibregl.Popup({ offset: 8, maxWidth: "290px" }).setLngLat(e.lngLat).setHTML(html(f.properties, f)).addTo(map);
+  });
+  popupLayers.push(layerId);
   map.on("mouseenter", layerId, () => (map.getCanvas().style.cursor = "pointer"));
   map.on("mouseleave", layerId, () => (map.getCanvas().style.cursor = ""));
 }
@@ -505,7 +513,7 @@ async function loadPlaces() {
   });
   if (!feats.length) return fail("places", res.find((r) => r.status === "rejected")?.reason || new Error("no places"));
   setGeo("places", fc(feats));
-  addGL("places", { id: "places", type: "circle", source: "places", paint: { "circle-color": ["get", "color"], "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 2, 15, 6], "circle-opacity": 0.85, "circle-stroke-color": "#0b1117", "circle-stroke-width": 1 } }, firstSymbol());
+  addGL("places", { id: "places", type: "circle", source: "places", paint: { "circle-color": ["get", "color"], "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 1.4, 13, 3, 15, 6], "circle-opacity": ["interpolate", ["linear"], ["zoom"], 11, 0.5, 14, 0.85], "circle-stroke-color": "#0b1117", "circle-stroke-width": 1 } }, firstSymbol());
   addGL("places", { id: "places-label", type: "symbol", source: "places", minzoom: 15, layout: { "text-field": ["concat", ["get", "icon"], " ", ["get", "name"]], "text-font": ["Montserrat SemiBold", "Open Sans Bold"], "text-size": 10.5, "text-offset": [0, 1], "text-anchor": "top", "text-max-width": 10, "text-optional": true }, paint: { "text-color": "#c3cfdb", "text-halo-color": "#0b1117", "text-halo-width": 1.4 } });
   popupOnClick("places", (p, f) => `<div class="popup-title">${p.icon} ${esc(p.name)}</div><div class="popup-sub">${esc(p.kind)} · ${esc(p.sub)}</div>
     ${p.extra ? `<div class="popup-sub" style="margin-top:4px">${esc(p.extra)}</div>` : ""}${forYou(f.geometry.coordinates)}
@@ -534,7 +542,8 @@ const LAZY = {
     try {
       const d = await getJSON(`${KK}&typeName=k101:toiletafdelinger&propertyName=kaldenavn_lokation,vejnavn_husnummer,bydel,wkb_geometry`);
       setGeo("toilets", d);
-      addGL("toilets", { id: "toilets", type: "circle", source: "toilets", paint: { "circle-color": "#b9c4cf", "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 2, 16, 6] } });
+      // Small at city zoom and drawn under the picks, so 300+ toilets don't bury them.
+      addGL("toilets", { id: "toilets", type: "circle", source: "toilets", paint: { "circle-color": "#b9c4cf", "circle-opacity": ["interpolate", ["linear"], ["zoom"], 11, 0.45, 14, 0.9], "circle-radius": ["interpolate", ["linear"], ["zoom"], 10, 1.2, 13, 2.5, 16, 6] } }, map.getLayer("places") ? "places" : firstSymbol());
       popupOnClick("toilets", (p) => `<div class="popup-title">🚻 ${esc(p.kaldenavn_lokation)}</div><div class="popup-sub">${esc(p.vejnavn_husnummer)} · ${esc(p.bydel)}</div>${srcLine("Københavns Kommune")}`);
       ok("toilets", `${d.features.length} toilets`);
     } catch (e) { fail("toilets", e); }
@@ -618,8 +627,6 @@ function busyAt(win) {
     demos: S.notices.filter((n) => n.haendelsestype !== "Vejarbejde" && onDuring(Date.parse(n.starttidspunkt), Date.parse(n.sluttidspunkt), win)).length,
   };
 }
-// A day label at least ~6% of the track away from "now", so the two never overlap.
-const tickGapOk = (i, nowIdx, n) => (i - nowIdx) / Math.max(1, n - 1) >= 0.06;
 const tickLeft = (i) => `calc(8px + (100% - 16px) * ${(i / Math.max(1, S.steps.length - 1)).toFixed(4)})`;
 function renderBusy() {
   S.busy = S.steps.map((st) => busyAt(stepWindow(st)));
@@ -637,12 +644,14 @@ function buildSteps() {
   slider.max = steps.length - 1;
   S.timeIndex = nowIdx;
   slider.value = S.timeIndex;
-  const marks = [{ i: nowIdx, label: "now" }];
+  // "now" ends at its position (over the radar past); each day label starts at its day's first step,
+  // so the two never collide and every day, Sunday included, gets a label.
+  const marks = [{ i: nowIdx, label: "now", cls: "tk-now" }];
   steps.forEach((st, i) => {
-    if (tickGapOk(i, nowIdx, steps.length) && dayKey(new Date(st.t * 1000)) !== dayKey(new Date(steps[i - 1].t * 1000)))
-      marks.push({ i, label: new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: TZ }).format(new Date(st.t * 1000)) });
+    if (i > nowIdx && dayKey(new Date(st.t * 1000)) !== dayKey(new Date(steps[i - 1].t * 1000)))
+      marks.push({ i, label: new Intl.DateTimeFormat("en-GB", { weekday: "short", timeZone: TZ }).format(new Date(st.t * 1000)), cls: i / (steps.length - 1) > 0.93 ? "tk-end" : "tk-day" });
   });
-  $("ticks").innerHTML = marks.map((m) => `<span style="left:${tickLeft(m.i)}">${m.label}</span>`).join("");
+  $("ticks").innerHTML = marks.map((m) => `<span class="${m.cls}" style="left:${tickLeft(m.i)}">${m.label}</span>`).join("");
   showStep(S.timeIndex);
 }
 function currentT() { return S.steps[S.timeIndex]?.t ?? Date.now() / 1000; }
@@ -662,7 +671,7 @@ function showStep(i) {
     $("time-note").textContent = (w ? `Forecast · ${w.precip > 0.05 ? `${w.precip.toFixed(1)} mm rain` : "dry"}${w.prob != null ? ` (${w.prob}%)` : ""}` : "Forecast") + busyTxt;
   }
   document.querySelectorAll("#busy i").forEach((el, k) => el.classList.toggle("cur", k === S.timeIndex));
-  drawAir(st.t); renderNow(st.t); applyTimeFilter();
+  drawAir(st.t); renderNow(st.t); applyTimeFilter(); rerunTimeAnswer();
 }
 $("slider").addEventListener("input", (e) => { stopPlay(); showStep(e.target.value); });
 let playTimer = null;
@@ -756,13 +765,66 @@ const QUESTIONS = [
 function renderAsk() {
   $("ask-options").innerHTML = QUESTIONS.map((x, i) => `<button data-i="${i}">${esc(x.q)}</button>`).join("");
 }
-$("ask-options").addEventListener("click", async (e) => {
-  const b = e.target.closest("button"); if (!b) return;
-  document.querySelectorAll("#ask-options button").forEach((x) => x.classList.toggle("active", x === b));
-  const box = $("ask-answer"); box.hidden = false; box.innerHTML = "<span class='popup-sub'>Working it out from the live layers…</span>";
-  try { const a = await QUESTIONS[+b.dataset.i].run(); box.innerHTML = `<div class="headline">${a.headline}</div>${a.body || ""}<div class="evidence">${(a.evidence || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`; }
+/* Ask card: on phones it starts collapsed to one line; the header expands it. An open answer
+ * closes with ✕, a second tap on its question, a tap on the map, or Esc. */
+const isPhone = () => matchMedia("(max-width: 760px)").matches;
+let askActive = -1, askRerun = null;
+function syncAskUi() {
+  const open = !$("ask").classList.contains("collapsed");
+  $("ask-q").setAttribute("aria-expanded", String(open));
+  $("ask-close").hidden = !(!$("ask-answer").hidden || (isPhone() && open));
+  layoutCards();
+}
+function setAskOpen(open) { $("ask").classList.toggle("collapsed", !open); syncAskUi(); }
+function closeAnswer() {
+  clearTimeout(askRerun); // a pending slider re-run must not reopen a closed answer
+  askActive = -1; $("ask-answer").hidden = true;
+  document.querySelectorAll("#ask-options button").forEach((x) => x.classList.remove("active"));
+  syncAskUi();
+}
+async function runAsk(i) {
+  askActive = i;
+  document.querySelectorAll("#ask-options button").forEach((x) => x.classList.toggle("active", +x.dataset.i === i));
+  const box = $("ask-answer"); box.hidden = false; box.innerHTML = "<span class='popup-sub'>Working it out from the live layers…</span>"; syncAskUi();
+  try { const a = await QUESTIONS[i].run(); box.innerHTML = `<div class="headline">${a.headline}</div>${a.body || ""}<div class="evidence">${(a.evidence || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>`; }
   catch (err) { box.innerHTML = `<div class="headline">Can't answer right now</div><div class="popup-sub">${esc(err.message)}</div>`; }
+  syncAskUi();
+}
+$("ask-options").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (+b.dataset.i === askActive && !$("ask-answer").hidden) return closeAnswer();
+  runAsk(+b.dataset.i);
 });
+$("ask-q").addEventListener("click", () => { if (isPhone()) setAskOpen($("ask").classList.contains("collapsed")); });
+$("ask-close").addEventListener("click", () => { if (!$("ask-answer").hidden) closeAnswer(); if (isPhone()) setAskOpen(false); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeAnswer(); document.querySelectorAll(".maplibregl-popup").forEach((p) => p.remove()); } });
+// A slider-time answer follows the slider (debounced).
+function rerunTimeAnswer() {
+  if (askActive < 0 || QUESTIONS[askActive].run !== askThen || $("ask-answer").hidden) return;
+  clearTimeout(askRerun);
+  askRerun = setTimeout(async () => {
+    if (askActive < 0 || $("ask-answer").hidden) return;
+    askThen.quiet = true; try { await runAsk(askActive); } finally { askThen.quiet = false; }
+  }, 300);
+}
+
+/* Cards are positioned from their real heights, so the Ask card sits above the time card and the
+ * map controls above both (the fixed 128px offset overlapped by 12px). */
+function layoutCards() {
+  const r = document.documentElement.style;
+  r.setProperty("--bottom-h", document.querySelector(".bottom").offsetHeight + "px");
+  r.setProperty("--ask-h", $("ask").offsetHeight + "px");
+}
+new ResizeObserver(layoutCards).observe(document.querySelector(".bottom"));
+new ResizeObserver(layoutCards).observe($("ask"));
+if (isPhone()) setAskOpen(false);
+// Crossing the phone/desktop width (rotation, resize): desktop always shows the card open.
+matchMedia("(max-width: 760px)").addEventListener("change", (e) => setAskOpen(!e.matches || !$("ask-answer").hidden));
+// Popups live inside the map's stacking context, below the cards; on phones they show as a bottom
+// sheet, and the Ask and time cards step aside while one is open.
+new MutationObserver(() => document.body.classList.toggle("sheet-open", Boolean(document.querySelector("#map .maplibregl-popup"))))
+  .observe($("map"), { childList: true, subtree: true });
+$("now-line").addEventListener("click", () => $("now-line").classList.toggle("open"));
 function ensure(cond, msg) { if (!cond) throw new Error(msg); }
 function showLayer(id) { if (!layerOn[id]) { layerOn[id] = true; document.querySelector(`.chip[data-id="${id}"]`)?.setAttribute("aria-pressed", "true"); applyVisibility(id); LAZY[id]?.(); } }
 
@@ -797,7 +859,7 @@ async function askThen() {
   const city = S.events.filter((e) => (e.aktivitet_start || "").slice(0, 10) <= day && (!e.aktivitet_slut || e.aktivitet_slut.slice(0, 10) >= day));
   const wx = weatherAt(win.from / 1000), from = new Date(win.from), to = new Date(win.to);
   showLayer("picks"); showLayer("happening");
-  fitTo([...picks.slice(0, 8).map((e) => [e.lon, e.lat]), ...demos.map((n) => centroid(n.geom)).filter(Boolean)]);
+  if (!askThen.quiet) fitTo([...picks.slice(0, 8).map((e) => [e.lon, e.lat]), ...demos.map((n) => centroid(n.geom)).filter(Boolean)]);
   return {
     headline: `${fmtDay(from)} ${fmtTime(from)}–${fmtTime(to)}: <em>${picks.length}</em> scout picks${demos.length ? `, <em>${demos.length}</em> demonstrations or street events` : ""}`,
     body: `<ol>${picks.slice(0, 5).map(pickLi).join("")}
@@ -962,7 +1024,11 @@ function planeIcon() {
 }
 
 renderChips(); renderAsk();
+// Tapping empty map closes an open answer (popups already close themselves).
+map.on("click", (e) => { if (!map.queryRenderedFeatures(e.point, { layers: popupLayers.filter((id) => map.getLayer(id)) }).length) closeAnswer(); });
 map.on("load", async () => {
+  // Start with the map credits folded into the ⓘ button on phones.
+  if (isPhone()) document.querySelector(".maplibregl-ctrl-attrib")?.classList.remove("maplibregl-compact-show");
   map.addImage("plane", planeIcon(), { pixelRatio: 2 });
   map.addImage("camera", cameraIcon(), { pixelRatio: 2 });
   // Water first (plans and baths use it), weather alongside.

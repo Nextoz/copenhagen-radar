@@ -26,7 +26,10 @@
   </header>
 
   <section class="card ask" id="ask">
-    <div class="ask-q" id="ask-q"><span class="spark">✦</span> Ask the city</div>
+    <div class="ask-head">
+      <button class="ask-q" id="ask-q" aria-expanded="true" aria-controls="ask-options"><span class="spark">✦</span> Ask the city</button>
+      <button class="icon-btn ask-close" id="ask-close" aria-label="Close" hidden>✕</button>
+    </div>
     <div class="ask-options" id="ask-options"></div>
     <div class="ask-answer" id="ask-answer" hidden></div>
   </section>

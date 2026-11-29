@@ -55,7 +55,9 @@ h1 .radar { color: var(--amber); }
 
 /* Ask the city */
 .ask { top: 16px; right: 16px; width: min(360px, calc(100vw - 32px)); padding: 14px 16px; }
-.ask-q { font-weight: 600; font-size: 14.5px; }
+.ask-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.ask-q { font: inherit; font-weight: 600; font-size: 14.5px; color: inherit; background: none; border: 0; padding: 0; text-align: left; cursor: default; }
+[hidden] { display: none !important; } /* .icon-btn sets display, which would override the hidden attribute */
 .spark { color: var(--amber); margin-right: 4px; }
 .ask-options { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .ask-options button {
@@ -77,8 +79,11 @@ h1 .radar { color: var(--amber); }
 .time-note { color: var(--muted); font-size: 12.5px; flex: 1; }
 .play { border: 0; background: var(--amber); color: #0b1117; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-size: 12px; }
 input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber); }
-.ticks { position: relative; height: 14px; color: var(--muted); font-size: 10.5px; font-variant-numeric: tabular-nums; }
-.ticks span { position: absolute; top: 0; transform: translateX(-50%); white-space: nowrap; }
+.ticks { position: relative; height: 15px; color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.ticks span { position: absolute; top: 0; white-space: nowrap; }
+.ticks span.tk-now { transform: translateX(-100%); padding-right: 3px; }
+.ticks span.tk-day { padding-left: 2px; }
+.ticks span.tk-end { left: auto !important; right: 0; }
 /* Busy bar: scout picks + demonstrations on at each slider step */
 .busy { display: flex; align-items: flex-end; gap: 1px; height: 20px; margin: 10px 8px -8px; }
 .busy i { flex: 1; min-width: 1px; background: rgba(126, 231, 168, 0.4); border-radius: 1px 1px 0 0; }
@@ -113,7 +118,8 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
   padding: 12px 14px; font-size: 13px; line-height: 1.45; max-width: 280px;
 }
 .maplibregl-popup-tip { border-top-color: #111a23 !important; border-bottom-color: #111a23 !important; }
-.maplibregl-popup-close-button { color: var(--muted); font-size: 16px; padding: 2px 6px; }
+.maplibregl-popup { z-index: 3; } /* above the map controls */
+.maplibregl-popup-close-button { color: var(--muted); font-size: 18px; width: 32px; height: 32px; }
 .cam-img { display: block; max-width: 100%; height: auto; border-radius: 8px; margin-bottom: 8px; background: #000; }
 .popup-title { font-weight: 650; margin-bottom: 2px; }
 .popup-sub { color: var(--muted); font-size: 12px; }
@@ -126,7 +132,7 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
 .pick-item .popup-title a:hover { text-decoration: underline; }
 .pick-item .for-you { color: #9ff0c0; margin-top: 6px; }
 .ai-est { margin-top: 6px; font-size: 12px; color: #c9d4de; }
-.ai-tag { display: inline-block; font-size: 10px; letter-spacing: .03em; text-transform: uppercase; color: #cdb8ff; border: 1px solid rgba(205,184,255,.45); border-radius: 6px; padding: 0 5px; margin-right: 4px; }
+.ai-tag { display: inline-block; font-size: 10.5px; letter-spacing: .03em; text-transform: uppercase; color: #cdb8ff; border: 1px solid rgba(205,184,255,.45); border-radius: 6px; padding: 0 5px; margin-right: 4px; }
 .maplibregl-ctrl-attrib { background: rgba(11,17,23,.7) !important; color: var(--muted); font-size: 10px; }
 .maplibregl-ctrl-attrib a { color: var(--muted); }
 
@@ -146,13 +152,37 @@ input[type=range] { width: 100%; margin: 10px 0 2px; accent-color: var(--amber);
 .lens-modes button.on { background: #e8eef3; color: #0b1117; }
 
 @media (max-width: 760px) {
-  .ask { top: auto; bottom: 128px; right: 16px; left: 16px; width: auto; padding: 10px 12px; }
-  .ask-options { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .ask-options button { white-space: nowrap; }
+  /* Ask card sits on the time card's real height (set by layoutCards) and starts collapsed. */
+  .ask { top: auto; bottom: calc(var(--bottom-h, 124px) + 24px); right: 16px; left: 16px; width: auto; padding: 4px 6px 4px 12px; }
+  .ask:not(.collapsed) { padding: 6px 8px 10px 12px; }
+  .ask-q { cursor: pointer; min-height: 40px; flex: 1; }
+  .ask.collapsed .ask-options, .ask.collapsed .ask-answer { display: none; }
+  .ask-q::after { content: " ▾"; color: var(--muted); }
+  .ask:not(.collapsed) .ask-q::after { content: " ▴"; }
+  .ask-options { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-top: 4px; }
+  .ask-options button { white-space: nowrap; min-height: 40px; }
   .ask-answer { max-height: 32vh; overflow: auto; }
   .bottom { width: calc(100vw - 32px); }
   .top { padding: 12px 14px 10px; }
+  /* The weather line: two lines, tap for all of it. */
+  .now { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+  .now.open { display: block; }
   .chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
-  .chip { flex: none; }
-  .maplibregl-ctrl-bottom-right { bottom: 210px; }
+  .chip { flex: none; min-height: 40px; }
+  /* Fade the right edge so the sideways-scrolling rows look scrollable. */
+  .chips, .ask-options { -webkit-mask-image: linear-gradient(to right, #000 86%, transparent); mask-image: linear-gradient(to right, #000 86%, transparent); }
+  .icon-btn { min-width: 40px; height: 40px; }
+  .play { width: 40px; height: 40px; font-size: 14px; }
+  .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+  .maplibregl-ctrl-bottom-right { bottom: calc(var(--bottom-h, 124px) + var(--ask-h, 48px) + 32px); }
+  /* Popups become a bottom sheet; the Ask and time cards step aside while one is open. */
+  .maplibregl-popup { position: fixed !important; left: 8px !important; right: 8px !important; top: auto !important;
+    bottom: calc(8px + env(safe-area-inset-bottom, 0px)) !important; transform: none !important; max-width: none !important; }
+  .maplibregl-popup-tip { display: none; }
+  .maplibregl-popup-content { max-width: none; max-height: 58vh; overflow-y: auto; padding: 14px 48px 14px 16px; box-shadow: 0 -8px 30px rgba(0,0,0,.55); }
+  .maplibregl-popup-close-button { width: 44px; height: 44px; font-size: 22px; }
+  .picks-pop { max-height: none; overflow: visible; }
+  .pick-item .popup-title a { display: inline-block; padding: 6px 0; }
+  .cam-img { max-height: 30vh; width: auto; margin: 0 auto 8px; }
+  body.sheet-open .ask, body.sheet-open .bottom, body.sheet-open .maplibregl-ctrl-bottom-right { visibility: hidden; }
 }
