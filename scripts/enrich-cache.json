@@ -765,6 +765,50 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "4d9bcda347245e4acb52": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "medium",
+   "expect": "Spoken-word poetry slam evening focused on performance rather than competition.",
+   "good_for": [
+    "spoken word",
+    "meet people"
+   ],
+   "id": "4d9bcda347245e4acb52",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "4f4a0fcca126feb8aedb": {
+   "address": "Amagerbrogade 143, 2300 København S",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "large",
+   "expect": "Portugal. The Man play their Denali Tour live at Amager Bio.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "4f4a0fcca126feb8aedb",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "5207f865f994ee3cf8b4": {
+   "address": "Carsten Niebuhrs Gade 1, 1577 København V",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Virtual speed dating on Zoom pairing Copenhagen singles for short one-on-one chats.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "5207f865f994ee3cf8b4",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "54ba97e50db5e5d564da": {
    "address": "Jernbane Allé 38, 2720 Vanløse",
    "at": "2026-11-28T19:15:25+00:00",
@@ -794,6 +838,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "56c607970240729eacae": {
+   "address": "Vester Farimagsgade 19, 1606 København V",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Hosted online speed dating rounds on Zoom for Copenhagen singles by age group.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "56c607970240729eacae",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "57a83c115e62c3751a91": {
@@ -904,6 +962,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "5fd16c0b6aabccb1c113": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Free board game night; come alone and staff seat you with others to play.",
+   "good_for": [
+    "meet people",
+    "family"
+   ],
+   "id": "5fd16c0b6aabccb1c113",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "61b86d115f01e928defb": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -933,6 +1006,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "68a524e966fb9cc43a43": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Talk on using AI for SDLC automation and quality assurance in complex software.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "68a524e966fb9cc43a43",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "69f3c0ddc0587a3a67ad": {
@@ -1050,6 +1138,21 @@
     "learning"
    ],
    "id": "751cafa06b9aa69ab3dc",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "77a6e1a3856ecb138b02": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Casual pre-Christmas meetup at a new metal bar with cocktails.",
+   "good_for": [
+    "meet people",
+    "late night"
+   ],
+   "id": "77a6e1a3856ecb138b02",
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
@@ -1359,6 +1462,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "98fadbb3cc46a46b3afd": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Open house giving insight into startup life with a physical startup incubator.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "98fadbb3cc46a46b3afd",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "9a2d11f1e560144bd3af": {
    "address": "Øster Farimagsgade 5A, 1353 København K",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1386,6 +1504,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "9bdc5868a725ec4d617c": {
+   "address": "Gammel Kongevej 22, 1610 København V",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Online Zoom speed dating for Copenhagen locals, matched by age and personality.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "9bdc5868a725ec4d617c",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "9dda835c1a0a45097849": {
@@ -1707,6 +1839,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "b50f697eeefd45098563": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Group mountain bike ride on forest trails north of Copenhagen; bring bike and helmet.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "b50f697eeefd45098563",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
   "b84308b280d7d93a132b": {
    "address": "Strandlodsvej 11e, 2300 København S",
    "at": "2026-11-28T19:15:38+00:00",
@@ -1858,6 +2005,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "c7f886d6e47adefc84ea": {
+   "address": "Topstykket 20, 2450 København SV",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "English-language sound bath with meditation and prayer on the Church Ship.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "c7f886d6e47adefc84ea",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "cbb307b15051f6afffe9": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1916,6 +2078,21 @@
    ],
    "id": "cda114b39cf89b66e821",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "ced896216d1c821c6839": {
+   "address": "",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Inge Andersen Trio play swinging jazz, bossa and ballads in a cozy setting.",
+   "good_for": [
+    "live music",
+    "food"
+   ],
+   "id": "ced896216d1c821c6839",
+   "language": "da",
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
@@ -2146,6 +2323,21 @@
    "price_dkk": null,
    "setting": "unknown"
   },
+  "ecaacb1d95bdd43a21b8": {
+   "address": "Arni Magnussons Gade 2, 1577 København V",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "large",
+   "expect": "Full-day conference on digital marketing, technology and strategy for decision-makers.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "ecaacb1d95bdd43a21b8",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "ed1159aea7d3baf624dd": {
    "address": "",
    "at": "2026-11-28T19:15:38+00:00",
@@ -2277,6 +2469,21 @@
     "networking"
    ],
    "id": "f4e30c91eb26b6e09bbf",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "f6de02bf73975dd1ebeb": {
+   "address": "Ved Stranden 26, 1061 København K",
+   "at": "2026-11-30T12:37:50+00:00",
+   "crowd": "small",
+   "expect": "Hosted online speed dating for Copenhagen singles, despite the listed street address.",
+   "good_for": [
+    "meet people",
+    "networking"
+   ],
+   "id": "f6de02bf73975dd1ebeb",
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,

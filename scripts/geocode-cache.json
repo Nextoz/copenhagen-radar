@@ -1,11 +1,39 @@
 {
  "hits": {
+  "1 Carsten Niebuhrs Gade, Carsten Niebuhrs Gade 1, 1577 København, Denmark, Copenhagen": {
+   "kind": "place",
+   "label": "1, Carsten Niebuhrs Gade, Postbyen, Islands Brygge, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1577, Da",
+   "lat": 55.668257,
+   "lon": 12.570226,
+   "query": "Carsten Niebuhrs Gade 1, 1577 København"
+  },
+  "19 Vester Farimagsgade, Vester Farimagsgade 19, 1606 København, Denmark, Copenhagen": {
+   "kind": "place",
+   "label": "19, Vester Farimagsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1606, Danmark",
+   "lat": 55.676964,
+   "lon": 12.561891,
+   "query": "Vester Farimagsgade 19, 1606 København"
+  },
+  "22 Gammel Kongevej, Gl. Kongevej 22, 1610 København, Denmark, København": {
+   "kind": "tertiary",
+   "label": "Gammel Kongevej, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1610, Danmark",
+   "lat": 55.673737,
+   "lon": 12.555808,
+   "query": "Gl. Kongevej 22, 1610 København"
+  },
   "25hours Hotel, Papirøen 25, 1436 Copenhagen, Copenhagen": {
    "kind": "place",
    "label": "25, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmark",
    "lat": 55.679251,
    "lon": 12.599663,
    "query": "Papirøen 25, 1436 Copenhagen"
+  },
+  "26 Ved Stranden, Ved Stranden 26, 1061 København, Denmark, København": {
+   "kind": "road",
+   "label": "Ved Stranden, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1061, Danmark",
+   "lat": 55.67754,
+   "lon": 12.580887,
+   "query": "Ved Stranden 26, 1061 København"
   },
   "A.C. Meyers Vænge 15, 2450 København SV": {
    "kind": "place",
@@ -69,6 +97,13 @@
    "lat": 55.65672,
    "lon": 12.591758,
    "query": "Amagerfælledvej 108, København"
+  },
+  "Arni Magnussons Gade 2, 1577 København V": {
+   "kind": "place",
+   "label": "2, Arni Magnussons Gade, Postbyen, Islands Brygge, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1577, Dan",
+   "lat": 55.665886,
+   "lon": 12.565971,
+   "query": "Arni Magnussons Gade 2, 1577 København V"
   },
   "BLOX": {
    "kind": "building",
@@ -160,6 +195,13 @@
    "lat": 55.672104,
    "lon": 12.578912,
    "query": "Bryghuspladsen 8, København"
+  },
+  "Bygul": {
+   "kind": "amenity",
+   "label": "Bygul, Egilsgade, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 1559, Danmark",
+   "lat": 55.665862,
+   "lon": 12.578547,
+   "query": "Bygul"
   },
   "CSS, Øster Farimagsgade 5, (lokale 26.1.21B), 1353 Kbh K": {
    "kind": "place",
@@ -384,6 +426,13 @@
    "lat": 55.665582,
    "lon": 12.575545,
    "query": "Halfdansgade 1, København S"
+  },
+  "Hareskov st.": {
+   "kind": "highway",
+   "label": "Hareskov St., Stationsvej, Hareskovby, Furesø Kommune, Region Hovedstaden, 2730, Danmark",
+   "lat": 55.765355,
+   "lon": 12.406878,
+   "query": "Hareskov st."
   },
   "Hovedbiblioteket": {
    "kind": "amenity",
@@ -861,6 +910,13 @@
    "lon": 12.597135,
    "query": "Sydområdet 4B, 1440 København K"
   },
+  "The Church Ship, Topstykket 20, 2450 København SV": {
+   "kind": "place",
+   "label": "20, Topstykket, Teglholmen, Sydhavnen, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 2450, Danmark",
+   "lat": 55.652504,
+   "lon": 12.555563,
+   "query": "Topstykket 20, 2450 København SV"
+  },
   "Thoravej 29, 2400 København NV": {
    "kind": "place",
    "label": "29, Thoravej, Utterslev, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
@@ -938,6 +994,13 @@
    "lon": 12.566673,
    "query": "Vester Voldgade 8, 1552 København V"
   },
+  "Vintønden": {
+   "kind": "amenity",
+   "label": "Vintønden, Godthåbsvej, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1951, Danmark",
+   "lat": 55.687632,
+   "lon": 12.527984,
+   "query": "Vintønden"
+  },
   "Wibrandtsvej 4, 2300 København S": {
    "kind": "place",
    "label": "4, Wibrandtsvej, Sundbyøster, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
@@ -995,6 +1058,7 @@
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
   "Central Library": "2026-11-29T17:09:24+00:00",
+  "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2026-11-30T12:37:54+00:00",
   "Cloud2 Denmark": "2026-11-29T17:09:12+00:00",
   "Copenhagen Main Library": "2026-11-29T17:09:18+00:00",
   "D15": "2026-11-28T19:13:08+00:00",
@@ -1013,9 +1077,12 @@
   "Online on Zoom": "2026-11-28T19:14:17+00:00",
   "Ordkælv & Poesiens Hus @Thoravej 29": "2026-11-28T19:11:11+00:00",
   "Paludan Bogcafe": "2026-11-28T19:10:47+00:00",
+  "River Fun Fiesta, Nid, Pujya Pramukh Swami Maharaj Marg, west, Paldi, Ahmedabad, Gujarat, India": "2026-11-30T12:38:27+00:00",
+  "SDU Sønderborg": "2026-11-30T12:38:29+00:00",
   "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
   "Store VEGA": "2026-11-28T19:13:51+00:00",
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
+  "Tivoli Hotel & Congress Center": "2026-11-30T12:38:14+00:00",
   "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-11-28T19:11:34+00:00",
   "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
   "Webinar · Online": "2026-11-28T19:10:41+00:00"
