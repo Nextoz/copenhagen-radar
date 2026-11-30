@@ -73,7 +73,7 @@ const S = {
 /* ---------- map ---------- */
 const map = new maplibregl.Map({
   container: "map", style: STYLE, center: CPH, zoom: 12.3, minZoom: 9, maxZoom: 18,
-  attributionControl: { compact: true, customAttribution: 'Webcams <a href="https://www.windy.com/webcams" target="_blank" rel="noopener">Windy.com</a> · Road cameras Trafikverket' },
+  attributionControl: { compact: true, customAttribution: 'Webcams <a href="https://www.windy.com/webcams" target="_blank" rel="noopener">Windy.com</a> · Road cameras Trafikverket · Pylon cameras Øresundsbron · Weathercams Webcam Galore' },
 });
 map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
 map.addControl(new maplibregl.GeolocateControl({ trackUserLocation: false }), "bottom-right");
@@ -369,12 +369,30 @@ async function loadEnergy() {
   SOURCES.energy.note = `${Math.round(S.co2.CO2Emission)} g CO₂/kWh · ${d.live ? "live" : "snapshot " + ago(new Date(d.fetched))}`; renderSources();
 }
 
-/* Cameras: public webcams (Windy) and official road cameras (Trafikverket).
- * Both need keys, so they come only from the server endpoints. */
+/* Cameras: public webcams (Windy) and official road cameras (Trafikverket), which need keys
+ * and come only from the server endpoints, plus a few public cameras that are not on Windy.
+ * Those are plain image URLs published by their operators, so they work on every version.
+ * Checked live on 30 Nov 2026. Øresundsbron rejects query strings (HTTP 400), so no cache-busting. */
+const FIXED_CAMS = [
+  { id: "oresund-pylon-west", title: "Øresund Bridge pylon camera, facing west", city: "Øresundsbron",
+    lat: 55.5760, lon: 12.8234, image: "https://www.oresundsbron.com/cams/pylonwest",
+    every: "updates every 10 s", credit: "Øresundsbron", detail: "https://www.oresundsbron.com/en/pylon-camera" },
+  { id: "oresund-pylon-east", title: "Øresund Bridge pylon camera, facing east", city: "Øresundsbron",
+    lat: 55.5744, lon: 12.8306, image: "https://www.oresundsbron.com/cams/pyloneast",
+    every: "updates every 10 s", credit: "Øresundsbron", detail: "https://www.oresundsbron.com/en/pylon-camera" },
+  { id: "herlev-vejret", title: "Herlev weather station sky camera", city: "Herlev",
+    lat: 55.72271, lon: 12.44124, image: "https://images.webcamgalore.com/5153-current-webcam-Herlev.jpg",
+    every: "about hourly", credit: "Herlev Vejret via Webcam Galore", detail: "https://www.webcamgalore.com/webcam/Denmark/Herlev/5153.html" },
+  { id: "karlstrup-vejr", title: "Karlstrup weather station camera", city: "Karlstrup",
+    lat: 55.5526, lon: 12.2032, image: "https://images.webcamgalore.com/25873-current-webcam-Karlstrup.jpg",
+    every: "about hourly", credit: "Karlstrup Weather Station via Webcam Galore", detail: "https://www.webcamgalore.com/webcam/Denmark/Karlstrup/25873.html" },
+];
+const camLabel = (c) => c.src === "windy" ? "Windy Webcams" : c.src === "trafikverket" ? "Trafikverket" : c.credit;
 S.cameras = [];
 async function loadCameras() {
   source("webcams", "Webcams", "Windy Webcams, public webcams");
   source("roadcams", "Road cameras", "Trafikverket, Øresund side");
+  source("fixedcams", "Other cameras", "Øresundsbron pylons, Herlev and Karlstrup weather stations");
   const [w, t] = await Promise.allSettled([getJSON("api/webcams"), getJSON("api/trafikcams")]);
   const why = (r) => {
     const m = String(r.reason?.message || r.reason);
@@ -391,6 +409,8 @@ async function loadCameras() {
     t.value.cameras.forEach((c) => cams.push({ ...c, src: "trafikverket" }));
     ok("roadcams", `${t.value.cameras.length} road cameras`, new Date(t.value.fetched));
   } else fail("roadcams", t.status === "fulfilled" ? t.value.error : why(t));
+  FIXED_CAMS.forEach((c) => cams.push({ ...c, src: "fixed" }));
+  ok("fixedcams", `${FIXED_CAMS.length} cameras`);
   S.cameras = cams;
   setGeo("cameras", fc(cams.map((c) => pointF(c.lon, c.lat, c))));
   addGL("cameras", { id: "cameras", type: "symbol", source: "cameras", layout: { "icon-image": "camera", "icon-size": ["interpolate", ["linear"], ["zoom"], 9, 0.5, 14, 0.85], "icon-allow-overlap": true } });
@@ -400,7 +420,9 @@ function cameraPopup(p) {
   const when = p.updated && p.updated !== "null" ? fmtTime(new Date(p.updated)) : "";
   const credit = p.src === "windy"
     ? `Webcam via <a style="color:#ff9fc8" target="_blank" rel="noopener" href="${esc(p.detail || "https://www.windy.com/webcams")}">Windy.com</a>`
-    : "Trafikverket road camera";
+    : p.src === "fixed"
+      ? `Camera: <a style="color:#ff9fc8" target="_blank" rel="noopener" href="${esc(p.detail)}">${esc(p.credit)}</a> · ${esc(p.every)}`
+      : "Trafikverket road camera";
   return `<img class="cam-img" src="${esc(p.image)}" alt="Live view: ${esc(p.title)}" loading="lazy">
     <div class="popup-title">📷 ${esc(p.title)}</div>${p.city ? `<div class="popup-sub">${esc(p.city)}</div>` : ""}
     ${forYou([+p.lon, +p.lat])}<div class="popup-src">${credit}${when ? " · image " + when : ""}</div>`;
@@ -988,7 +1010,7 @@ async function askNearestCam() {
     headline: `Live view: <em>${esc(c.title)}</em>`,
     body: `<ol><li>Nearest public camera to the middle of the map, ${c.d.toFixed(1)} km away. Pan the map and ask again.</li>
       <li>${S.cameras.length} public cameras on the map; tap any pink pin for its live image.</li></ol>`,
-    evidence: [c.src === "windy" ? "Windy Webcams" : "Trafikverket", c.updated ? "image " + fmtTime(new Date(c.updated)) : "live"],
+    evidence: [camLabel(c), c.updated ? "image " + fmtTime(new Date(c.updated)) : "live"],
   };
 }
 async function askFlights() {

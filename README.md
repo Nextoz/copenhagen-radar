@@ -23,6 +23,7 @@ Static site plus a few small Cloudflare Pages Functions in `functions/api/`. The
 | CO₂ and spot price, DK2 | Energi Data Service | `/api/energy` (often HTTP 429 from Cloudflare's IPs; no browser CORS), snapshot fallback |
 | Public webcams (~78 within 80 km) | Windy Webcams API v3 | `/api/webcams`, needs `WINDY_API_KEY` |
 | Road cameras, Øresund side | Trafikverket | `/api/trafikcams`, needs `TRAFIKVERKET_API_KEY` |
+| Øresund Bridge pylon cameras (2), Herlev and Karlstrup weather-station cameras | Øresundsbron, Webcam Galore | fixed image URLs in `app.js` (`FIXED_CAMS`), live in browser, no key |
 | Scout picks (events) | Owner's event scouts (Songkick, Meetup, Luma, IDA, KU, venues), places from OpenStreetMap Nominatim, AI estimates (DeepSeek or Claude) | `data/scout-events.json`, exported from the vault; AI values are labelled as estimates |
 | Places: libraries, culture houses, recycling, playgrounds, dog areas | Københavns Kommune WFS | live |
 | Northern lights (Kp) | NOAA SWPC planetary Kp forecast | live |
@@ -50,6 +51,6 @@ Then open http://localhost:8000. Open-Meteo rate-limits per IP, so after many re
 
 Local run with the functions: put the keys in `.dev.vars` (git-ignored) and run `npx wrangler pages dev .`.
 
-The GitHub Pages workflow in `.github/workflows/pages.yml` still deploys a static mirror without cameras.
+The GitHub Pages workflow in `.github/workflows/pages.yml` still deploys a static mirror without the Windy and Trafikverket cameras (the fixed cameras work there too).
 
 MapLibre GL JS 4.7.1 is vendored in `vendor/` (BSD-3-Clause).
