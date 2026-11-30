@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-11-30T13:15:26+01:00",
- "exported": "2026-11-30T12:37:37+00:00",
+ "exported": "2026-11-30T14:56:47+00:00",
  "count": 111,
  "unplaced": 19,
  "placedByAiAddress": 15,
- "online_or_no_place": 19,
+ "online_or_no_place": 17,
  "events": [
   {
    "id": "3a82c7040de8f2bca0f3",
