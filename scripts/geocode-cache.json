@@ -140,6 +140,13 @@
    "lon": 12.540157,
    "query": "Bastard Café Nørrebro"
   },
+  "Bastard Café Valby": {
+   "kind": "amenity",
+   "label": "Bastard Café Valby, Valgårdsvej, Valby Maskinfabrik, Valby, København, Københavns Kommune, Region Hovedstaden, 1805, Dan",
+   "lat": 55.66107,
+   "lon": 12.518391,
+   "query": "Bastard Café Valby"
+  },
   "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg": {
    "kind": "place",
    "label": "54, Falkoner Allé, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 2000, Danmark",
@@ -237,6 +244,13 @@
    "lat": 55.702019,
    "lon": 12.558526,
    "query": "Caféen"
+  },
+  "Cafë Katz (http://indreby-koebenhavn.dk/language/en/butik/cafe-katz-2473.html)": {
+   "kind": "amenity",
+   "label": "Cafe Katz, Frederiksholms Kanal, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1204, Danmark",
+   "lat": 55.676051,
+   "lon": 12.575072,
+   "query": "Cafë Katz"
   },
   "Cafë Katz (http://indreby-koebenhavn.dk/language/en/butik/cafe-katz-2473.html), Frederiksholms Kanal 1, 1220 CPH. K., Copenhagen": {
    "kind": "place",
@@ -574,6 +588,13 @@
    "lon": 12.491309,
    "query": "Jernbane Allé 38, Copenhagen"
   },
+  "Købmagergade 52, 1150 Copenhagen, Denmark": {
+   "kind": "place",
+   "label": "52, Købmagergade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1150, Danmark",
+   "lat": 55.681183,
+   "lon": 12.5763,
+   "query": "Købmagergade 52, 1150 Copenhagen, Denmark"
+  },
   "La Fontaine": {
    "kind": "amenity",
    "label": "La Fontaine, Kompagnistræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1208, Danmark",
@@ -734,6 +755,13 @@
    "lat": 55.699332,
    "lon": 12.54286,
    "query": "Nørrebro Library"
+  },
+  "Nørrebrogade 208": {
+   "kind": "place",
+   "label": "208, Nørrebrogade, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.699199,
+   "lon": 12.542721,
+   "query": "Nørrebrogade 208"
   },
   "Nørrebrogade 208, 2200 København N": {
    "kind": "place",
@@ -896,6 +924,13 @@
    "lon": 12.621475,
    "query": "Strandlodsvej 11e, 2300 København S"
   },
+  "Studenterhuset": {
+   "kind": "amenity",
+   "label": "Studenterhuset, Købmagergade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1125, Danmark",
+   "lat": 55.68135,
+   "lon": 12.576472,
+   "query": "Studenterhuset"
+  },
   "Sydhavnens Bibliotek": {
    "kind": "amenity",
    "label": "Sydhavnens Bibliotek, Wagnersvej, Kongens Enghave, Valby, København, Københavns Kommune, Region Hovedstaden, 2450, Danma",
@@ -1022,6 +1057,13 @@
    "lon": 12.576374,
    "query": "Øbro Jagtvej Library"
   },
+  "Øster Farimagsgade 16B, København": {
+   "kind": "place",
+   "label": "16B, Øster Farimagsgade, Østervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.69054,
+   "lon": 12.575647,
+   "query": "Øster Farimagsgade 16B, København"
+  },
   "Øster Farimagsgade 5, 1353 København K": {
    "kind": "place",
    "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
@@ -1065,6 +1107,7 @@
   "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
   "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
+  "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
@@ -1081,6 +1124,7 @@
   "SDU Sønderborg": "2026-11-30T12:38:29+00:00",
   "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
   "Store VEGA": "2026-11-28T19:13:51+00:00",
+  "Studieförbundet Vuxenskolan (Near Gustav Adolf Torg)": "2026-12-01T08:43:35+00:00",
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
   "Tivoli Hotel & Congress Center": "2026-11-30T12:38:14+00:00",
   "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-11-28T19:11:34+00:00",

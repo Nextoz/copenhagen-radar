@@ -1,41 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-11-30T13:15:26+01:00",
- "exported": "2026-12-01T08:16:18+00:00",
- "count": 105,
- "unplaced": 18,
+ "fetched": "2026-12-01T09:38:04+01:00",
+ "exported": "2026-12-01T08:43:23+00:00",
+ "count": 107,
+ "unplaced": 23,
  "placedByAiAddress": 15,
- "online_or_no_place": 14,
+ "online_or_no_place": 15,
  "events": [
-  {
-   "id": "8c4006a124fa612f661e",
-   "title": "Caroline Henderson @ Eliaskirken",
-   "start": "2026-12-01T17:00:00+01:00",
-   "end": null,
-   "location": "Eliaskirken",
-   "lat": 55.671829,
-   "lon": 12.555426,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 80,
-   "pick": false,
-   "category": "music",
-   "summary": "Caroline Henderson at Eliaskirken at 2026-12-01T17:00:00+0100",
-   "why": "A named artist performing in a local church provides a concrete, distinctive music option worth considering.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43150067-caroline-henderson-at-eliaskirken?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "unknown",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "live music"
-    ],
-    "expect": "Caroline Henderson performs a concert at Eliaskirken.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "54ba97e50db5e5d564da",
    "title": "Want to Speak and Lead? Join us as a guest! 🤩",
@@ -98,66 +69,23 @@
    }
   },
   {
-   "id": "ed1159aea7d3baf624dd",
-   "title": "Bogreception – Åndelig oprustning",
-   "start": "2026-12-01T19:00:00+01:00",
-   "end": "2026-12-01T21:30:00+01:00",
-   "location": "Caféen (underetage)",
-   "lat": 55.690791,
-   "lon": 12.55569,
-   "placedBy": "source-venue",
-   "cost": "Free",
-   "score": 86,
-   "pick": false,
-   "category": "literature",
-   "summary": "Kom til lanceringen af Anders Munch Heintzelmann-Troelsens nye bog Åndelig oprustning – Noget er værd at kæmpe for. Hvad er det egentlig, der gør vores samfund værd at kæmpe for? […]",
-   "why": "Free book reception combines literature with a concrete civic question about what makes society worth defending, making it a worthwhile local evening option.",
-   "source": "LiteraturHaus",
-   "url": "https://www.literaturhaus.dk/event/bogreception-aandelig-oprustning/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "books",
-     "discussion",
-     "culture"
-    ],
-    "expect": "Book launch reception for a new book on societal values.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "93c6707957ad01a0a761",
-   "title": "Coffee Talk",
-   "start": "2026-12-01T19:30:00+01:00",
-   "end": null,
-   "location": "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg",
-   "lat": 55.683541,
-   "lon": 12.53684,
+   "id": "5bb2e85a8cc87e904730",
+   "title": "Christmas Video Training + Video Shooting",
+   "start": "2026-12-01T18:30:00+01:00",
+   "end": "2026-12-08T20:00:00+01:00",
+   "location": "Øster Farimagsgade 16B, København",
+   "lat": 55.69054,
+   "lon": 12.575647,
    "placedBy": "place",
-   "cost": "Unknown / verify",
+   "cost": "Free",
    "score": 0,
    "pick": false,
-   "category": "poetry",
-   "summary": "Meetup group: Coffee Talk. Fulfillment. Joy. – Do you know what it is? Do you feel it now? Many of us are living lives that have “just sort of happened”. We had a dream, a vision (maybe we still do) for what we wanted our lives to look like. Somewhere along the way, life took over and something else",
-   "why": "Meetup group: Coffee Talk.",
-   "source": "Meetup search: author talk",
-   "url": "https://www.meetup.com/grow-deep-meetup/events/316721208/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "meet people",
-     "reflection",
-     "conversation"
-    ],
-    "expect": "Small-group coffee talk on life fulfillment and personal reflection.",
-    "model": "deepseek-flash"
-   }
+   "category": "learning",
+   "summary": "Workshops Community events Special sessions Social gatherings One-off collaborations Outdoor classes in summer · Hosts: K_DanceLab",
+   "why": "Workshops Community events Special sessions Social gatherings One-off collaborations Outdoor classes in summer · Hosts: K_DanceLab",
+   "source": "Luma Copenhagen city discovery",
+   "url": "https://luma.com/rsfgqyj1",
+   "ai": null
   },
   {
    "id": "9f7add6d19e9de41601d",
@@ -169,11 +97,11 @@
    "lon": 12.573329,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 85,
+   "score": 78,
    "pick": false,
    "category": "music",
    "summary": "Nitschky and the Sugarfoot spiller gedigen og swingende souljazz direkte til dansegulvet – med den fedeste jazzklub-stemning og gode vibes. Den karismatiske crooner Morten Nitschky ryster din Sugarfoot, bakket op […] \\n",
-   "why": "Named live souljazz programme offers a concrete, lively local evening rather than an undifferentiated nightlife listing.",
+   "why": "Specific soul/jazz dance concert at Drop Inn, a venue Evgeny has previously marked GO; in person, local, and likely conversation-friendly music night.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/nitschky-and-the-sugarfoot/",
    "ai": {
@@ -191,66 +119,6 @@
    }
   },
   {
-   "id": "f13301fa662be46e4fdd",
-   "title": "Tony Bontana @ Rust",
-   "start": "2026-12-01T20:00:00+01:00",
-   "end": null,
-   "location": "Rust",
-   "lat": 55.691225,
-   "lon": 12.559252,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 58,
-   "pick": false,
-   "category": "music",
-   "summary": "Tony Bontana at Rust at 2026-12-01T20:00:00+0100",
-   "why": "Tomorrow's local concert is actionable as a discovery option, but the artist-only description leaves musical fit uncertain.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43430775-tony-bontana-at-rust?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live concert by Tony Bontana at Rust nightclub.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "1c3189636ef4392143a4",
-   "title": "Artemas @ VEGA",
-   "start": "2026-12-01T20:00:00+01:00",
-   "end": null,
-   "location": "VEGA",
-   "lat": 55.668056,
-   "lon": 12.544096,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 40,
-   "pick": false,
-   "category": "music",
-   "summary": "Artemas at VEGA at 2026-12-01T20:00:00+0100",
-   "why": "Artemas at VEGA is a specific concert but likely a larger commercial show; plausible but no personal fit signal.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43136317-artemas-at-vega?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live concert by Artemas at VEGA.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "b2956bcb4b411fd67176",
    "title": "Los Fabulosos Cadillacs @ Poolen",
    "start": "2026-12-01T20:30:00+01:00",
@@ -260,11 +128,11 @@
    "lon": 12.622331,
    "placedBy": "place",
    "cost": "50 DKK",
-   "score": 60,
+   "score": 74,
    "pick": false,
    "category": "music",
    "summary": "Los Fabulosos Cadillacs at Poolen at 2026-12-01T20:30:00+0100",
-   "why": "Specific concert, but the sparse listing establishes little personal fit for a larger ticketed evening.",
+   "why": "Specific concert by established band at Poolen; low ticket price 50 DKK; in person and local; limited availability makes early action needed.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43239681-los-fabulosos-cadillacs-at-poolen?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -277,36 +145,6 @@
      "late night"
     ],
     "expect": "Live concert by Los Fabulosos Cadillacs at Poolen.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "bec97c6ce16afddd0781",
-   "title": "MRK - Myndigheder, ydelser og afsætning",
-   "start": "2026-12-02T13:00:00+01:00",
-   "end": "2026-12-02T16:00:00+01:00",
-   "location": "Linnés Allé 2, Høje Taastrup",
-   "lat": 55.645135,
-   "lon": 12.26493,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "civic",
-   "summary": "Hosts: Emil Eriksen",
-   "why": "Hosts: Emil Eriksen",
-   "source": "Luma Copenhagen city discovery",
-   "url": "https://luma.com/ge561hdu",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "networking",
-     "learning"
-    ],
-    "expect": "Session on authorities, services and marketing for small businesses.",
     "model": "deepseek-flash"
    }
   },
@@ -524,6 +362,25 @@
    }
   },
   {
+   "id": "3aa63a53624471a34345",
+   "title": "Community Kitchen",
+   "start": "2026-12-02T19:00:00+01:00",
+   "end": "2026-12-02T20:00:00+01:00",
+   "location": "Købmagergade 52, 1150 Copenhagen, Denmark",
+   "lat": 55.681183,
+   "lon": 12.5763,
+   "placedBy": "place",
+   "cost": "35 DKK",
+   "score": 54,
+   "pick": false,
+   "category": "community",
+   "summary": "https://studenterhuset.com/community-kitchen/ Our volunteers are ready to serve yummy food every Wednesday at 19:00. A meal ticket costs only 35 dkk! You can pre-buy one at the bar in our café from 14:00 the Monday of each week. You can chance it and wait until Wednesday, but you might risk a sold-o",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "source": "Scout Brain explorer",
+   "url": "https://prod.happenings.social/event/community-kitchen-3a3e9f00",
+   "ai": null
+  },
+  {
    "id": "b26c1f5aeb9797f2bcdd",
    "title": "International SpeedDating in Copenhagen age 30-45",
    "start": "2026-12-02T19:00:00+01:00",
@@ -553,37 +410,6 @@
    }
   },
   {
-   "id": "b9d923da269371792017",
-   "title": "Jam Night",
-   "start": "2026-12-02T20:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 82,
-   "pick": false,
-   "category": "music",
-   "summary": "Entry: FreeJAM Night er for alle, som er friske på at optræde. Der er et husband hver uge, og vi starter kl. 20.00 – Kom og spil med. Jam Night […] \\n",
-   "why": "Free participatory live music with a house band offers an accessible community evening despite its recurring format.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/jam-night-136/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "medium",
-    "good_for": [
-     "live music",
-     "jam session",
-     "late night"
-    ],
-    "expect": "Free open jam night with a house band; bring your instrument.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "2f718e0850dd11959f63",
    "title": "Goodnight Texas @ Rust",
    "start": "2026-12-02T20:00:00+01:00",
@@ -593,11 +419,11 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 59,
+   "score": 68,
    "pick": false,
    "category": "music",
    "summary": "Goodnight Texas at Rust at 2026-12-02T20:00:00+0100",
-   "why": "A near-term Rust concert is a reasonable discovery option, but the supplied evidence does not establish musical fit or a distinctive experience.",
+   "why": "Specific in-person concert at Rust; user's music interest boosted, though artist fit and price unknown.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43224179-goodnight-texas-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -610,6 +436,35 @@
      "late night"
     ],
     "expect": "Live concert by Goodnight Texas at Rust nightclub.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "c3258f2e32f31e168994",
+   "title": "Deadnate @ Beta",
+   "start": "2026-12-02T20:00:00+01:00",
+   "end": null,
+   "location": "Beta",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 45,
+   "pick": false,
+   "category": "music",
+   "summary": "Deadnate at Beta at 2026-12-02T20:00:00+0100",
+   "why": "Specific concert at Beta, but likely metal/hardcore genre not evidenced in user's interests; better as a briefing option than automatic calendar add.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43473889-deadnate-at-beta?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Live concert by Deadnate at Beta.",
     "model": "deepseek-flash"
    }
   },
@@ -712,11 +567,11 @@
    "lon": 12.578055,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 94,
-   "pick": true,
+   "score": 0,
+   "pick": false,
    "category": "civic",
    "summary": "03. december 2026 kl. 14:00 Sted: Læderstræde 20, 1. floor Arrangør: Center for Applied Ecological Thinking (CApE) A talk with Genevieve Guenther",
-   "why": "This specific Copenhagen political talk already received an explicit Go.",
+   "why": "03.",
    "source": "University of Copenhagen humanities calendar",
    "url": "https://cape.ku.dk/eng/calendar/2026/authoritarianism-and-fossil-capitalism/",
    "ai": {
@@ -802,11 +657,11 @@
    "lon": 12.575417,
    "placedBy": "place",
    "cost": "29500 DKK",
-   "score": 88,
+   "score": 76,
    "pick": false,
    "category": "community",
    "summary": "Hosts: Tiramisù Social Club",
-   "why": "A small clay-and-dessert social offers an easy shared activity for meeting people in person.",
+   "why": "Clay-making with a small social group is promising, but 295 DKK and minimal programme detail weaken the case for automatic placement.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/dul71tg6",
    "ai": {
@@ -893,11 +748,11 @@
    "lon": 12.573329,
    "placedBy": "place",
    "cost": "120 DK",
-   "score": 82,
-   "pick": false,
+   "score": 80,
+   "pick": true,
    "category": "music",
    "summary": "ASKE JACOBY & OLIVER MCEWAN - dips deep down duo! Aske Jacoby (g, voc) og Oliver McEwan (b, voc) er på mange måder en indlysende duo - begge virtuoser på […] \\n",
-   "why": "Intimate duo at Drop Inn with detailed description and low price (120 DKK); user previously marked Reddie & Abel at Drop Inn as GO, showing preference for this venue and format.",
+   "why": "Intimate duo concert at Drop Inn, a small venue, featuring local virtuoso musicians; user has shown strong interest in Drop Inn events (Reddie & Abel GO) and music is boosted.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/aske-jacoby-oliver-mcewan/",
    "ai": {
@@ -926,7 +781,7 @@
    "pick": false,
    "category": "music",
    "summary": "Moon Walker at Rust at 2026-12-03T20:00:00+0100",
-   "why": "A dated Copenhagen concert is plausible for music discovery, but the listing supplies no distinctive programme or personal-fit evidence.",
+   "why": "An imminent Copenhagen concert is plausible under the music boost, but no programme evidence distinguishes it as a strong pick.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43177484-moon-walker-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -943,6 +798,35 @@
    }
   },
   {
+   "id": "179959725f4c060d107b",
+   "title": "Mae @ Beta",
+   "start": "2026-12-03T20:00:00+01:00",
+   "end": null,
+   "location": "Beta",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 57,
+   "pick": false,
+   "category": "music",
+   "summary": "Mae at Beta at 2026-12-03T20:00:00+0100",
+   "why": "A near-term Copenhagen concert is a plausible option, but the listing lacks programme detail or a demonstrated connection to the user's musical preferences.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43426488-mae-at-beta?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Live concert by Mae at Beta.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "2acdebd1c0efea3a73d4",
    "title": "Tungsind @ Musik Loppen",
    "start": "2026-12-04T00:00:00+01:00",
@@ -952,11 +836,11 @@
    "lon": 12.597135,
    "placedBy": "ai-address",
    "cost": "100 DKK",
-   "score": 53,
+   "score": 45,
    "pick": false,
    "category": "music",
    "summary": "Tungsind, Offernat, and Heksproces at Musik Loppen at 2026-12-04",
-   "why": "A concrete three-act concert provides variety, but supplied evidence does not establish a compelling musical fit.",
+   "why": "Specific metal/black metal concert at Musik Loppen; in person and low cost (100 kr), but genre likely outside Evgeny's known music taste.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43439851-tungsind-at-musik-loppen?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -1106,11 +990,11 @@
    "lon": 12.609292,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 48,
+   "score": 70,
    "pick": false,
    "category": "music",
    "summary": "Dylan LeBlanc at Beta at 2026-12-04T20:00:00+0100",
-   "why": "Dylan LeBlanc is a known Americana singer-songwriter at small venue Beta; could fit music interest but no description or price.",
+   "why": "Specific singer-songwriter concert at Beta, fitting boosted music interest; details are sparse, but in-person Copenhagen event qualifies for calendar consideration.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43366800-dylan-leblanc-at-beta?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -1213,6 +1097,36 @@
      "learning"
     ],
     "expect": "36-hour AI venture sprint taking founders from idea to MVP over a weekend.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "f268127e34fa968a8fec",
+   "title": "Communication in Action! — Workshop 6, part 2",
+   "start": "2026-12-05T10:00:00+01:00",
+   "end": "2026-12-05T11:30:00+01:00",
+   "location": "Nørrebrogade 208",
+   "lat": 55.699199,
+   "lon": 12.542721,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "learning",
+   "summary": "",
+   "why": "",
+   "source": "Meetup Copenhagen city discovery",
+   "url": "https://www.meetup.com/copenhagen-find-your-next-job-meetup-group/events/316324666/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people"
+    ],
+    "expect": "Workshop on handling disagreement and communication in everyday situations.",
     "model": "deepseek-flash"
    }
   },
@@ -1341,6 +1255,37 @@
    }
   },
   {
+   "id": "e23aadad10d61fe95498",
+   "title": "photo_coffee",
+   "start": "2026-12-05T11:30:00+01:00",
+   "end": "2026-12-05T13:30:00+01:00",
+   "location": "Cafë Katz (http://indreby-koebenhavn.dk/language/en/butik/cafe-katz-2473.html)",
+   "lat": 55.676051,
+   "lon": 12.575072,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 87,
+   "pick": true,
+   "category": "community",
+   "summary": "photo_cph What about starting the weekend relaxed with a coffee and meeting other photographers? Everyone is invited to pass by, meet other members, exchange ideas and expand your network. The meetup will take around 1 - 2 hours without schedule. Jump in or off whenever you like. Usually we are sitt",
+   "why": "A relaxed photography coffee gathering offers an accessible, conversation-friendly way to meet people around a shared hobby.",
+   "source": "Photo CPH (Meetup)",
+   "url": "https://www.meetup.com/photo-cph/events/317438385/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "networking",
+     "photography"
+    ],
+    "expect": "Relaxed coffee meetup for photographers to chat and network.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "fc2cfd808ac146aa9875",
    "title": "Kunstværkstedet",
    "start": "2026-12-05T12:00:00+01:00",
@@ -1402,6 +1347,36 @@
    }
   },
   {
+   "id": "10c33ce5ad2b43692644",
+   "title": "Kom tættere på kunsten – omvisning i Nikolaj Kunsthal",
+   "start": "2026-12-05T14:00:00+01:00",
+   "end": "2026-12-05T15:00:00+01:00",
+   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
+   "lat": 55.678791,
+   "lon": 12.581474,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 83,
+   "pick": true,
+   "category": "art",
+   "summary": "Free entry (listing filtered to free events). Lør. 05. dec. 2026 Kl. 14 - 15",
+   "why": "A scheduled guided art visit provides an accessible cultural afternoon and useful variety in the event menu.",
+   "source": "Nikolaj Kunsthal (free events)",
+   "url": "https://nikolajkunsthal.kk.dk/udstillinger",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 0,
+    "crowd": "small",
+    "good_for": [
+     "art",
+     "learning"
+    ],
+    "expect": "Guided tour through the current exhibitions at Nikolaj Kunsthal.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "9335646e9d0ebaea685c",
    "title": "Social Saturdays – IN NØRREBRO",
    "start": "2026-12-05T14:00:00+01:00",
@@ -1428,36 +1403,6 @@
      "family"
     ],
     "expect": "Weekly social with easy board games and matched groups at Bastard Café.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "10c33ce5ad2b43692644",
-   "title": "Kom tættere på kunsten – omvisning i Nikolaj Kunsthal",
-   "start": "2026-12-05T14:00:00+01:00",
-   "end": "2026-12-05T15:00:00+01:00",
-   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
-   "lat": 55.678791,
-   "lon": 12.581474,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "art",
-   "summary": "Free entry (listing filtered to free events). Lør. 05. dec. 2026 Kl. 14 - 15",
-   "why": "Free entry (listing filtered to free events).",
-   "source": "Nikolaj Kunsthal (free events)",
-   "url": "https://nikolajkunsthal.kk.dk/udstillinger",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "art",
-     "learning"
-    ],
-    "expect": "Guided tour through the current exhibitions at Nikolaj Kunsthal.",
     "model": "deepseek-flash"
    }
   },
@@ -1523,6 +1468,73 @@
    }
   },
   {
+   "id": "1e0b3da4c9d28ab14541",
+   "title": "Anders Knudsen: Christmas Special 2026 @ Beta",
+   "start": "2026-12-05T20:00:00+01:00",
+   "end": null,
+   "location": "Beta",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 65,
+   "pick": false,
+   "category": "music",
+   "summary": "Anders Knudsen: Christmas Special 2026 at Beta at 2026-12-05T20:00:00+0100",
+   "why": "A near-term Christmas special provides more distinction than a bare concert listing, but the actual programme and musical fit remain unclear.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/festivals/3723364-anders-knudsen-christmas-special/id/43256561-anders-knudsen-christmas-special-2026?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Anders Knudsen performs a Christmas special concert at Beta.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "34c36b5a4dc5d6ca84f1",
+   "title": "One Shot Sunday in VALBY",
+   "start": "2026-12-06T12:00:00+01:00",
+   "end": "2026-12-06T17:00:00+01:00",
+   "location": "Bastard Café Valby",
+   "lat": 55.66107,
+   "lon": 12.518391,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 48,
+   "pick": false,
+   "category": "community",
+   "summary": "Fiasco is an award-winning, GM-less game for 3-5 players, designed to be played in a few hours with little or no preparation. During a game you engineer and play out stupid, disastrous situations, usually at the intersection of greed, fear, and lust. It’s like making your own Coen brothers movie, in",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/one-shot-sunday/",
+   "ai": null
+  },
+  {
+   "id": "17945c69f098552ab7b2",
+   "title": "Kino Klub - A Film Discussion Club",
+   "start": "2026-12-06T15:00:00+01:00",
+   "end": "2026-12-06T17:00:00+01:00",
+   "location": "Absalonsgade 5, København",
+   "lat": 55.671976,
+   "lon": 12.554066,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "film",
+   "summary": "Hosts: Film Society Denmark",
+   "why": "Hosts: Film Society Denmark",
+   "source": "Luma search: book club",
+   "url": "https://luma.com/vd7zet0b",
+   "ai": null
+  },
+  {
    "id": "9dda835c1a0a45097849",
    "title": "Semantics! How Language Strongly Shapes Reality, and it's Consequences",
    "start": "2026-12-06T18:00:00+01:00",
@@ -1554,32 +1566,32 @@
    }
   },
   {
-   "id": "0c500161197faad89706",
-   "title": "Biga*Ranx @ Rust",
-   "start": "2026-12-06T20:00:00+01:00",
-   "end": null,
-   "location": "Rust",
-   "lat": 55.691225,
-   "lon": 12.559252,
+   "id": "5fd16c0b6aabccb1c113",
+   "title": "Board game night at Vintønden every Sunday and Monday",
+   "start": "2026-12-06T19:00:00+01:00",
+   "end": "2026-12-06T22:00:00+01:00",
+   "location": "Vintønden",
+   "lat": 55.687632,
+   "lon": 12.527984,
    "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 61,
+   "cost": "Free",
+   "score": 0,
    "pick": false,
-   "category": "music",
-   "summary": "Biga*Ranx at Rust at 2026-12-06T20:00:00+0100",
-   "why": "Specific local concert worth mentioning under the music preference, but artist and programme fit are unsupported.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43336596-bigaranx-at-rust?utm_medium=organic&utm_source=microformat",
+   "category": "community",
+   "summary": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen. For people who feel lonely or are new in Copenhagen and want to meet people: come alone, and the staff seat you at a table with others and help you start a game. Board games are free to borrow. English",
+   "why": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen.",
+   "source": "Vintønden",
+   "url": "https://vintonden.dk/board-game-night-copenhagen/",
    "ai": {
     "setting": "indoor",
     "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
+    "price_dkk": 0,
+    "crowd": "small",
     "good_for": [
-     "live music",
-     "late night"
+     "meet people",
+     "family"
     ],
-    "expect": "Live concert by Biga*Ranx at Rust nightclub.",
+    "expect": "Free board game night; come alone and staff seat you with others to play.",
     "model": "deepseek-flash"
    }
   },
@@ -1593,11 +1605,11 @@
    "lon": 12.573746,
    "placedBy": "place",
    "cost": "Free",
-   "score": 92,
+   "score": 91,
    "pick": true,
    "category": "poetry",
    "summary": "Poet Søren Ulrik Thomsen discusses time, memory and his literary career in a moderated conversation marking his 70th birthday and the release of \"Selected Poems\".",
-   "why": "A free, hour-long conversation with a poet about time and memory is a distinctive, accessible match for literary and philosophical interests.",
+   "why": "A free, hour-long Copenhagen conversation about poetry, time and memory offers a distinctive literary and philosophical outing with a concrete programme.",
    "source": "Scout Brain explorer",
    "url": "https://hvaderpaa.dk/en/event/27684/",
    "ai": {
@@ -1686,11 +1698,11 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 45,
+   "score": 60,
    "pick": false,
    "category": "music",
    "summary": "Widowspeak at Rust at 2026-12-07T20:00:00+0100",
-   "why": "Widowspeak is a known dream-pop band at Rust, but no description or price; plausible music interest but uncertain personal fit.",
+   "why": "A timely local live-music option, but supplied evidence does not explain the performance or its fit with the user's taste.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43158186-widowspeak-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -1954,11 +1966,11 @@
    "lon": 12.55569,
    "placedBy": "source-venue",
    "cost": "Free",
-   "score": 84,
+   "score": 82,
    "pick": false,
    "category": "literature",
    "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan sammenhold bestå under den teknologiske revolution, anført af Silicon Valley & Shenzhen? Hvem er frie, hvilke",
-   "why": "Free, no-registration conversation with a poet connects contemporary literature with questions about family, freedom and technological change.",
+   "why": "Free in-person poetry/literature talk at LiteraturHaus with Danish poet Janus Kodal; matches boosted poetry/literature interest and local conversation-friendly venue.",
    "source": "LiteraturHaus Arrangementer",
    "url": "https://www.literaturhaus.dk/event/forfattersamtale-janus-kodal/",
    "ai": {
@@ -1985,11 +1997,11 @@
    "lon": 12.559499,
    "placedBy": "place",
    "cost": "Free",
-   "score": 83,
+   "score": 81,
    "pick": false,
    "category": "community",
    "summary": "Hosts: Dear World",
-   "why": "Free hosted games provide a practical social opening beyond an ordinary bar visit.",
+   "why": "A free, open Copenhagen games evening provides a concrete, low-commitment opportunity to meet people through a shared activity.",
    "source": "Luma search: meet new people",
    "url": "https://luma.com/46qbnaug",
    "ai": {
@@ -2003,6 +2015,55 @@
      "games"
     ],
     "expect": "Casual bar night with games hosted by Dear World; free entry.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "99158c44fafb8e1f9760",
+   "title": "Fællesspisning",
+   "start": "2026-12-09T19:00:00+01:00",
+   "end": null,
+   "location": "Studenterhuset",
+   "lat": 55.68135,
+   "lon": 12.576472,
+   "placedBy": "place",
+   "cost": "35 DKK",
+   "score": 49,
+   "pick": false,
+   "category": "community",
+   "summary": "Fællesspisning is a weekly community meal at Studenterhuset, served by volunteers every Wednesday at 19:00. Meal tickets cost 35 DKK and can be pre-bought at the café bar from 14:00 on the Monday of each week. The meal is for students only, and a student ID is required when buying a ticket.",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "source": "Scout Brain explorer",
+   "url": "https://ma.to/event/faellesspisning-09-dec-2026",
+   "ai": null
+  },
+  {
+   "id": "57d641ef8686bb78181e",
+   "title": "Kontravoid @ Beta",
+   "start": "2026-12-09T20:00:00+01:00",
+   "end": null,
+   "location": "Beta",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 60,
+   "pick": false,
+   "category": "music",
+   "summary": "Kontravoid and Spike Hellis at Beta at 2026-12-09T20:00:00+0100",
+   "why": "Specific in-person concert at Beta with two electronic/industrial acts, but artist/genre fit for Evgeny is unclear and price unknown, so not an automatic reserve.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43449198-kontravoid-at-beta?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Kontravoid and Spike Hellis play live at Beta.",
     "model": "deepseek-flash"
    }
   },
@@ -2033,37 +2094,6 @@
      "networking"
     ],
     "expect": "Full-day conference on digital marketing, technology and strategy for decision-makers.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "05978f7d9da19a7da641",
-   "title": "Lyd og poesi: JUL",
-   "start": "2026-12-10T11:00:00+01:00",
-   "end": "2026-12-10T12:00:00+01:00",
-   "location": "Sydhavnens Bibliotek",
-   "lat": 55.646754,
-   "lon": 12.530036,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "poetry",
-   "summary": "To bibliotekarer læser juledigte og spiller musik, der følger ordene med sfæriske lydlandskaber.",
-   "why": "To bibliotekarer læser juledigte og spiller musik, der følger ordene med sfæriske lydlandskaber.",
-   "source": "Scout Brain explorer",
-   "url": "https://hvaderpaa.dk/da/event/36966/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "poetry",
-     "music",
-     "christmas"
-    ],
-    "expect": "Free Christmas poetry reading with atmospheric live soundscapes.",
     "model": "deepseek-flash"
    }
   },
@@ -2201,12 +2231,12 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 57,
+   "score": 55,
    "pick": false,
    "category": "music",
    "summary": "Terra at Rust at 2026-12-10T20:00:00+0100",
-   "why": "A dated local performance is plausible, but there is insufficient programme evidence to make it a clear Calendar pick.",
-   "source": "Songkick Copenhagen concerts (days 9-14)",
+   "why": "A specific local performance, but the sparse listing provides no reason to prioritize this act.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43408999-terra-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
     "setting": "indoor",
@@ -2218,6 +2248,36 @@
      "late night"
     ],
     "expect": "Live concert by Terra at Rust nightclub.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "2d90463c4fadb63cfd6c",
+   "title": "Cosmos Club",
+   "start": "2026-12-10T20:00:00+01:00",
+   "end": null,
+   "location": "Drop inn",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "placedBy": "place",
+   "cost": "100 DK",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves. Med afsæt i jazzens drive, den klassiske musiks poesi og natklubbens energi udforsker duoen et intimt sammenspil mellem synthesizere og trommer. […] \\n",
+   "why": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves.",
+   "source": "Drop Inn",
+   "url": "https://drop-inn.dk/event/cosmos-club/",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 100,
+    "crowd": "small",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Intimate duo blending synths and drums over jazzy, atmospheric grooves.",
     "model": "deepseek-flash"
    }
   },
@@ -2247,66 +2307,6 @@
      "learning"
     ],
     "expect": "SODAS data discussion with two researchers on computational social science.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "77a6e1a3856ecb138b02",
-   "title": "Pre Xmas Metal bar meetup @Bygul",
-   "start": "2026-12-11T18:30:00+01:00",
-   "end": "2026-12-11T23:30:00+01:00",
-   "location": "Bygul",
-   "lat": 55.665862,
-   "lon": 12.578547,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 62,
-   "pick": false,
-   "category": "community",
-   "summary": "Folks, let’s try out Bygul, it is the latest addition to cool metal bars in Copenhagen and we are hearing from our members that cocktails are worth checkin",
-   "why": "A community bar meetup could support social connection, but metal-specific fit and conversation conditions are uncertain.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/copenhagen-heavy-metal-meetup/events/317048652/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "meet people",
-     "late night"
-    ],
-    "expect": "Casual pre-Christmas meetup at a new metal bar with cocktails.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "08156d3764f643233ef3",
-   "title": "Slow Burn Social: Christmas Book Swap",
-   "start": "2026-12-12T14:00:00+01:00",
-   "end": "2026-12-12T16:00:00+01:00",
-   "location": "Danas Pl. 13, Frederiksberg",
-   "lat": 55.678743,
-   "lon": 12.553236,
-   "placedBy": "place",
-   "cost": "25000 DKK",
-   "score": 82,
-   "pick": false,
-   "category": "community",
-   "summary": "Hosts: Maddie Maganas",
-   "why": "In-person Christmas book swap in Frederiksberg. Combines literature and social connection; user has strong interest in literature and social formats, and previously went to book club events.",
-   "source": "Luma Copenhagen city discovery",
-   "url": "https://luma.com/75lju8tz",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 250,
-    "crowd": "small",
-    "good_for": [
-     "meet people",
-     "food"
-    ],
-    "expect": "Christmas book swap social gathering hosted by Slow Burn Social.",
     "model": "deepseek-flash"
    }
   },
@@ -2381,11 +2381,11 @@
    "lon": 12.560491,
    "placedBy": "place",
    "cost": "60 DKK",
-   "score": 90,
+   "score": 95,
    "pick": false,
    "category": "poetry",
    "summary": "An international poetry night where established and emerging poets share their own work, from lyrical and dramatic pieces to humorous stories, with a different theme each month.",
-   "why": "A modestly priced international poetry evening offers a specific local cultural option with a varied performance format.",
+   "why": "International poetry night with established and emerging poets, 60 kr, in person at Union; directly matches strong poetry interest and social/cultural atmosphere.",
    "source": "Scout Brain explorer",
    "url": "https://hvaderpaa.dk/en/event/30850/",
    "ai": {
@@ -2412,11 +2412,11 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 57,
+   "score": 58,
    "pick": false,
    "category": "music",
    "summary": "nykolaes & Daniël Paul at Rust at 2026-12-12T20:00:00+0100",
-   "why": "A named local performance with an exact date is plausible, but no programme details establish a strong reason to reserve the evening.",
+   "why": "Local indie/electronic concert at Rust, specific and in person, but names unknown and no price/availability; plausible but uncertain.",
    "source": "Songkick Copenhagen concerts (days 9-14)",
    "url": "https://www.songkick.com/concerts/43473174-nykolaes-and-daniel-paul-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -2443,10 +2443,10 @@
    "placedBy": "place",
    "cost": "180 DK",
    "score": 78,
-   "pick": false,
+   "pick": true,
    "category": "music",
    "summary": "Kjeld Lauridsen, Aske Jacoby, Fredrik Damsgaard og Stefan Pasborg går sammen denne helt unikke aften, hvor klassiske julesange bliver forvandlet til groovy funk- og soul-jazz. Det er første og eneste […] \\n",
-   "why": "Unique one-off Christmas funk/jazz evening at Drop Inn with named local virtuosos; specific, well-made, low-ish price 180 DKK, aligns with music interest and small venue preference.",
+   "why": "One-off Christmas funk/soul-jazz event at Drop Inn with known Danish musicians, matching music boost and prior positive Drop Inn signal.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/xmas-funk-pasborg-lauridsen-jacoby-damsgaard/",
    "ai": {
@@ -2534,11 +2534,11 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 58,
+   "score": 60,
    "pick": false,
    "category": "music",
    "summary": "City of the Sun at Rust at 2026-12-13T20:00:00+0100",
-   "why": "City of the Sun is an instrumental post-rock band at Rust; likely well-made and intimate, but no description to confirm.",
+   "why": "A dated Rust concert adds a possible music option, but supplied evidence does not establish distinctive programme quality or personal fit.",
    "source": "Songkick Copenhagen concerts (days 9-14)",
    "url": "https://www.songkick.com/concerts/43295616-city-of-the-sun-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -2564,11 +2564,11 @@
    "lon": 12.578055,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 70,
+   "score": 68,
    "pick": false,
    "category": "civic",
    "summary": "14. december 2026 kl. 09:00 Arrangementstype: Event Sted: Læderstræde 20, first floor (konferencesalen) Arrangør: Center for Applied Ecological Thinking (CApE) A talk with Becca Voelcker, author of Land Cinema in an Age of Extraction",
-   "why": "A distinctive local talk connecting cinema, ecology and land politics is plausible, but this specific topic has limited personal-fit evidence.",
+   "why": "Academic talk on film, extraction, and ecological politics; in person at University of Copenhagen; relevant to civic/environment interests but early morning and niche.",
    "source": "University of Copenhagen humanities calendar",
    "url": "https://cape.ku.dk/eng/calendar/2026/what-does-it-mean-to-look-at-land-in-an-age-of-ecological-devastation/",
    "ai": {
@@ -2714,11 +2714,11 @@
    "lon": 12.573329,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 85,
-   "pick": true,
+   "score": 75,
+   "pick": false,
    "category": "music",
    "summary": "Så er der ren råhygge, når Inge Andersen *Trio spiller swingende jazz, bossa og ballader lige fra hjertet! Inge Andersen piano, Graig Earle bas, Hasse Tang trommer! Kom og lyt […] \\n",
-   "why": "A named trio with a specific jazz, bossa and ballad programme makes a worthwhile local music evening.",
+   "why": "Jazz trio at Drop Inn, small intimate venue, fitting user's boosted music interest; specific in-person event.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/inge-andersen-trio-6/",
    "ai": {
@@ -2840,7 +2840,7 @@
    "category": "music",
    "summary": "Meetup group: Folkekirken for Internationals. Our Klangbad is performed in English to include some of our many Expats in our community. The instruments are doing most of the work, but the prayer and the meditation is going to be in English. Everybody is welcome of course. It’s said that the sound of",
    "why": "Meetup group: Folkekirken for Internationals.",
-   "source": "Meetup search: spoken word",
+   "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/folkekirkenforinternationals/events/317409221/",
    "ai": {
     "setting": "indoor",
@@ -2865,11 +2865,11 @@
    "lon": 12.573329,
    "placedBy": "place",
    "cost": "180 DKK",
-   "score": 68,
+   "score": 69,
    "pick": false,
    "category": "music",
    "summary": "Julen er en hel særlig tid. Fyldt med traditioner hvor særligt musikken genkalder minder og skaber juleglæde til alle aldre. Oplev den fænomenale sanger synge sig gennem nogle af hans […] \\n",
-   "why": "Distinct Christmas vocal show at a previously selected venue is plausible, but 180 kr and unproven repertoire fit weaken automatic placement.",
+   "why": "A specific seasonal live show at a venue represented in a recent music Go; plausible enjoyment, but Christmas repertoire is not an established preference.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/jakob-sveistrups-juleshow-2/",
    "ai": {
@@ -2895,11 +2895,11 @@
    "lon": 12.563874,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 88,
+   "score": 86,
    "pick": true,
    "category": "poetry",
    "summary": "Poetry slam returns to Kulturhuset Indre By on 18 December for an evening of spoken-word performance. The emphasis is on the poetry rather than the points.",
-   "why": "A specific local spoken-word evening offers a strong poetry outing with a distinct performance programme.",
+   "why": "A specific local spoken-word evening directly matches the poetry interest and offers an accessible cultural outing.",
    "source": "Scout Brain explorer",
    "url": "https://ma.to/event/poetry-slam-at-kulturhuset-indre-by-18-dec-2026",
    "ai": {
@@ -2956,11 +2956,11 @@
    "lon": 12.574728,
    "placedBy": "ai-address",
    "cost": "50 DKK",
-   "score": 93,
+   "score": 92,
    "pick": true,
    "category": "poetry",
    "summary": "CopenOpen is an open poetry slam at HUSET every third Friday of the month, welcoming both audience members and performers. Entry is 50 kr.",
-   "why": "An affordable open poetry slam welcoming listeners and performers is a strong participatory cultural option.",
+   "why": "An inexpensive open poetry slam welcoming both listeners and performers combines a clear cultural programme with participatory community potential.",
    "source": "HUSET (CopenOpen Poetry Slam)",
    "url": "https://hvaderpaa.dk/en/event/20760/",
    "ai": {
@@ -2987,11 +2987,11 @@
    "lon": 12.609292,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 49,
+   "score": 57,
    "pick": false,
    "category": "music",
    "summary": "Willow and Ski at Beta at 2026-12-18T20:00:00+0100",
-   "why": "Two named acts provide a concrete concert option, but musical fit is unclear and a stronger poetry option overlaps.",
+   "why": "A dated local double bill, but no musical description or artist-specific interest establishes a strong evening pick.",
    "source": "Songkick Copenhagen concerts (days 9-14)",
    "url": "https://www.songkick.com/concerts/43410979-willow-at-beta?utm_medium=organic&utm_source=microformat",
    "ai": {
@@ -3016,11 +3016,11 @@
    "lon": 12.559252,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 56,
+   "score": 57,
    "pick": false,
    "category": "music",
    "summary": "Sonika at Rust at 2026-12-19T20:00:00+0100",
-   "why": "A dated Copenhagen concert is plausible, but the bare listing gives little reason to reserve an evening.",
+   "why": "A dated Copenhagen concert, but the listing gives no musical or programme detail establishing a strong personal fit.",
    "source": "Songkick Copenhagen concerts (days 9-14)",
    "url": "https://www.songkick.com/concerts/43457588-sonika-at-rust?utm_medium=organic&utm_source=microformat",
    "ai": {
