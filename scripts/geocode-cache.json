@@ -196,6 +196,13 @@
    "lon": 12.571726,
    "query": "Bispetorvet"
   },
+  "Blegdamsvej 60B, København": {
+   "kind": "place",
+   "label": "60B, Blegdamsvej, De Gamles By, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.694293,
+   "lon": 12.568858,
+   "query": "Blegdamsvej 60B, København"
+  },
   "Bryghuspladsen 10, 1473 København K": {
    "kind": "place",
    "label": "10, Bryghuspladsen, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmark",
@@ -490,6 +497,13 @@
    "lon": 12.406878,
    "query": "Hareskov st."
   },
+  "Hedemarksvej 1": {
+   "kind": "unclassified",
+   "label": "Hedemarksvej, Vridsløselille, Albertslund, Albertslund Kommune, Region Hovedstaden, 2620, Danmark",
+   "lat": 55.656626,
+   "lon": 12.338491,
+   "query": "Hedemarksvej 1"
+  },
   "Hotel Cecil": {
    "kind": "amenity",
    "label": "Hotel Cecil, Niels Hemmingsens Gade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1151, Danma",
@@ -545,6 +559,13 @@
    "lat": 55.709166,
    "lon": 12.576495,
    "query": "Jagtvej 227, 2100 København Ø"
+  },
+  "Jazzcup": {
+   "kind": "shop",
+   "label": "Jazzcup, Gothersgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1123, Danmark",
+   "lat": 55.683775,
+   "lon": 12.576125,
+   "query": "Jazzcup"
   },
   "Jazzhus Montmartre, Copenhagen": {
    "kind": "amenity",
@@ -1022,6 +1043,13 @@
    "lon": 12.621475,
    "query": "Strandlodsvej 11e, 2300 København S"
   },
+  "Struenseegade 9, 3th, København": {
+   "kind": "place",
+   "label": "9, Struenseegade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.686856,
+   "lon": 12.550479,
+   "query": "Struenseegade 9"
+  },
   "Studenterhuset": {
    "kind": "amenity",
    "label": "Studenterhuset, Købmagergade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1125, Danmark",
@@ -1209,6 +1237,7 @@
   "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-11-28T19:10:54+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
+  "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
   "Central Library": "2026-11-29T17:09:24+00:00",
@@ -1220,6 +1249,7 @@
   "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
+  "H15 Scene & Studio": "2026-12-02T14:44:40+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
   "Henckels Torg 3": "2026-12-02T13:59:58+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
