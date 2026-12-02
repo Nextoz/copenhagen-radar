@@ -84,6 +84,13 @@
    "lon": 12.585784,
    "query": "Amager Boulevard 70, 2300 København S"
   },
+  "Amager Strandvej 2, København": {
+   "kind": "tertiary",
+   "label": "Amager Strandvej, Sundbyøster, København, Københavns Kommune, Region Hovedstaden, 1441, Danmark",
+   "lat": 55.669845,
+   "lon": 12.625136,
+   "query": "Amager Strandvej 2, København"
+  },
   "Amagerfælledvej 108, 2300 København S": {
    "kind": "place",
    "label": "108, Amagerfælledvej, Islands Brygge, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
@@ -503,6 +510,13 @@
    "lat": 55.656626,
    "lon": 12.338491,
    "query": "Hedemarksvej 1"
+  },
+  "Holmens Idrætsanlæg": {
+   "kind": "leisure",
+   "label": "Holmens Idrætsanlæg, Halvtolv, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1440, Danmark",
+   "lat": 55.676602,
+   "lon": 12.603394,
+   "query": "Holmens Idrætsanlæg"
   },
   "Hotel Cecil": {
    "kind": "amenity",
@@ -974,6 +988,13 @@
    "query": "Skaal"
   },
   "Skolen på Islands Brygge, udskolingen": {
+   "kind": "amenity",
+   "label": "Skolen på Islands Brygge, Bergthorasgade, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstade",
+   "lat": 55.662032,
+   "lon": 12.583109,
+   "query": "Skolen på Islands Brygge"
+  },
+  "Skolen på Islands Brygge, udskolingen, Artillerivej 130, 2nd Floor, Room 12, 2300 København, Denmark, København": {
    "kind": "amenity",
    "label": "Skolen på Islands Brygge, Bergthorasgade, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstade",
    "lat": 55.662032,
