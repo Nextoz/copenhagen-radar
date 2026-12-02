@@ -1,9 +1,9 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-01T12:37:26+01:00",
- "exported": "2026-12-01T19:12:32+00:00",
- "count": 92,
- "unplaced": 21,
+ "exported": "2026-12-02T08:20:24+00:00",
+ "count": 90,
+ "unplaced": 20,
  "placedByAiAddress": 11,
  "online_or_no_place": 15,
  "events": [
@@ -25,67 +25,6 @@
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/rsfgqyj1",
    "ai": null
-  },
-  {
-   "id": "9f7add6d19e9de41601d",
-   "title": "Nitschky and the Sugarfoot",
-   "start": "2026-12-01T20:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 78,
-   "pick": false,
-   "category": "music",
-   "summary": "Nitschky and the Sugarfoot spiller gedigen og swingende souljazz direkte til dansegulvet – med den fedeste jazzklub-stemning og gode vibes. Den karismatiske crooner Morten Nitschky ryster din Sugarfoot, bakket op […] \\n",
-   "why": "Specific soul/jazz dance concert at Drop Inn, a venue Evgeny has previously marked GO; in person, local, and likely conversation-friendly music night.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/nitschky-and-the-sugarfoot/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "live music",
-     "soul",
-     "dancing"
-    ],
-    "expect": "Swinging soul-jazz band playing straight to the dance floor.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "b2956bcb4b411fd67176",
-   "title": "Los Fabulosos Cadillacs @ Poolen",
-   "start": "2026-12-01T20:30:00+01:00",
-   "end": null,
-   "location": "Poolen",
-   "lat": 55.691037,
-   "lon": 12.622331,
-   "placedBy": "place",
-   "cost": "50 DKK",
-   "score": 74,
-   "pick": false,
-   "category": "music",
-   "summary": "Los Fabulosos Cadillacs at Poolen at 2026-12-01T20:30:00+0100",
-   "why": "Specific concert by established band at Poolen; low ticket price 50 DKK; in person and local; limited availability makes early action needed.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43239681-los-fabulosos-cadillacs-at-poolen?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "unknown",
-    "price_dkk": 50,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live concert by Los Fabulosos Cadillacs at Poolen.",
-    "model": "deepseek-flash"
-   }
   },
   {
    "id": "bec97c6ce16afddd0781",
