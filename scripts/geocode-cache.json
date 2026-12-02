@@ -105,6 +105,13 @@
    "lon": 12.565971,
    "query": "Arni Magnussons Gade 2, 1577 København V"
   },
+  "BIBLIOTEKET Rentemestervej": {
+   "kind": "amenity",
+   "label": "Biblioteket på Rentemestervej, Rentemestervej, Utterslev, Bispebjerg, København, Københavns Kommune, Region Hovedstaden,",
+   "lat": 55.708444,
+   "lon": 12.523103,
+   "query": "BIBLIOTEKET Rentemestervej"
+  },
   "BLOX": {
    "kind": "building",
    "label": "BLOX, Christians Brygge, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmar",
@@ -287,6 +294,13 @@
    "lon": 12.553236,
    "query": "Danas Pl. 13, Frederiksberg"
   },
+  "Danneskiold-Samsøes Allé 51": {
+   "kind": "place",
+   "label": "51, Danneskiold-Samsøes Allé, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1434, Danmark",
+   "lat": 55.681496,
+   "lon": 12.604536,
+   "query": "Danneskiold-Samsøes Allé 51"
+  },
   "Danneskiold-Samsøes Allé 51, København": {
    "kind": "place",
    "label": "51, Danneskiold-Samsøes Allé, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1434, Danmark",
@@ -314,6 +328,13 @@
    "lat": 55.682035,
    "lon": 12.602023,
    "query": "Ekvipagemestervej 10, 1438 København K"
+  },
+  "Elektrovej 331": {
+   "kind": "place",
+   "label": "331, Elektrovej, Fuglevad, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Hovedstaden, 2800, Danmark",
+   "lat": 55.783613,
+   "lon": 12.513566,
+   "query": "Elektrovej 331"
   },
   "Eliaskirken": {
    "kind": "amenity",
@@ -455,6 +476,13 @@
    "lon": 12.573746,
    "query": "Hovedbiblioteket"
   },
+  "Højbro Pl. 10": {
+   "kind": "square",
+   "label": "Højbro Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1200, Danmark",
+   "lat": 55.678375,
+   "lon": 12.579851,
+   "query": "Højbro Pl. 10"
+  },
   "Højbro Pl. 8, København": {
    "kind": "square",
    "label": "Højbro Plads, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1200, Danmark",
@@ -489,6 +517,13 @@
    "lat": 55.709166,
    "lon": 12.576495,
    "query": "Jagtvej 227, 2100 København Ø"
+  },
+  "Jazzhus Montmartre, Copenhagen": {
+   "kind": "amenity",
+   "label": "Jazzhus Montmartre, Store Regnegade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1110, Danm",
+   "lat": 55.682002,
+   "lon": 12.58246,
+   "query": "Jazzhus Montmartre, Copenhagen"
   },
   "Jernbane Allé 38, 2720 Vanløse": {
    "kind": "place",
@@ -615,6 +650,13 @@
    "lat": 55.664315,
    "lon": 12.58057,
    "query": "Leifsgade 9, 2300 København S"
+  },
+  "Lille VEGA, Enghavevej 40, København V": {
+   "kind": "place",
+   "label": "40, Enghavevej, Humleby, Den Gule By, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1674, Danmark",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "query": "Enghavevej 40, København V"
   },
   "Linnés Allé 2, 2630 Taastrup": {
    "kind": "place",
@@ -805,6 +847,13 @@
    "lon": 12.577096,
    "query": "Pilestræde 65, 1112 København K"
   },
+  "Pool": {
+   "kind": "amenity",
+   "label": "Pool, Boltens Gård, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1301, Danmark",
+   "lat": 55.682021,
+   "lon": 12.584869,
+   "query": "Pool"
+  },
   "Poolen": {
    "kind": "amenity",
    "label": "Poolen, Refshalevej, Refshaleøen, København, Københavns Kommune, Region Hovedstaden, 1432, Danmark",
@@ -916,6 +965,13 @@
    "lat": 55.791099,
    "lon": 12.520697,
    "query": "South Campus"
+  },
+  "Southern Cross Pub": {
+   "kind": "amenity",
+   "label": "Southern Cross Pub, Løngangstræde, Vestervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1468, Danmar",
+   "lat": 55.675229,
+   "lon": 12.572422,
+   "query": "Southern Cross Pub"
   },
   "Strandlodsvej 11e, 2300 København S": {
    "kind": "place",
@@ -1029,6 +1085,13 @@
    "lon": 12.566673,
    "query": "Vester Voldgade 8, 1552 København V"
   },
+  "Villette": {
+   "kind": "amenity",
+   "label": "Villette DK, Fælledvej, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1371, Danmark",
+   "lat": 55.689168,
+   "lon": 12.560303,
+   "query": "Villette"
+  },
   "Vintønden": {
    "kind": "amenity",
    "label": "Vintønden, Godthåbsvej, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1951, Danmark",
@@ -1109,12 +1172,15 @@
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
+  "Henckels Torg 3": "2026-12-02T13:59:58+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
+  "Jorcks Bistro (kantine og mødecenter)": "2026-12-02T14:00:15+00:00",
   "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-11-28T19:11:57+00:00",
   "Le Filou": "2026-11-28T19:10:37+00:00",
   "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
+  "Matrikel1": "2026-12-02T14:00:02+00:00",
   "Minc": "2026-11-28T19:11:40+00:00",
   "Musik Loppen": "2026-11-28T19:13:43+00:00",
   "Online on Zoom": "2026-11-28T19:14:17+00:00",
@@ -1131,7 +1197,8 @@
   "Tivoli Hotel & Congress Center": "2026-11-30T12:38:14+00:00",
   "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-11-28T19:11:34+00:00",
   "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
-  "Webinar · Online": "2026-11-28T19:10:41+00:00"
+  "Webinar · Online": "2026-11-28T19:10:41+00:00",
+  "[{'@type': 'VirtualLocation', 'url': 'https://www.meetup.com/generative-ai-belgium/events/317367666/'}, {'@type': 'Place', 'name': 'Gent Wintercircus', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Gent', 'addressRegion': '', 'addressCountry': 'be', 'streetAddress': 'Miriam Makebaplein 2, Gent'}}]": "2026-12-02T14:00:07+00:00"
  },
  "overrides": {}
 }
