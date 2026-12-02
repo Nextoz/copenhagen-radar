@@ -119,6 +119,13 @@
    "lon": 12.57919,
    "query": "BLOX"
   },
+  "BLOXHUB": {
+   "kind": "amenity",
+   "label": "BLOXHUB, Bryghuspladsen, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1473, Danmar",
+   "lat": 55.672306,
+   "lon": 12.57796,
+   "query": "BLOXHUB"
+  },
   "BRUS": {
    "kind": "amenity",
    "label": "BRUS, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
@@ -272,6 +279,20 @@
    "lat": 55.67233,
    "lon": 12.58718,
    "query": "Christians Kirke"
+  },
+  "Christianshavns Bibliotek": {
+   "kind": "amenity",
+   "label": "Christianshavns Bibliotek, Dronningensgade, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstade",
+   "lat": 55.672294,
+   "lon": 12.592092,
+   "query": "Christianshavns Bibliotek"
+  },
+  "Copenhagen FinTech Lab": {
+   "kind": "office",
+   "label": "Copenhagen Fintech Lab, Applebys Plads, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstade",
+   "lat": 55.671097,
+   "lon": 12.58543,
+   "query": "Copenhagen FinTech Lab"
   },
   "Copenhagen Main Library, Krystalgade 15, Copenhagen": {
    "kind": "place",
@@ -468,6 +489,13 @@
    "lat": 55.765355,
    "lon": 12.406878,
    "query": "Hareskov st."
+  },
+  "Hotel Cecil": {
+   "kind": "amenity",
+   "label": "Hotel Cecil, Niels Hemmingsens Gade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1151, Danma",
+   "lat": 55.679301,
+   "lon": 12.577718,
+   "query": "Hotel Cecil"
   },
   "Hovedbiblioteket": {
    "kind": "amenity",
@@ -875,6 +903,13 @@
    "lon": 12.562845,
    "query": "Prosa"
   },
+  "Proud Mary Pub Copenhagen": {
+   "kind": "amenity",
+   "label": "Proud Mary, Vesterbrogade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1608, Danmark",
+   "lat": 55.675785,
+   "lon": 12.567133,
+   "query": "Proud Mary Pub Copenhagen"
+  },
   "Radisson Blu Scandinavia Hotel, Copenhagen": {
    "kind": "amenity",
    "label": "Radisson Blu Scandinavia Hotel Personalekantine, Amager Boulevard, Islands Brygge, Christianshavn, København, Københavns",
@@ -972,6 +1007,13 @@
    "lat": 55.675229,
    "lon": 12.572422,
    "query": "Southern Cross Pub"
+  },
+  "Store VEGA, Enghavevej 40, Copenhagen V": {
+   "kind": "place",
+   "label": "40, Enghavevej, Humleby, Den Gule By, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 1674, Danmark",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "query": "Enghavevej 40, Copenhagen V"
   },
   "Strandlodsvej 11e, 2300 København S": {
    "kind": "place",
@@ -1120,6 +1162,13 @@
    "lon": 12.576374,
    "query": "Øbro Jagtvej Library"
   },
+  "Ølsnedkeren": {
+   "kind": "amenity",
+   "label": "Ølsnedkeren Ølbar, Griffenfeldsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1971, Da",
+   "lat": 55.685927,
+   "lon": 12.552337,
+   "query": "Ølsnedkeren"
+  },
   "Øster Farimagsgade 16B, København": {
    "kind": "place",
    "label": "16B, Øster Farimagsgade, Østervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
@@ -1174,6 +1223,7 @@
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
   "Henckels Torg 3": "2026-12-02T13:59:58+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
+  "IDA Conference": "2026-12-02T14:40:02+00:00",
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
   "Jorcks Bistro (kantine og mødecenter)": "2026-12-02T14:00:15+00:00",
@@ -1191,6 +1241,7 @@
   "SDU Sønderborg · Sydjysk": "2026-12-01T11:59:34+00:00",
   "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
   "Store VEGA": "2026-11-28T19:13:51+00:00",
+  "Store VEGA, Copenhagen": "2026-12-02T14:39:56+00:00",
   "Studieförbundet Vuxenskolan (Near Gustav Adolf Torg)": "2026-12-01T08:43:35+00:00",
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
   "Tivoli Concert Hall": "2026-12-01T11:59:38+00:00",

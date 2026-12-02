@@ -1,10 +1,10 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-02T11:37:08+01:00",
- "exported": "2026-12-02T13:59:26+00:00",
- "count": 40,
- "unplaced": 29,
- "placedByAiAddress": 8,
+ "exported": "2026-12-02T14:39:06+00:00",
+ "count": 45,
+ "unplaced": 24,
+ "placedByAiAddress": 7,
  "online_or_no_place": 8,
  "events": [
   {
@@ -366,14 +366,33 @@
    }
   },
   {
+   "id": "369aa9c5cf17295dfd4f",
+   "title": "The Entrepreneurs",
+   "start": "2026-12-05T00:00:00+01:00",
+   "end": "2026-12-05T20:00:00+01:00",
+   "location": "Hotel Cecil",
+   "lat": 55.679301,
+   "lon": 12.577718,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "The Entrepreneurs take the stage at Hotel Cecil for an evening concert.",
+   "why": "The Entrepreneurs take the stage at Hotel Cecil for an evening concert.",
+   "source": "Scout Brain explorer",
+   "url": "https://hvaderpaa.dk/en/event/35744/",
+   "ai": null
+  },
+  {
    "id": "5a48fc4d8890200ba989",
    "title": "ZERO-TO-DEMO: AI Venture Sprint | Cohort 04",
    "start": "2026-12-05T09:00:00+01:00",
    "end": "2026-12-06T22:00:00+01:00",
    "location": "BLOXHUB",
-   "lat": 55.672104,
-   "lon": 12.578912,
-   "placedBy": "ai-address",
+   "lat": 55.672306,
+   "lon": 12.57796,
+   "placedBy": "place",
    "cost": "Unknown / verify",
    "score": 0,
    "pick": false,
@@ -574,6 +593,25 @@
     "expect": "Open mic poetry and spoken word night with sign-ups managed by hosts.",
     "model": "deepseek-flash"
    }
+  },
+  {
+   "id": "500feafb481f28abdf36",
+   "title": "Speed Dating in Copenhagen 23-35 years",
+   "start": "2026-12-07T19:00:00+01:00",
+   "end": "2026-12-07T21:30:00+01:00",
+   "location": "Ølsnedkeren",
+   "lat": 55.685927,
+   "lon": 12.552337,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "community",
+   "summary": "SpeedDating event for singles aged 23-35 where you meet 6-12 potential partners through quick 7-10 minute dates.",
+   "why": "SpeedDating event for singles aged 23-35 where you meet 6-12 potential partners through quick 7-10 minute dates.",
+   "source": "Scout Brain explorer",
+   "url": "https://hvaderpaa.dk/en/event/27338/",
+   "ai": null
   },
   {
    "id": "4a72f254b5a4f10d4f80",
@@ -865,6 +903,25 @@
    }
   },
   {
+   "id": "12b17ec47b9025c171b4",
+   "title": "Welcome to Denmark - Best of 2026 & Christmas hygge :) #215",
+   "start": "2026-12-10T17:30:00+01:00",
+   "end": "2026-12-10T19:30:00+01:00",
+   "location": "Christianshavns Bibliotek",
+   "lat": 55.672294,
+   "lon": 12.592092,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 53,
+   "pick": false,
+   "category": "community",
+   "summary": "",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the Jev pre-screen.",
+   "source": "Meetup Copenhagen",
+   "url": "https://www.meetup.com/copenhagen_expat_meetup/events/315733636/",
+   "ai": null
+  },
+  {
    "id": "9658c43457334c6fd319",
    "title": "Pydata Copenhagen: Christmas Social Edition",
    "start": "2026-12-10T18:00:00+01:00",
@@ -894,6 +951,25 @@
     "expect": "Relaxed Christmas social for Python developers over drinks at BRUS.",
     "model": "deepseek-flash"
    }
+  },
+  {
+   "id": "62b5176b08d8a1c1389a",
+   "title": "Fintech Actually / 2026 Year End Celebration",
+   "start": "2026-12-11T16:00:00+01:00",
+   "end": "2026-12-11T21:00:00+01:00",
+   "location": "Copenhagen FinTech Lab",
+   "lat": 55.671097,
+   "lon": 12.58543,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 50,
+   "pick": false,
+   "category": "tech",
+   "summary": "",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the keyword score.",
+   "source": "Luma Copenhagen Tech",
+   "url": "https://luma.com/copenh-mgyz",
+   "ai": null
   },
   {
    "id": "da30147cfa50e57dc3fc",
@@ -944,6 +1020,25 @@
     "expect": "International poetry night with themed readings from various poets.",
     "model": "deepseek-flash"
    }
+  },
+  {
+   "id": "af1b1b61a71934bd7210",
+   "title": "Oplev Cory Wong i Store VEGA. Køb billetter her",
+   "start": "2026-12-14T18:00:00+01:00",
+   "end": null,
+   "location": "Store VEGA, Enghavevej 40, Copenhagen V",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Den funky guitarvirtuos følger op på udsolgte shows i Store VEGA og Poolen med koncerter to dage i træk i Store VEGA den 13. og 14. december.",
+   "why": "Den funky guitarvirtuos følger op på udsolgte shows i Store VEGA og Poolen med koncerter to dage i træk i Store VEGA den 13.",
+   "source": "Scout Brain explorer",
+   "url": "https://vega.dk/event/cory-wong-2026-12-14",
+   "ai": null
   },
   {
    "id": "01e7a5afc0b882d9864f",
