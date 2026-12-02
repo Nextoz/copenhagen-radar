@@ -1,100 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-02T15:48:51+01:00",
- "exported": "2026-12-02T19:56:49+00:00",
- "count": 92,
- "unplaced": 21,
- "placedByAiAddress": 10,
+ "exported": "2026-12-02T21:42:07+00:00",
+ "count": 89,
+ "unplaced": 20,
+ "placedByAiAddress": 9,
  "online_or_no_place": 15,
  "events": [
-  {
-   "id": "72a4f9229c7b680d534c",
-   "title": "Attention and distraction in the digital age",
-   "start": "2026-12-02T18:00:00+01:00",
-   "end": null,
-   "location": "South Campus, 4A.0.68",
-   "lat": 55.662659,
-   "lon": 12.589435,
-   "placedBy": "alias",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "culture",
-   "summary": "02. december 2026 kl. 09;00 Arrangementstype: Workshop Sted: South Campus, 4A.0.68 Arrangør: Jelle Bruineberg & Odysseus Stone, Center for Subjectivity Research Workshop",
-   "why": "02.",
-   "source": "University of Copenhagen humanities calendar",
-   "url": "https://cfs.ku.dk/calendar-main/2026/attention-and-distraction-in-the-digital-age/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning"
-    ],
-    "expect": "Academic workshop on attention and distraction in the digital age.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "6ef24b9abe6542dbf8ea",
-   "title": "Practical Philosophy Meetup - Copenhagen 🇩🇰",
-   "start": "2026-12-02T19:00:00+01:00",
-   "end": "2026-12-02T21:00:00+01:00",
-   "location": "Paludan Bogcafe",
-   "lat": 55.680331,
-   "lon": 12.573301,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 95,
-   "pick": true,
-   "category": "community",
-   "summary": "**🏛️ WHAT'S PRACTICAL PHILOSOPHY ABOUT?** Practical Philosophy is a weekly meet-up that brings critical thinkers together for an opportunity to dive deep",
-   "why": "Interactive philosophy discussion closely matches recent explicit Go feedback and the desire for meaningful social conversation.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/practical-philosophy-club-copenhagen-denmark/events/317399658/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "meet people"
-    ],
-    "expect": "Weekly practical philosophy meetup for critical thinkers to discuss ideas.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "b26c1f5aeb9797f2bcdd",
-   "title": "International SpeedDating in Copenhagen age 30-45",
-   "start": "2026-12-02T19:00:00+01:00",
-   "end": "2026-12-02T21:30:00+01:00",
-   "location": "Skaal",
-   "lat": 55.682326,
-   "lon": 12.573648,
-   "placedBy": "place",
-   "cost": "175 DKK",
-   "score": 0,
-   "pick": false,
-   "category": "community",
-   "summary": "Speed dating event for singles aged 30-45 in Copenhagen, where you meet 6-12 potential partners in quick succession. Each date lasts 7-10 minutes, with matches communicated by email the following day.",
-   "why": "Speed dating event for singles aged 30-45 in Copenhagen, where you meet 6-12 potential partners in quick succession.",
-   "source": "Scout Brain explorer",
-   "url": "https://hvaderpaa.dk/en/event/27587/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 175,
-    "crowd": "small",
-    "good_for": [
-     "meet people"
-    ],
-    "expect": "In-person speed dating for singles aged 30-45 with 6-12 short dates.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "b9d923da269371792017",
    "title": "Jam Night",
