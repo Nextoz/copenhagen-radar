@@ -307,6 +307,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "17945c69f098552ab7b2": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Free film discussion club run by Film Society Denmark; the listing gives no film or schedule.",
+   "good_for": [
+    "film",
+    "meet people",
+    "learning"
+   ],
+   "id": "17945c69f098552ab7b2",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "179959725f4c060d107b": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -349,6 +365,20 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "unknown"
+  },
+  "1be596cd63ceab1d2236": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "large",
+   "expect": "Concert by Norwegian singer-songwriter Thomas Dybdahl at Store VEGA on 15 December at 20:00.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "1be596cd63ceab1d2236",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
   },
   "1c3189636ef4392143a4": {
    "address": "Enghavevej 40, 1674 København V",
@@ -394,6 +424,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "23469188d38c33c18f99": {
+   "address": "Kultorvet 9, 1175 København K",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Afternoon workshop making your own leather journal in a relaxed café setting.",
+   "good_for": [
+    "creative",
+    "meet people"
+   ],
+   "id": "23469188d38c33c18f99",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 450,
+   "setting": "indoor"
+  },
   "246fe390ece634fc7d75": {
    "address": "Øster Farimagsgade 5a, 1353 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -407,6 +452,22 @@
    "id": "246fe390ece634fc7d75",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "25bd8232675fb2c2f198": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "medium",
+   "expect": "Christmas leadership session with Mads Steffensen on managing dilemmas, with gløgg and æbleskiver.",
+   "good_for": [
+    "networking",
+    "learning",
+    "food"
+   ],
+   "id": "25bd8232675fb2c2f198",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -516,6 +577,37 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "3078c42193bf8640031e": {
+   "address": "Jernbane Allé 38, 2720 Vanløse",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters public speaking group where members practise speaking in a supportive, low-pressure setting.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "3078c42193bf8640031e",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "317b8c3826feffc49bd0": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Free demo day at Henckels Torg; the listing has no description of what is shown.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "317b8c3826feffc49bd0",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
   "327c1bcca1c3e1358b63": {
    "address": "Gammel Strand 26, 1202 København K",
    "at": "2026-11-29T17:09:08+00:00",
@@ -576,6 +668,21 @@
    "id": "342eed6e0400ed000e47",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "34c36b5a4dc5d6ca84f1": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "One-session Fiasco roleplaying game for 3-5 players; little preparation needed.",
+   "good_for": [
+    "games",
+    "meet people"
+   ],
+   "id": "34c36b5a4dc5d6ca84f1",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -749,6 +856,36 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "48d6ad627bbce00dfcc7": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Free morning event on AI in marketing and business, limited to 48 places, aimed at one practical use case.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "48d6ad627bbce00dfcc7",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "4c10996ffa7d0f3844a7": {
+   "address": "Krystalgade 15, 1172 København K",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "In-person group reading one ML/AI paper per session, section by section; no preparation needed.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "4c10996ffa7d0f3844a7",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "4c558ae5907807e2e5c0": {
    "address": "Vester Farimagsgade 37A, 1606 København V",
    "at": "2026-11-28T19:15:25+00:00",
@@ -762,6 +899,21 @@
    "id": "4c558ae5907807e2e5c0",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "4c775947305d31e655fc": {
+   "address": "Strandlodsvej 11E, 2300 København S",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Group writing session in a café, usually quiet focused writing on your own projects.",
+   "good_for": [
+    "creative",
+    "meet people"
+   ],
+   "id": "4c775947305d31e655fc",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -884,6 +1036,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "58bd7f9c370e2f9cb31f": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "An 8 vs 8 football game on a booked pitch at Holmen; 10 kr per player.",
+   "good_for": [
+    "sports",
+    "meet people"
+   ],
+   "id": "58bd7f9c370e2f9cb31f",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 10,
+   "setting": "outdoor"
   },
   "59edf178f6cbde3b2f06": {
    "address": "Nørrebrogade 208, 2200 København N",
@@ -1174,6 +1341,21 @@
    "price_dkk": 50,
    "setting": "indoor"
   },
+  "7cb52e774f6f2ebff2cc": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Talk and playthrough of the game Cairn focused on its sound, with guests from the game's audio team.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "7cb52e774f6f2ebff2cc",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "7cf583be38f9dc39d6a1": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -1338,6 +1520,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "928a6c453f1a23023471": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "medium",
+   "expect": "Invite-only evening where women in tech meet about ten hiring companies in short one-to-one talks.",
+   "good_for": [
+    "networking",
+    "career"
+   ],
+   "id": "928a6c453f1a23023471",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "92c771ee463809dcbf39": {
    "address": "Charlotte Ammundsens Pl. 3, 1359 København K",
@@ -1520,6 +1717,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "9d3f9a7faf0c7d9352f6": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Evening outdoor 8-a-side football on a booked pitch from 20:15; 10 kr, with sign-out rules.",
+   "good_for": [
+    "sports",
+    "late night",
+    "meet people"
+   ],
+   "id": "9d3f9a7faf0c7d9352f6",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 10,
+   "setting": "outdoor"
+  },
   "9dda835c1a0a45097849": {
    "address": "Jagtvej 227, 2100 København Ø",
    "at": "2026-11-28T19:15:38+00:00",
@@ -1534,6 +1747,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9df7117a3b70815e72c1": {
+   "address": "Emil Holms Kanal 20, 2300 København S",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "large",
+   "expect": "Concert at DR Koncerthuset, 17 December 19:00, with Dreamers' Circus, Ale Möller and Sofia Karlsson.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "9df7117a3b70815e72c1",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 390,
    "setting": "indoor"
   },
   "9f7add6d19e9de41601d": {
@@ -1566,6 +1793,21 @@
    "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "a00eb3c3b99785ac6900": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Homemade dinner at a host's Frederiksberg home with stories from a set designer's life and work.",
+   "good_for": [
+    "food",
+    "meet people"
+   ],
+   "id": "a00eb3c3b99785ac6900",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "a24ca154418e4b8c9c24": {
@@ -1734,6 +1976,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "ae4296e867c2cbb663a9": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Meetup on practical philosophy held at a bookcafé; the listing has no description.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "ae4296e867c2cbb663a9",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "afbfb507831d06aa3368": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -1764,6 +2021,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "b191680693497ee3bf07": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Free group run hosted by Dear World, starting at Papirøen; pace and route not given.",
+   "good_for": [
+    "outdoors",
+    "sports",
+    "meet people"
+   ],
+   "id": "b191680693497ee3bf07",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "outdoor"
   },
   "b26c1f5aeb9797f2bcdd": {
    "address": "",
@@ -1931,6 +2204,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "c004387cb829f5412415": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "medium",
+   "expect": "Danish thrash metal band Artillery live at Beta on 12 December from 20:00.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "c004387cb829f5412415",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "c1d4208415bd32d0ac6e": {
    "address": "Krystalgade 15, 1172 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -2020,6 +2308,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "ca1549fd21624bf440bd": {
+   "address": "Falkoner Allé 54, 2000 Frederiksberg",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Informal coffee conversation about purpose, fulfilment and what people want from their lives.",
+   "good_for": [
+    "meet people",
+    "learning"
+   ],
+   "id": "ca1549fd21624bf440bd",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "cbb307b15051f6afffe9": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2097,6 +2400,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "d3323703dd2d12a220a5": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Festive Christmas Catan meetup on Sunday 13 December from 15:00; sign-up is by DM.",
+   "good_for": [
+    "games",
+    "meet people"
+   ],
+   "id": "d3323703dd2d12a220a5",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "d5a8381119689f2e4a8e": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -2128,6 +2446,38 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "d7b2e2b5cdc566c7f56b": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Club night from 20:00 on 3 December mixing music, art and connection; lineup is on the ticket page.",
+   "good_for": [
+    "live music",
+    "late night",
+    "meet people"
+   ],
+   "id": "d7b2e2b5cdc566c7f56b",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "d7c3f23c827b53b35c04": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "small",
+   "expect": "Hands-on action painting session with cocktails at Bien Contemporary; price and schedule not listed.",
+   "good_for": [
+    "art",
+    "creative",
+    "meet people"
+   ],
+   "id": "d7c3f23c827b53b35c04",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "d852e994e7dfe455c342": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2142,6 +2492,52 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "unknown"
+  },
+  "d98d5cf77f6c8eeddd59": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Free screening of The AI Doc followed by a group discussion; no further description given.",
+   "good_for": [
+    "film",
+    "meet people"
+   ],
+   "id": "d98d5cf77f6c8eeddd59",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "d9ae5dea2ab07e4cdbb9": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Artist talk with writer and musician Jacob Bellens, followed by a short concert; free entry.",
+   "good_for": [
+    "live music",
+    "learning"
+   ],
+   "id": "d9ae5dea2ab07e4cdbb9",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "daf10a6a78a7a680b3b2": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Weekly open jam from 21:00; anyone can play, with a house band each week.",
+   "good_for": [
+    "live music",
+    "meet people",
+    "late night"
+   ],
+   "id": "daf10a6a78a7a680b3b2",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
   },
   "dd63b7dd59382b03fe9a": {
    "address": "Leifsgade 9, 2300 København S",
@@ -2219,6 +2615,35 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "e260a65f3b0178de5af7": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "large",
+   "expect": "Concert by guitarist Cory Wong at VEGA on 13 December; start time and ticket prices not listed.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "e260a65f3b0178de5af7",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e5ad272ae4ed1e7b2bc7": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Part II of a history talk, The Six Forgotten Giants; the listing has no further description.",
+   "good_for": [
+    "learning",
+    "history"
+   ],
+   "id": "e5ad272ae4ed1e7b2bc7",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "unknown"
   },
   "e5b0c99acadc6190e309": {
    "address": "",
@@ -2442,6 +2867,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "f34fc5ce5a05cf32acd8": {
+   "address": "",
+   "at": "2026-12-03T18:49:58+00:00",
+   "crowd": "unknown",
+   "expect": "Save-the-date orientation for volunteers at the Amager Strand Welcome House; the listing has little detail.",
+   "good_for": [
+    "community",
+    "meet people"
+   ],
+   "id": "f34fc5ce5a05cf32acd8",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "f37bd6f2adf9c7bbd944": {
    "address": "Kompagnistræde 11, 1208 København K",

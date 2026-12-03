@@ -1106,6 +1106,13 @@
    "lon": 12.544246,
    "query": "Enghavevej 40, Copenhagen V"
   },
+  "Strandlodsvej 11E, 2300 København S": {
+   "kind": "place",
+   "label": "11E, Strandlodsvej, Sundbyøster, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.665984,
+   "lon": 12.621475,
+   "query": "Strandlodsvej 11E, 2300 København S"
+  },
   "Strandlodsvej 11e, 2300 København S": {
    "kind": "place",
    "label": "11E, Strandlodsvej, Sundbyøster, Sundbyerne, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
