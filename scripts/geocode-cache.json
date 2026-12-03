@@ -168,6 +168,13 @@
    "lon": 12.518391,
    "query": "Bastard Café Valby"
   },
+  "Bastard Nørrebro": {
+   "kind": "amenity",
+   "label": "Bastard Café Nørrebro, Hothers Plads, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "query": "Bastard Nørrebro"
+  },
   "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg": {
    "kind": "place",
    "label": "54, Falkoner Allé, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 2000, Danmark",
@@ -209,6 +216,13 @@
    "lat": 55.694293,
    "lon": 12.568858,
    "query": "Blegdamsvej 60B, København"
+  },
+  "Bredgade 38, København": {
+   "kind": "place",
+   "label": "38, Bredgade, Frederiksstaden, Indre By, København, Københavns Kommune, Region Hovedstaden, 1260, Danmark",
+   "lat": 55.683918,
+   "lon": 12.590126,
+   "query": "Bredgade 38, København"
   },
   "Bryghuspladsen 10, 1473 København K": {
    "kind": "place",
@@ -321,6 +335,13 @@
    "lat": 55.681988,
    "lon": 12.60074,
    "query": "Copenhagen Opera House / Operaen"
+  },
+  "DR Koncerthuset": {
+   "kind": "amenity",
+   "label": "DR Koncerthuset, Emil Holms Kanal, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 1421",
+   "lat": 55.65793,
+   "lon": 12.588982,
+   "query": "DR Koncerthuset"
   },
   "Danas Pl. 13, Frederiksberg": {
    "kind": "square",
@@ -595,6 +616,13 @@
    "lon": 12.491309,
    "query": "Jernbane Allé 38, 2720 Vanløse"
   },
+  "Jolene": {
+   "kind": "amenity",
+   "label": "Jolene, Staldgade, Postbyen, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1711, Danmark",
+   "lat": 55.667266,
+   "lon": 12.561203,
+   "query": "Jolene"
+  },
   "Karen Blixens Pl. 16, København": {
    "kind": "square",
    "label": "Karen Blixens Plads, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, Danmark",
@@ -657,6 +685,13 @@
    "lat": 55.680876,
    "lon": 12.573653,
    "query": "Krystalgade 15, 1172 København K"
+  },
+  "Krystalgade 15, København": {
+   "kind": "place",
+   "label": "15, Krystalgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1172, Danmark",
+   "lat": 55.680876,
+   "lon": 12.573653,
+   "query": "Krystalgade 15, København"
   },
   "Krystalgade 22, København": {
    "kind": "place",
@@ -903,6 +938,13 @@
    "lon": 12.599663,
    "query": "Papirøen 25, 1436 København K"
   },
+  "Papirøen 25, København": {
+   "kind": "place",
+   "label": "25, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmark",
+   "lat": 55.679251,
+   "lon": 12.599663,
+   "query": "Papirøen 25, København"
+  },
   "Pilestræde 65, 1112 København K": {
    "kind": "place",
    "label": "65, Pilestræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1112, Danmark",
@@ -1000,6 +1042,13 @@
    "lat": 55.662032,
    "lon": 12.583109,
    "query": "Skolen på Islands Brygge"
+  },
+  "Social Brew Kulturtorvet, Kultorvet 9, 1175 København, Copenhagen": {
+   "kind": "place",
+   "label": "9, Kultorvet, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1175, Danmark",
+   "lat": 55.682312,
+   "lon": 12.573681,
+   "query": "Kultorvet 9, 1175 København"
   },
   "Solvang Bibliotek": {
    "kind": "amenity",
@@ -1134,6 +1183,13 @@
    "lon": 12.544096,
    "query": "VEGA"
   },
+  "VEGA - Musikkens Hus, Store VEGA": {
+   "kind": "amenity",
+   "label": "Musikkens hus VEGA Artistkantine, Enghavevej, Humleby, Den Gule By, Vesterbro, København, Københavns Kommune, Region Hov",
+   "lat": 55.667958,
+   "lon": 12.544243,
+   "query": "VEGA - Musikkens Hus"
+  },
   "Vandkunsten 5, 1467 København K": {
    "kind": "place",
    "label": "5, Vandkunsten, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1467, Danmark",
@@ -1260,6 +1316,7 @@
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
+  "Bien Contemporary": "2026-12-03T00:03:49+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
   "Central Library": "2026-11-29T17:09:24+00:00",
   "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2026-11-30T12:37:54+00:00",
@@ -1270,6 +1327,7 @@
   "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
+  "Ghost Ship Games": "2026-12-03T00:03:33+00:00",
   "H15 Scene & Studio": "2026-12-02T14:44:40+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
   "Henckels Torg 3": "2026-12-02T13:59:58+00:00",
