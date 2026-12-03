@@ -1,42 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-03T00:39:16+01:00",
- "exported": "2026-12-03T00:03:26+00:00",
- "count": 99,
- "unplaced": 26,
+ "exported": "2026-12-03T12:42:53+00:00",
+ "count": 98,
+ "unplaced": 25,
  "placedByAiAddress": 13,
  "online_or_no_place": 17,
  "events": [
-  {
-   "id": "13542f95af2fb710c1f4",
-   "title": "Payroll for Breakfast: Your Team, Your Countries, One Platform",
-   "start": "2026-12-03T09:00:00+01:00",
-   "end": "2026-12-03T11:00:00+01:00",
-   "location": "Nimb Hotel, Bernstorffsgade 5, København",
-   "lat": 55.673606,
-   "lon": 12.566004,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "professional",
-   "summary": "Hosts: Sandra Mittica, Nicolai Dam Hansen, Nina Burchardt",
-   "why": "Hosts: Sandra Mittica, Nicolai Dam Hansen, Nina Burchardt",
-   "source": "Luma Copenhagen city discovery",
-   "url": "https://luma.com/2bibam1p",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "networking",
-     "learning"
-    ],
-    "expect": "Free breakfast talk on payroll platforms at Nimb Hotel.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "6e49ae9d5dc960daf882",
    "title": "AI og Fremtidens Jurister",
