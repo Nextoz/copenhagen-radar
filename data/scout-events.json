@@ -1,102 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-03T00:39:16+01:00",
- "exported": "2026-12-03T19:14:00+00:00",
- "count": 95,
+ "exported": "2026-12-03T21:56:36+00:00",
+ "count": 92,
  "unplaced": 18,
- "placedByAiAddress": 15,
+ "placedByAiAddress": 14,
  "online_or_no_place": 15,
  "events": [
-  {
-   "id": "9b331469921344912d9d",
-   "title": "UX for Business Impact & Networking with French Tech Copenhagen!",
-   "start": "2026-12-03T17:30:00+01:00",
-   "end": "2026-12-03T22:00:00+01:00",
-   "location": "Løngangstræde 37, København",
-   "lat": 55.675243,
-   "lon": 12.572428,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 83,
-   "pick": false,
-   "category": "professional",
-   "summary": "Hosts: FT CPH",
-   "why": "Free, open Copenhagen networking with 31 visible attendees offers credible conversation access and adjacent product/business contacts.",
-   "source": "Luma Copenhagen tech discovery",
-   "url": "https://luma.com/y4o729yw",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "networking",
-     "learning"
-    ],
-    "expect": "Talk on UX for business impact plus networking with French Tech Copenhagen.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "e73ddc0a0858ec084faf",
-   "title": "MeshCore 101 📡 | Build Your Own Off-Grid Communication System",
-   "start": "2026-12-03T18:00:00+01:00",
-   "end": "2026-12-03T21:00:00+01:00",
-   "location": "Kildevæld Kulturcenter",
-   "lat": 55.715605,
-   "lon": 12.568423,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 85,
-   "pick": true,
-   "category": "professional",
-   "summary": "**Free · Registration required · Ages 15+** Ever wondered how you could send messages without mobile coverage, internet access or even the electrical grid? Join us at Kildevæld Digital Workshop for a hands-on introduction to **MeshCore**, an off-grid communication system that uses LoRa radio technol",
-   "why": "A free hands-on networking workshop offers concrete technical experimentation and natural conversations in a local community setting.",
-   "source": "Meetup Copenhagen technology events",
-   "url": "https://www.meetup.com/kildevaeld-digital-workshop-copenhagen/events/317289191/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "learning"
-    ],
-    "expect": "Hands-on workshop building off-grid LoRa messaging with MeshCore; ages 15+.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "0e425c4d241e508d3291",
-   "title": "Experience NORIDC PLUS",
-   "start": "2026-12-03T18:00:00+01:00",
-   "end": null,
-   "location": "Lille VEGA, Copenhagen",
-   "lat": 55.667996,
-   "lon": 12.544246,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "music",
-   "summary": "On December 3rd, there will be musical northern lights in Lille VEGA when four of Scandinavia's most promising names put a strong emphasis on their talent at the festival NORDIC PLUS - Liveurope Festival 2026. Buy tickets via vega.dk and billetlugen.dk",
-   "why": "On December 3rd, there will be musical northern lights in Lille VEGA when four of Scandinavia's most promising names put a strong emphasis on their talent at th",
-   "source": "Scout Brain explorer",
-   "url": "https://vega.dk/en/event/nordic-plus-2026-12-03",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "festival",
-     "discover artists"
-    ],
-    "expect": "Nordic music festival night showcasing four promising Scandinavian acts.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "faad6a79a0ebc972b124",
    "title": "ASKE JACOBY & OLIVER MCEWAN",
