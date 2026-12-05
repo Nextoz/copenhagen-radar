@@ -21,6 +21,13 @@
    "lon": 12.555808,
    "query": "Gl. Kongevej 22, 1610 København"
   },
+  "25hours Hotel": {
+   "kind": "tourism",
+   "label": "25hours Hotel Paper Island, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmar",
+   "lat": 55.679315,
+   "lon": 12.59966,
+   "query": "25hours Hotel"
+  },
   "25hours Hotel, Papirøen 25, 1436 Copenhagen, Copenhagen": {
    "kind": "place",
    "label": "25, Papirøen, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1436, Danmark",
@@ -104,6 +111,13 @@
    "lat": 55.65672,
    "lon": 12.591758,
    "query": "Amagerfælledvej 108, København"
+  },
+  "Arne Jacobsens Allé 12, København": {
+   "kind": "place",
+   "label": "12, Arne Jacobsens Allé, Våren, Ørestad, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
+   "lat": 55.630999,
+   "lon": 12.575893,
+   "query": "Arne Jacobsens Allé 12, København"
   },
   "Arni Magnussons Gade 2, 1577 København V": {
    "kind": "place",
@@ -378,6 +392,13 @@
    "lon": 12.573329,
    "query": "Drop inn"
   },
+  "Eidsvoll Plads": {
+   "kind": "park",
+   "label": "Eidsvoll Plads, Nyboder, Indre By, København, Københavns Kommune, Region Hovedstaden, Danmark",
+   "lat": 55.690863,
+   "lon": 12.587829,
+   "query": "Eidsvoll Plads"
+  },
   "Ekvipagemestervej 10, 1438 København K": {
    "kind": "place",
    "label": "10, Ekvipagemestervej, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1438, Danmark",
@@ -482,6 +503,13 @@
    "lat": 55.677959,
    "lon": 12.579199,
    "query": "Gammel Strand 26, København"
+  },
+  "Gothersgade 8C, København": {
+   "kind": "place",
+   "label": "8C, Gothersgade, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1123, Danmark",
+   "lat": 55.682021,
+   "lon": 12.584858,
+   "query": "Gothersgade 8C, København"
   },
   "Guldbergsgade 29F, 2200 København N": {
    "kind": "place",
@@ -924,6 +952,13 @@
    "lon": 12.537383,
    "query": "Oficina Mejeriet"
   },
+  "Oscar Bar & Cafe, Regnbuepladsen 9, København": {
+   "kind": "place",
+   "label": "9, Regnbuepladsen, Vestervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
+   "lat": 55.675738,
+   "lon": 12.571633,
+   "query": "Regnbuepladsen 9, København"
+  },
   "Paludan Bog & Café, Fiolstræde 10, 1171 København, Denmark, København": {
    "kind": "place",
    "label": "10, Fiolstræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1171, Danmark",
@@ -951,6 +986,13 @@
    "lat": 55.681665,
    "lon": 12.577096,
    "query": "Pilestræde 65, 1112 København K"
+  },
+  "Pladehals Allé 26, st, København": {
+   "kind": "place",
+   "label": "26, Pladehals Allé, Frederiks Brygge, Sydhavnen, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 2450, Dan",
+   "lat": 55.655826,
+   "lon": 12.551215,
+   "query": "Pladehals Allé 26"
   },
   "Pool": {
    "kind": "amenity",
@@ -1105,6 +1147,13 @@
    "lat": 55.667996,
    "lon": 12.544246,
    "query": "Enghavevej 40, Copenhagen V"
+  },
+  "Strandgade 7, København": {
+   "kind": "place",
+   "label": "7, Strandgade, Gammelholm, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1401, Danmark",
+   "lat": 55.673463,
+   "lon": 12.588506,
+   "query": "Strandgade 7, København"
   },
   "Strandlodsvej 11E, 2300 København S": {
    "kind": "place",
@@ -1322,12 +1371,15 @@
   "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-11-28T19:10:54+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
+  "Applebys Pl. 7, København": "2026-12-05T13:40:39+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
+  "Bernstorffsgade 2, 1577 København V": "2026-12-05T13:40:23+00:00",
   "Bien Contemporary": "2026-12-03T00:03:49+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
   "Central Library": "2026-11-29T17:09:24+00:00",
   "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2026-11-30T12:37:54+00:00",
   "Cloud2 Denmark": "2026-11-29T17:09:12+00:00",
+  "Copenhagen Central Train Station": "2026-12-05T13:40:20+00:00",
   "Copenhagen Main Library": "2026-11-29T17:09:18+00:00",
   "D15": "2026-11-28T19:13:08+00:00",
   "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
@@ -1344,6 +1396,7 @@
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
   "Jorcks Bistro (kantine og mødecenter)": "2026-12-02T14:00:15+00:00",
   "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-11-28T19:11:57+00:00",
+  "København SV, København SV, 2450 København, Denmark, København": "2026-12-05T13:40:36+00:00",
   "Le Filou": "2026-11-28T19:10:37+00:00",
   "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
   "Matrikel1": "2026-12-02T14:00:02+00:00",
@@ -1351,6 +1404,7 @@
   "Musik Loppen": "2026-11-28T19:13:43+00:00",
   "Online on Zoom": "2026-11-28T19:14:17+00:00",
   "Ordkælv & Poesiens Hus @Thoravej 29": "2026-11-28T19:11:11+00:00",
+  "Paludan Bog & Café": "2026-12-05T13:40:24+00:00",
   "Paludan Bogcafe": "2026-11-28T19:10:47+00:00",
   "River Fun Fiesta, Nid, Pujya Pramukh Swami Maharaj Marg, west, Paldi, Ahmedabad, Gujarat, India": "2026-11-30T12:38:27+00:00",
   "SDU Sønderborg": "2026-11-30T12:38:29+00:00",

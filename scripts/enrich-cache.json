@@ -16,6 +16,22 @@
    "price_dkk": 30,
    "setting": "indoor"
   },
+  "008793a0e17a811d11f2": {
+   "address": "Regnbuepladsen 9, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Drinks at Oscar Bar & Cafe, then dancing together at Never Mind; organised by a Rainbow social group.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "dancing"
+   ],
+   "id": "008793a0e17a811d11f2",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "029264bd647e12a6fe02": {
    "address": "",
    "at": "2026-11-29T17:09:08+00:00",
@@ -90,6 +106,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "05f128fb98e896f78ed5": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Social hash run with the route set on the day; summary mentions Halloween, so the listing may be stale.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "05f128fb98e896f78ed5",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "outdoor"
   },
   "08156d3764f643233ef3": {
    "address": "Danas Pl. 13, 2000 Frederiksberg",
@@ -486,6 +517,36 @@
    "price_dkk": 100,
    "setting": "indoor"
   },
+  "2b65ab588bae777dbb8a": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Speed portrait sessions with cocktails at a contemporary art space, aimed at meeting other attendees.",
+   "good_for": [
+    "meet people",
+    "creative"
+   ],
+   "id": "2b65ab588bae777dbb8a",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "2d74930024ca26f173b6": {
+   "address": "Bernstorffsgade 2, 1577 København V",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Social meetup at Copenhagen Central Station; the listing has no description beyond its title.",
+   "good_for": [
+    "meet people",
+    "networking"
+   ],
+   "id": "2d74930024ca26f173b6",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
   "2d90463c4fadb63cfd6c": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -701,6 +762,21 @@
    "price_dkk": 0,
    "setting": "unknown"
   },
+  "34f4a0cef3215e551ae8": {
+   "address": "Nørre Allé 7, 2200 København N",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "small",
+   "expect": "Saturday philosophy discussion for about 10-20 people; topics are chosen by vote on the spot.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "34f4a0cef3215e551ae8",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "3546c5ad7a9e68fbc51d": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -715,6 +791,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "35c07c3d5d27c6db146a": {
+   "address": "Strandgade 7, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free Christmas-market coworking meetup run by Vendly; the book-club label does not fit the event.",
+   "good_for": [
+    "networking",
+    "tech"
+   ],
+   "id": "35c07c3d5d27c6db146a",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "364ee013b76f0dea7fbf": {
    "address": "Højbro Plads 8, 1200 København K",
@@ -794,6 +885,21 @@
    "price_dkk": 0,
    "setting": "unknown"
   },
+  "3df667040b3f0766c239": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Networking evening with food and drinks for self-employed IDA members in North Jutland; sign-up needed.",
+   "good_for": [
+    "networking",
+    "food"
+   ],
+   "id": "3df667040b3f0766c239",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "44c4d2b25ee1975e7529": {
    "address": "Læderstræde 20, 1201 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -871,6 +977,21 @@
    "price_dkk": 0,
    "setting": "unknown"
   },
+  "4a72f254b5a4f10d4f80": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Monday evening Mafia/Werewolf-style social game at Bastard Café Valby, run by WOLFLORD.",
+   "good_for": [
+    "games",
+    "meet people"
+   ],
+   "id": "4a72f254b5a4f10d4f80",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "4c10996ffa7d0f3844a7": {
    "address": "Krystalgade 15, 1172 København K",
    "at": "2026-12-03T18:49:58+00:00",
@@ -901,6 +1022,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "4c5fcf3f22e5d3bfdf7f": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free Christmas event from the HETCH community; the listing has no description beyond its name and venue.",
+   "good_for": [
+    "networking",
+    "tech"
+   ],
+   "id": "4c5fcf3f22e5d3bfdf7f",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "4c775947305d31e655fc": {
    "address": "Strandlodsvej 11E, 2300 København S",
@@ -945,6 +1081,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "500feafb481f28abdf36": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Speed dating for singles aged 23-35: 7-10 minute dates with six to twelve people.",
+   "good_for": [
+    "meet people",
+    "dating"
+   ],
+   "id": "500feafb481f28abdf36",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 175,
    "setting": "indoor"
   },
   "5207f865f994ee3cf8b4": {
@@ -1159,6 +1310,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "62b5176b08d8a1c1389a": {
+   "address": "Applebys Pl. 7, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free year-end celebration for the Copenhagen fintech community, hosted by Copenhagen Fintech.",
+   "good_for": [
+    "networking",
+    "tech"
+   ],
+   "id": "62b5176b08d8a1c1389a",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "67e470b61c50753fbb66": {
    "address": "A.C. Meyers Vænge 15, 2450 København SV",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1187,6 +1353,36 @@
    "id": "68a524e966fb9cc43a43",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "69b81e1f7291075e8cf8": {
+   "address": "Blegdamsvej 60B, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free application workshop hosted by BETA.HEALTH; the listing gives no programme or format details.",
+   "good_for": [
+    "learning",
+    "career"
+   ],
+   "id": "69b81e1f7291075e8cf8",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "69dda788fb2e134660da": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Techno and bass club night from 21:30 today (5 Dec 2026); ticket price and lineup not in listing.",
+   "good_for": [
+    "late night",
+    "dancing"
+   ],
+   "id": "69dda788fb2e134660da",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -1296,6 +1492,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "73c3ed828f72eedaa89b": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Danish conference session on how generative AI shapes workplace learning and professional judgement.",
+   "good_for": [
+    "learning",
+    "professional"
+   ],
+   "id": "73c3ed828f72eedaa89b",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "751cafa06b9aa69ab3dc": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1396,6 +1607,21 @@
    "id": "81adf18f8937266c81d2",
    "language": "da",
    "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "83717268bb497befb827": {
+   "address": "Pladehals Allé 26, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free coworking session hosted by Vendly for the tech scene; the book-club label does not match the listing.",
+   "good_for": [
+    "networking",
+    "tech"
+   ],
+   "id": "83717268bb497befb827",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": 0,
    "setting": "indoor"
   },
@@ -1612,6 +1838,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "9632700046ad2d75adbd": {
+   "address": "Gothersgade 8C, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Free bar night with pool, hosted by Dear World; the listing gives no other details.",
+   "good_for": [
+    "meet people",
+    "late night"
+   ],
+   "id": "9632700046ad2d75adbd",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "9658c43457334c6fd319": {
    "address": "Guldbergsgade 29F, 2200 København N",
    "at": "2026-11-28T19:15:49+00:00",
@@ -1686,6 +1927,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9b19f1419976822ff93f": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Speed portrait sketching with cocktails; listed under poetry, but it is a social art meetup.",
+   "good_for": [
+    "meet people",
+    "creative"
+   ],
+   "id": "9b19f1419976822ff93f",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 50,
    "setting": "indoor"
   },
   "9b331469921344912d9d": {
@@ -2141,6 +2397,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "b9305bdde3f66a87761c": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Meditation session focused on silence and simply being rather than doing; 135 DKK.",
+   "good_for": [
+    "wellbeing"
+   ],
+   "id": "b9305bdde3f66a87761c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 135,
    "setting": "indoor"
   },
   "b9d923da269371792017": {
@@ -2676,6 +2946,21 @@
    "price_dkk": 0,
    "setting": "unknown"
   },
+  "e697df3ccd20d7869d09": {
+   "address": "Arne Jacobsens Allé 12, København",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Speed-dating style meetup; the listed 20000 DKK price looks like an error, so verify before publishing.",
+   "good_for": [
+    "meet people",
+    "dating"
+   ],
+   "id": "e697df3ccd20d7869d09",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 20000,
+   "setting": "unknown"
+  },
   "e73ddc0a0858ec084faf": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2913,6 +3198,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "f5614dea78abae0d1c4c": {
+   "address": "",
+   "at": "2026-12-05T13:40:08+00:00",
+   "crowd": "unknown",
+   "expect": "Social walking tour through central Copenhagen in December; no route, price or meeting details given.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "f5614dea78abae0d1c4c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "outdoor"
   },
   "f6de02bf73975dd1ebeb": {
    "address": "Ved Stranden 26, 1061 København K",
