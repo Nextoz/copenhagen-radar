@@ -931,6 +931,13 @@
    "lon": 12.560564,
    "query": "Nørre Allé 7, 2200 København N"
   },
+  "Nørre Farimagsgade 82, København": {
+   "kind": "place",
+   "label": "82, Nørre Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1364, Danmark",
+   "lat": 55.685376,
+   "lon": 12.569097,
+   "query": "Nørre Farimagsgade 82, København"
+  },
   "Nørrebro Library": {
    "kind": "amenity",
    "label": "Nørrebro Bibliotek, Bragesgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
@@ -1382,12 +1389,14 @@
  },
  "misses": {
   "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
+  "A local senior's home in Copenhagen (address shared by email after booking)": "2026-12-06T13:13:29+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-06T12:50:11+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
   "Altitude Meetings": "2026-12-06T12:50:21+00:00",
   "Applebys Pl. 7, København": "2026-12-05T13:40:39+00:00",
-  "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
+  "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-12-06T13:13:24+00:00",
+  "Banking Circle": "2026-12-06T13:13:18+00:00",
   "Bernstorffsgade 2, 1577 København V": "2026-12-05T13:40:23+00:00",
   "Bien Contemporary": "2026-12-03T00:03:49+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",

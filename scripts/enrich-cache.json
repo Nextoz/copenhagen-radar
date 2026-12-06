@@ -900,6 +900,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "416988647698b8f8776c": {
+   "address": "",
+   "at": "2026-12-06T13:13:17+00:00",
+   "crowd": "unknown",
+   "expect": "Talks on AI agents for platform engineering and cybersecurity at a Cloud Native Copenhagen meetup on December 14.",
+   "good_for": [
+    "learning",
+    "networking",
+    "tech talks"
+   ],
+   "id": "416988647698b8f8776c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "430e317bfd1fe8bb1ad8": {
    "address": "Charlotte Ammundsens Plads 3, 1359 København K",
    "at": "2026-12-06T12:49:47+00:00",
@@ -1114,6 +1130,22 @@
    "price_dkk": 175,
    "setting": "indoor"
   },
+  "5066d9c8c304b4728534": {
+   "address": "Nørre Farimagsgade 82, 1364 København K",
+   "at": "2026-12-06T13:13:17+00:00",
+   "crowd": "unknown",
+   "expect": "Free Christmas dinner at the listed address. The summary text is unclear, so confirm details before going.",
+   "good_for": [
+    "networking",
+    "meet people",
+    "food"
+   ],
+   "id": "5066d9c8c304b4728534",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "5207f865f994ee3cf8b4": {
    "address": "Carsten Niebuhrs Gade 1, 1577 København V",
    "at": "2026-11-30T12:37:50+00:00",
@@ -1281,6 +1313,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "5c8719f38ca27dcbdaef": {
+   "address": "",
+   "at": "2026-12-06T13:13:17+00:00",
+   "crowd": "unknown",
+   "expect": "Free Christmas drinks at Even Founders House, aimed at founders, especially women founders in the Nordics.",
+   "good_for": [
+    "networking",
+    "meet people"
+   ],
+   "id": "5c8719f38ca27dcbdaef",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "5d4e496257f06b3d0155": {
    "address": "Læderstræde 20, 1201 København K",
    "at": "2026-11-28T19:15:49+00:00",
@@ -1414,6 +1461,21 @@
    "id": "69f3c0ddc0587a3a67ad",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "6a009af59bb841b0e0af": {
+   "address": "Vendersgade 23, 1363 København K",
+   "at": "2026-12-06T13:13:17+00:00",
+   "crowd": "unknown",
+   "expect": "An hour of silent writing alongside other writers, at Ibsens Hotel. Bring any project you want to work on.",
+   "good_for": [
+    "meet people",
+    "creative"
+   ],
+   "id": "6a009af59bb841b0e0af",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -2949,6 +3011,21 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "da30147cfa50e57dc3fc": {
+   "address": "Kompagnistræde 18, 1208 København K",
+   "at": "2026-12-06T13:13:17+00:00",
+   "crowd": "unknown",
+   "expect": "Live jazz by the Kira Martini Quartet at La Fontaine from 21:00 to 01:00. Cover charge not listed; verify before going.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "da30147cfa50e57dc3fc",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "daf10a6a78a7a680b3b2": {
