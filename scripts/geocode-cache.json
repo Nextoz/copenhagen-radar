@@ -217,6 +217,13 @@
    "lon": 12.566673,
    "query": "Vester Voldgade 8, 1552 København V"
   },
+  "Bien Contemporary, Vester Voldgade 8, København": {
+   "kind": "place",
+   "label": "8, Vester Voldgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1552, Danmark",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "query": "Vester Voldgade 8, København"
+  },
   "Bispetorvet": {
    "kind": "square",
    "label": "Bispetorvet, Pisserenden, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, Danmark",
@@ -706,6 +713,13 @@
    "lat": 55.709567,
    "lon": 12.577217,
    "query": "Kompasset Bar, Østerbrogade 103, Copenhagen"
+  },
+  "Koncertkirken": {
+   "kind": "amenity",
+   "label": "Koncertkirken Blågårds Plads, Blågårds Plads, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden,",
+   "lat": 55.686909,
+   "lon": 12.557791,
+   "query": "Koncertkirken"
   },
   "Krystalgade 15, 1172 København K": {
    "kind": "place",
@@ -1368,9 +1382,10 @@
  },
  "misses": {
   "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
-  "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-11-28T19:10:54+00:00",
+  "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-06T12:50:11+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
+  "Altitude Meetings": "2026-12-06T12:50:21+00:00",
   "Applebys Pl. 7, København": "2026-12-05T13:40:39+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-11-28T19:11:06+00:00",
   "Bernstorffsgade 2, 1577 København V": "2026-12-05T13:40:23+00:00",
@@ -1384,7 +1399,7 @@
   "D15": "2026-11-28T19:13:08+00:00",
   "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
   "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
-  "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-11-28T19:10:35+00:00",
+  "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-12-06T12:49:53+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
   "Ghost Ship Games": "2026-12-03T00:03:33+00:00",
   "H15 Scene & Studio": "2026-12-02T14:44:40+00:00",
@@ -1395,17 +1410,17 @@
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
   "Jorcks Bistro (kantine og mødecenter)": "2026-12-02T14:00:15+00:00",
-  "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-11-28T19:11:57+00:00",
+  "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-12-06T12:50:17+00:00",
   "København SV, København SV, 2450 København, Denmark, København": "2026-12-05T13:40:36+00:00",
   "Le Filou": "2026-11-28T19:10:37+00:00",
   "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
   "Matrikel1": "2026-12-02T14:00:02+00:00",
-  "Minc": "2026-11-28T19:11:40+00:00",
+  "Minc": "2026-12-06T12:50:04+00:00",
   "Musik Loppen": "2026-11-28T19:13:43+00:00",
-  "Online on Zoom": "2026-11-28T19:14:17+00:00",
-  "Ordkælv & Poesiens Hus @Thoravej 29": "2026-11-28T19:11:11+00:00",
+  "Online on Zoom": "2026-12-06T12:50:25+00:00",
+  "Ordkælv & Poesiens Hus @Thoravej 29": "2026-12-06T12:49:55+00:00",
   "Paludan Bog & Café": "2026-12-05T13:40:24+00:00",
-  "Paludan Bogcafe": "2026-11-28T19:10:47+00:00",
+  "Paludan Bogcafe": "2026-12-06T12:49:48+00:00",
   "River Fun Fiesta, Nid, Pujya Pramukh Swami Maharaj Marg, west, Paldi, Ahmedabad, Gujarat, India": "2026-11-30T12:38:27+00:00",
   "SDU Sønderborg": "2026-11-30T12:38:29+00:00",
   "SDU Sønderborg · Sydjysk": "2026-12-01T11:59:34+00:00",
@@ -1416,9 +1431,9 @@
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
   "Tivoli Concert Hall": "2026-12-01T11:59:38+00:00",
   "Tivoli Hotel & Congress Center": "2026-11-30T12:38:14+00:00",
-  "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-11-28T19:11:34+00:00",
+  "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-12-06T12:50:02+00:00",
   "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
-  "Webinar · Online": "2026-11-28T19:10:41+00:00",
+  "Webinar · Online": "2026-12-06T12:49:54+00:00",
   "[{'@type': 'VirtualLocation', 'url': 'https://www.meetup.com/generative-ai-belgium/events/317367666/'}, {'@type': 'Place', 'name': 'Gent Wintercircus', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Gent', 'addressRegion': '', 'addressCountry': 'be', 'streetAddress': 'Miriam Makebaplein 2, Gent'}}]": "2026-12-02T14:00:07+00:00"
  },
  "overrides": {}

@@ -900,6 +900,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "430e317bfd1fe8bb1ad8": {
+   "address": "Charlotte Ammundsens Plads 3, 1359 København K",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Second qualifier for the Danish poetry slam championships; show at 19:30, doors 19:00. Entry 50 DKK.",
+   "good_for": [
+    "live music",
+    "culture",
+    "late night"
+   ],
+   "id": "430e317bfd1fe8bb1ad8",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 50,
+   "setting": "indoor"
+  },
   "44c4d2b25ee1975e7529": {
    "address": "Læderstræde 20, 1201 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -1521,6 +1537,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "7680826cb7481c324a6c": {
+   "address": "Stengade 30, 2200 København N",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Jazz concert on 18 Dec 2026 with Kristin Korb, Mathias Heise, Magnus Hjorth and Snorre Kirk.",
+   "good_for": [
+    "live music",
+    "jazz"
+   ],
+   "id": "7680826cb7481c324a6c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "77a6e1a3856ecb138b02": {
    "address": "",
    "at": "2026-11-30T12:37:50+00:00",
@@ -1607,6 +1638,22 @@
    "id": "81adf18f8937266c81d2",
    "language": "da",
    "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "8366ab70d7a694d9653b": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Leadership course module 3 with a certificate; free for IDA members. Listed in Aalborg, outside Copenhagen.",
+   "good_for": [
+    "learning",
+    "networking",
+    "career"
+   ],
+   "id": "8366ab70d7a694d9653b",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": 0,
    "setting": "indoor"
   },
@@ -1744,6 +1791,22 @@
    "id": "91fa605e413bfe81c881",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9262f51a6412475cd334": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Registered guests only; a club for practising public speaking and leadership skills in a group setting.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "9262f51a6412475cd334",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -2399,6 +2462,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "b8efc5d14129b4a05e5b": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Free tech event at Altitude Meetings; the listing gives only a title, with no description.",
+   "good_for": [
+    "networking",
+    "tech"
+   ],
+   "id": "b8efc5d14129b4a05e5b",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
   "b9305bdde3f66a87761c": {
    "address": "",
    "at": "2026-12-05T13:40:08+00:00",
@@ -2457,6 +2535,38 @@
    "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 120,
+   "setting": "indoor"
+  },
+  "bcabc38581e1d32222ab": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Organ-based sound art festival at Koncertkirken on Fri 11 Dec 2026 from 20:00; ticket price not listed.",
+   "good_for": [
+    "live music",
+    "sound art",
+    "late night"
+   ],
+   "id": "bcabc38581e1d32222ab",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "bd45475cc4ef8e6db7dd": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Guided painting evening with cocktails, suited to beginners and experienced painters alike.",
+   "good_for": [
+    "art",
+    "creative",
+    "meet people"
+   ],
+   "id": "bd45475cc4ef8e6db7dd",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "bec97c6ce16afddd0781": {
@@ -2578,6 +2688,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "c8df1314efb4cf7381ba": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "General quiz with hard questions and board game topics; arrive before 19:00, no sign-up. Prizes are bar vouchers.",
+   "good_for": [
+    "games",
+    "meet people",
+    "late night"
+   ],
+   "id": "c8df1314efb4cf7381ba",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "ca1549fd21624bf440bd": {
    "address": "Falkoner Allé 54, 2000 Frederiksberg",
    "at": "2026-12-03T18:49:58+00:00",
@@ -2588,6 +2714,22 @@
     "learning"
    ],
    "id": "ca1549fd21624bf440bd",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "cb3177a3b606a8fab64d": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Club night at VEGA on Thu 10 Dec 2026 from 19:00; ticket and lineup details are on the listing.",
+   "good_for": [
+    "late night",
+    "dancing",
+    "live music"
+   ],
+   "id": "cb3177a3b606a8fab64d",
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
@@ -2667,6 +2809,22 @@
    "id": "ced896216d1c821c6839",
    "language": "da",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "d1682c5060ce1a7e047b": {
+   "address": "Rådhusstræde 13, 1466 København K",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Christmas reception presenting the publisher's new books, with author readings and signed copies on offer.",
+   "good_for": [
+    "literature",
+    "networking",
+    "meet people"
+   ],
+   "id": "d1682c5060ce1a7e047b",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -3272,6 +3430,22 @@
    "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fced271551f661893f2d": {
+   "address": "",
+   "at": "2026-12-06T12:49:47+00:00",
+   "crowd": "unknown",
+   "expect": "Drop-in social night: walk in, get matched with a group, learn a quick game and play. Venue address not confirmed.",
+   "good_for": [
+    "meet people",
+    "games",
+    "social"
+   ],
+   "id": "fced271551f661893f2d",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "fd1f62e8e85dd3fba681": {

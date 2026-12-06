@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-05T14:37:52+01:00",
- "exported": "2026-12-05T13:38:25+00:00",
- "count": 76,
- "unplaced": 24,
+ "fetched": "2026-12-06T01:08:36+01:00",
+ "exported": "2026-12-06T12:49:06+00:00",
+ "count": 72,
+ "unplaced": 22,
  "placedByAiAddress": 8,
- "online_or_no_place": 23,
+ "online_or_no_place": 21,
  "events": [
   {
    "id": "5a48fc4d8890200ba989",
@@ -38,278 +38,6 @@
    }
   },
   {
-   "id": "fab853fdc49e25092d47",
-   "title": "Vintermarked",
-   "start": "2026-12-05T11:00:00+01:00",
-   "end": "2026-12-05T17:00:00+01:00",
-   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
-   "lat": 55.678791,
-   "lon": 12.581474,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "art",
-   "summary": "Free entry (listing filtered to free events). Lør. 05. dec. 2026 Kl. 11 - 17",
-   "why": "Free entry (listing filtered to free events).",
-   "source": "Nikolaj Kunsthal (free events)",
-   "url": "https://nikolajkunsthal.kk.dk/vintermarked",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "medium",
-    "good_for": [
-     "art",
-     "family",
-     "food"
-    ],
-    "expect": "Winter market with art and seasonal stalls inside Nikolaj Kunsthal.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "fc2cfd808ac146aa9875",
-   "title": "Kunstværkstedet",
-   "start": "2026-12-05T12:00:00+01:00",
-   "end": "2026-12-05T15:00:00+01:00",
-   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
-   "lat": 55.678791,
-   "lon": 12.581474,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "art",
-   "summary": "Free entry (listing filtered to free events). Lør. 05. dec. 2026 Kl. 12 - 15",
-   "why": "Free entry (listing filtered to free events).",
-   "source": "Nikolaj Kunsthal (free events)",
-   "url": "https://nikolajkunsthal.kk.dk/kunstvaerkstedet",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "art",
-     "family"
-    ],
-    "expect": "Drop-in art workshop where visitors make their own creative work.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "08bd7ec0c4668504a311",
-   "title": "Frederiksberg Toastmasters: Explore and enhance your leadership skills",
-   "start": "2026-12-05T13:00:00+01:00",
-   "end": "2026-12-05T15:00:00+01:00",
-   "location": "European School Copenhagen",
-   "lat": 55.66691,
-   "lon": 12.533855,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 93,
-   "pick": true,
-   "category": "community",
-   "summary": "Toastmasters (Public Speaking) Please Note: only registered guests will be allowed to attend our meetings. 🎤 Looking to overcome your fear of public speaking and gain confidence in your leadership abilities?\\\\*\\\\* Look no further than Frederiksberg Toastmasters, a chartered club of Toastmasters Inte",
-   "why": "This named Toastmasters event has an explicit Go and offers structured communication practice in a supportive local community.",
-   "source": "Toastmasters Copenhagen clubs (Meetup)",
-   "url": "https://www.meetup.com/dk_se-toastmasters/events/317439042/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "meet people",
-     "networking"
-    ],
-    "expect": "Toastmasters meeting with public speaking practice; registration required.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "9335646e9d0ebaea685c",
-   "title": "Social Saturdays – IN NØRREBRO",
-   "start": "2026-12-05T14:00:00+01:00",
-   "end": "2026-12-05T18:00:00+01:00",
-   "location": "Bastard Café Nørrebro",
-   "lat": 55.702561,
-   "lon": 12.540157,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 94,
-   "pick": true,
-   "category": "community",
-   "summary": "Easy Games. New People. Good Vibes. Social Saturday at Bastard Café Nørrebro is your weekly dose of connection and fun. We keep it super simple:• Walk in• Get matched with a friendly group• Learn a fun, fast, easy game in two minutes• Laugh, play, and meet great people Our Gurus are there to help yo",
-   "why": "Facilitated group matching and easy games make this a particularly accessible afternoon for meeting people.",
-   "source": "Bastard Café Events Calendar",
-   "url": "https://bastardcafe.dk/event/social-saturdays-in-norrebro/2026-12-05/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "meet people",
-     "family"
-    ],
-    "expect": "Weekly social with easy board games and matched groups at Bastard Café.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "10c33ce5ad2b43692644",
-   "title": "Kom tættere på kunsten – omvisning i Nikolaj Kunsthal",
-   "start": "2026-12-05T14:00:00+01:00",
-   "end": "2026-12-05T15:00:00+01:00",
-   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
-   "lat": 55.678791,
-   "lon": 12.581474,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 87,
-   "pick": true,
-   "category": "art",
-   "summary": "Free entry (listing filtered to free events). Lør. 05. dec. 2026 Kl. 14 - 15",
-   "why": "A free guided art tour is a concrete, accessible Copenhagen afternoon option with more substance than a generic exhibition listing.",
-   "source": "Nikolaj Kunsthal (free events)",
-   "url": "https://nikolajkunsthal.kk.dk/udstillinger",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "art",
-     "learning"
-    ],
-    "expect": "Guided tour through the current exhibitions at Nikolaj Kunsthal.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "05f128fb98e896f78ed5",
-   "title": "Fun Saturday celebration Run in Copenhagen",
-   "start": "2026-12-05T14:30:00+01:00",
-   "end": "2026-12-05T16:30:00+01:00",
-   "location": "Eidsvoll Plads",
-   "lat": 55.690863,
-   "lon": 12.587829,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 85,
-   "pick": true,
-   "category": "community",
-   "summary": "Copenhagen Hash House Harriers - fun social running Come join us for a social Halloween run, jog, walk. We are not a typical running club, so please read about the concept in “about us”. How it works: we don’t know in advance where the trail will go, but we know it will be fun! A member of the club,",
-   "why": "A flexible social trail run or walk is a strong way to meet people while exploring Copenhagen.",
-   "source": "Copenhagen Hash House Harriers social run (Meetup)",
-   "url": "https://www.meetup.com/runcph/events/317547267/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "outdoors",
-     "meet people"
-    ],
-    "expect": "Social hash run with the route set on the day; summary mentions Halloween, so the listing may be stale.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "1e0b3da4c9d28ab14541",
-   "title": "Anders Knudsen: Christmas Special 2026 @ Beta",
-   "start": "2026-12-05T20:00:00+01:00",
-   "end": null,
-   "location": "Beta",
-   "lat": 55.65807,
-   "lon": 12.609292,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 65,
-   "pick": false,
-   "category": "music",
-   "summary": "Anders Knudsen: Christmas Special 2026 at Beta at 2026-12-05T20:00:00+0100",
-   "why": "A near-term Christmas special provides more distinction than a bare concert listing, but the actual programme and musical fit remain unclear.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/festivals/3723364-anders-knudsen-christmas-special/id/43256561-anders-knudsen-christmas-special-2026?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "live music"
-    ],
-    "expect": "Anders Knudsen performs a Christmas special concert at Beta.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "bc30047af45a146c5f78",
-   "title": "The Vibe Tribe",
-   "start": "2026-12-05T21:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "100 DK",
-   "score": 85,
-   "pick": false,
-   "category": "music",
-   "summary": "The Vibe Tribe inviterer til en festlig musikaften med masser af soul, r&b og dansevenlige grooves. Vi kombinerer den varme lyd fra soulmusikkens guldalder med masser af energi, spilleglæde og […] \\n",
-   "why": "A concrete soul and R&B evening with danceable grooves and a disclosed modest price is a strong local music option.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/the-vibe-tribe-2/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 120,
-    "crowd": "medium",
-    "good_for": [
-     "live music",
-     "late night",
-     "meet people"
-    ],
-    "expect": "Soul, R&B and danceable grooves at a festive music night.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "e5ad272ae4ed1e7b2bc7",
-   "title": "The Six Forgotten Giants- Part II",
-   "start": "2026-12-06T09:30:00+01:00",
-   "end": "2026-12-06T13:00:00+01:00",
-   "location": "Hedemarksvej 1",
-   "lat": 55.656626,
-   "lon": 12.338491,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "history",
-   "summary": "",
-   "why": "",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/embrace-discomfort/events/317661815/",
-   "ai": {
-    "setting": "unknown",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "learning",
-     "history"
-    ],
-    "expect": "Part II of a history talk, The Six Forgotten Giants; the listing has no further description.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "34c36b5a4dc5d6ca84f1",
    "title": "One Shot Sunday in VALBY",
    "start": "2026-12-06T12:00:00+01:00",
@@ -337,6 +65,36 @@
     ],
     "expect": "One-session Fiasco roleplaying game for 3-5 players; little preparation needed.",
     "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fc2cfd808ac146aa9875",
+   "title": "Kunstværkstedet",
+   "start": "2026-12-06T12:00:00+01:00",
+   "end": "2026-12-06T15:00:00+01:00",
+   "location": "Nikolaj Kunsthal, Nikolaj Plads 10, Copenhagen",
+   "lat": 55.678791,
+   "lon": 12.581474,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "art",
+   "summary": "Free entry (listing filtered to free events). Søn. 06. dec. 2026 Kl. 12 - 15",
+   "why": "Free entry (listing filtered to free events).",
+   "source": "Nikolaj Kunsthal (free events)",
+   "url": "https://nikolajkunsthal.kk.dk/kunstvaerkstedet",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 0,
+    "crowd": "small",
+    "good_for": [
+     "art",
+     "family"
+    ],
+    "expect": "Drop-in art workshop where visitors make their own creative work.",
+    "model": "deepseek-flash"
    }
   },
   {
@@ -684,11 +442,11 @@
    "lon": 12.552337,
    "placedBy": "place",
    "cost": "175 DKK",
-   "score": 84,
+   "score": 0,
    "pick": false,
    "category": "community",
    "summary": "SpeedDating event for singles aged 23-35 where you meet 6-12 potential partners through quick 7-10 minute dates.",
-   "why": "Short one-to-one dates closely match the explicit dating interest, but eligibility for the stated 23–35 age range is not established.",
+   "why": "SpeedDating event for singles aged 23-35 where you meet 6-12 potential partners through quick 7-10 minute dates.",
    "source": "Scout Brain explorer",
    "url": "https://hvaderpaa.dk/en/event/27338/",
    "ai": {
@@ -792,6 +550,37 @@
     ],
     "expect": "Sitecore community event; separate official registration required to attend.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "d1682c5060ce1a7e047b",
+   "title": "Jule-Receptionsfest – Det Poetiske Bureau",
+   "start": "2026-12-08T16:00:00+01:00",
+   "end": "2026-12-08T22:00:00+01:00",
+   "location": "Salen",
+   "lat": 55.690791,
+   "lon": 12.55569,
+   "placedBy": "source-venue",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": false,
+   "category": "literature",
+   "summary": "Det Poetiske Bureau inviterer til kæmpe Jule-Receptionsfest i Literaturhaus, hvor en række af forlagets nye udgivelser vil blive præsenteret. Udgivelserne kan erhverves signeret af forfatterne og til særlige tilbudspriser på denne særlige dag. Program: Kl. 16:00: Ahlam Ibrahim Kassem præsenterer sin",
+   "why": "A specific literary Christmas reception with author presentations offers cultural variety and opportunities for informal conversation.",
+   "source": "LiteraturHaus Arrangementer",
+   "url": "https://www.literaturhaus.dk/event/bogreception-ahlam-ibrahim-kassem/",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "literature",
+     "networking",
+     "meet people"
+    ],
+    "expect": "Christmas reception presenting the publisher's new books, with author readings and signed copies on offer.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -1005,37 +794,6 @@
    }
   },
   {
-   "id": "cda114b39cf89b66e821",
-   "title": "December meetup",
-   "start": "2026-12-09T18:00:00+01:00",
-   "end": null,
-   "location": "Vester Farimagsgade 37A",
-   "lat": 55.67878,
-   "lon": 12.562658,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "tech",
-   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in NixOS? Maybe only its package manager Nix? Want to share how you (ab)use Nix(OS) in your own company? Join this NixOS user group meet-up! Topic wil",
-   "why": "Welcome to another exciting evening of NixOS!",
-   "source": "Meetup Copenhagen Tech",
-   "url": "https://www.meetup.com/nixos-copenhagen-user-group/events/316249983/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "networking",
-     "meet people"
-    ],
-    "expect": "NixOS user group evening with talks or a casual hack session.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "9847e3029c1b38b3751b",
    "title": "Forfattersamtale – Janus Kodal",
    "start": "2026-12-09T19:00:00+01:00",
@@ -1220,6 +978,37 @@
    }
   },
   {
+   "id": "bd45475cc4ef8e6db7dd",
+   "title": "Action painting and cocktails",
+   "start": "2026-12-10T17:00:00+01:00",
+   "end": "2026-12-10T20:00:00+01:00",
+   "location": "Bien Contemporary, Vester Voldgade 8, København",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 88,
+   "pick": false,
+   "category": "art",
+   "summary": "Meetup group: Bien Contemporary. Join Bien Contemporary for a unique evening of creativity where painting meets cocktails! Unleash your artistic side in a relaxed and social atmosphere, perfect for both beginners and experienced artists. Sip on delightful cocktails while our talented instructors gui",
+   "why": "A three-hour guided painting session supplies a concrete shared activity and relaxed opportunities to meet people at a central Copenhagen venue.",
+   "source": "Meetup search: open mic poetry",
+   "url": "https://www.meetup.com/399e6f90-c903-4d4e-9aa1-9c28cfce4ecc/events/317514768/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "art",
+     "creative",
+     "meet people"
+    ],
+    "expect": "Guided painting evening with cocktails, suited to beginners and experienced painters alike.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "11a79cdf0f22bf78e434",
    "title": "DEAR WORLD RUNS: Social Run - run the city. meet the world.",
    "start": "2026-12-10T17:45:00+01:00",
@@ -1279,6 +1068,37 @@
     ],
     "expect": "Relaxed Christmas social for Python developers over drinks at BRUS.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "cb3177a3b606a8fab64d",
+   "title": "Holdo // VEGA",
+   "start": "2026-12-10T19:00:00+01:00",
+   "end": "2026-12-11T01:00:00+01:00",
+   "location": "VEGA",
+   "lat": 55.668056,
+   "lon": 12.544096,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 45,
+   "pick": false,
+   "category": "music",
+   "summary": "Holdo // VEGA at VEGA in Copenhagen on Thursday 10 December 2026, from 19:00. Tickets, lineup and more club nights in Copenhagen.",
+   "why": "A named local music event is plausible, but generic club-listing copy provides little evidence of a distinctive programme or conversational setting.",
+   "source": "Techno Airlines Copenhagen club nights",
+   "url": "https://www.technoairlines.com/event/holdo-vega-vega-2026-12-10",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "late night",
+     "dancing",
+     "live music"
+    ],
+    "expect": "Club night at VEGA on Thu 10 Dec 2026 from 19:00; ticket and lineup details are on the listing.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -1402,6 +1222,37 @@
    }
   },
   {
+   "id": "bcabc38581e1d32222ab",
+   "title": "Organ Sound Art Festival 2026",
+   "start": "2026-12-11T20:00:00+01:00",
+   "end": "2026-12-12T02:00:00+01:00",
+   "location": "Koncertkirken",
+   "lat": 55.686909,
+   "lon": 12.557791,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Organ Sound Art Festival 2026 at Koncertkirken in Copenhagen on Friday 11 December 2026, from 20:00. 2 going. Tickets, lineup and more club nights in Copenhag",
+   "why": "Organ Sound Art Festival 2026 at Koncertkirken in Copenhagen on Friday 11 December 2026, from 20:00.",
+   "source": "Techno Airlines Copenhagen club nights",
+   "url": "https://www.technoairlines.com/event/organ-sound-art-festival-2026-koncertkirken-2026-12-11",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "sound art",
+     "late night"
+    ],
+    "expect": "Organ-based sound art festival at Koncertkirken on Fri 11 Dec 2026 from 20:00; ticket price not listed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "2b65ab588bae777dbb8a",
    "title": "Speed portrait & cocktails",
    "start": "2026-12-11T21:00:00+01:00",
@@ -1519,6 +1370,68 @@
      "meet people"
     ],
     "expect": "Saturday philosophy discussion for about 10-20 people; topics are chosen by vote on the spot.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "9262f51a6412475cd334",
+   "title": "Frederiksberg Toastmasters: Explore and enhance your leadership skills",
+   "start": "2026-12-12T13:00:00+01:00",
+   "end": "2026-12-12T15:00:00+01:00",
+   "location": "European School Copenhagen",
+   "lat": 55.66691,
+   "lon": 12.533855,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 95,
+   "pick": true,
+   "category": "community",
+   "summary": "Please Note: only registered guests will be allowed to attend our meetings. 🎤 Looking to overcome your fear of public speaking and gain confidence in you",
+   "why": "Local structured speaking practice closely matches the user's explicit Go for this named event.",
+   "source": "Meetup Copenhagen city discovery",
+   "url": "https://www.meetup.com/dk_se-toastmasters/events/317526494/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "learning",
+     "meet people",
+     "networking"
+    ],
+    "expect": "Registered guests only; a club for practising public speaking and leadership skills in a group setting.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fced271551f661893f2d",
+   "title": "Social Saturdays – IN NØRREBRO",
+   "start": "2026-12-12T14:00:00+01:00",
+   "end": "2026-12-12T18:00:00+01:00",
+   "location": "Bastard Café Nørrebro",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 94,
+   "pick": true,
+   "category": "community",
+   "summary": "Easy Games. New People. Good Vibes. Social Saturday at Bastard Café Nørrebro is your weekly dose of connection and fun. We keep it super simple:• Walk in• Get matched with a friendly group• Learn a fun, fast, easy game in two minutes• Laugh, play, and meet great people Our Gurus are there to help yo",
+   "why": "Hosted group matching and easy games offer a concrete, low-pressure way to meet people on 12 December.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/social-saturdays-in-norrebro/2026-12-12/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "games",
+     "social"
+    ],
+    "expect": "Drop-in social night: walk in, get matched with a group, learn a quick game and play. Venue address not confirmed.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -1736,36 +1649,6 @@
    }
   },
   {
-   "id": "05ca26ee0e81aacdb8cd",
-   "title": "City of the Sun @ Rust",
-   "start": "2026-12-13T20:00:00+01:00",
-   "end": null,
-   "location": "Rust",
-   "lat": 55.691225,
-   "lon": 12.559252,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 60,
-   "pick": false,
-   "category": "music",
-   "summary": "City of the Sun at Rust at 2026-12-13T20:00:00+0100",
-   "why": "A near-term concert at Rust is worth surfacing under the music preference, but supplied evidence is too thin for an automatic recommendation.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43295616-city-of-the-sun-at-rust?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live concert by City of the Sun at Rust nightclub.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "5d4e496257f06b3d0155",
    "title": "What does it mean to look at land in an age of ecological devastation? Film, extraction, and the politics of land",
    "start": "2026-12-14T09:00:00+01:00",
@@ -1887,36 +1770,6 @@
    }
   },
   {
-   "id": "e697df3ccd20d7869d09",
-   "title": "DATE ME at Activate",
-   "start": "2026-12-16T17:30:00+01:00",
-   "end": "2026-12-16T21:00:00+01:00",
-   "location": "Arne Jacobsens Allé 12, København",
-   "lat": 55.630999,
-   "lon": 12.575893,
-   "placedBy": "place",
-   "cost": "20000 DKK",
-   "score": 92,
-   "pick": false,
-   "category": "community",
-   "summary": "Hosts: Bianca Buruiana",
-   "why": "A dated Copenhagen dating event directly matches the explicit request for more singles opportunities; registration is open and the price is shown.",
-   "source": "Luma search: meet new people",
-   "url": "https://luma.com/reohoyzy",
-   "ai": {
-    "setting": "unknown",
-    "language": "en",
-    "price_dkk": 20000,
-    "crowd": "unknown",
-    "good_for": [
-     "meet people",
-     "dating"
-    ],
-    "expect": "Speed-dating style meetup; the listed 20000 DKK price looks like an error, so verify before publishing.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "0038c5dc9bf17064c5f7",
    "title": "Let's study Poker together",
    "start": "2026-12-16T18:00:00+01:00",
@@ -1945,36 +1798,6 @@
     ],
     "expect": "Study and play poker with play money in a casual group.",
     "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "9632700046ad2d75adbd",
-   "title": "BAR NIGHT & POOL by Dear World",
-   "start": "2026-12-16T19:00:00+01:00",
-   "end": "2026-12-16T22:00:00+01:00",
-   "location": "Gothersgade 8C, København",
-   "lat": 55.682021,
-   "lon": 12.584858,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 86,
-   "pick": false,
-   "category": "community",
-   "summary": "Hosts: Dear World",
-   "why": "Free, open Copenhagen social gathering with pool as a shared activity offers a low-pressure opportunity to meet people.",
-   "source": "Luma search: meet new people",
-   "url": "https://luma.com/d9d0mf9m",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 0,
-    "crowd": "unknown",
-    "good_for": [
-     "meet people",
-     "late night"
-    ],
-    "expect": "Free bar night with pool, hosted by Dear World; the listing gives no other details.",
-    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -2098,7 +1921,37 @@
    }
   },
   {
-   "id": "92c771ee463809dcbf39",
+   "id": "7680826cb7481c324a6c",
+   "title": "Kristin Korb @ Jazzcup",
+   "start": "2026-12-18T00:00:00+01:00",
+   "end": null,
+   "location": "Jazzcup",
+   "lat": 55.683775,
+   "lon": 12.576125,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 81,
+   "pick": true,
+   "category": "music",
+   "summary": "Kristin Korb, Mathias Heise, Magnus Hjorth, and Snorre Kirk at Jazzcup at 2026-12-18",
+   "why": "A named four-performer jazz programme at a dedicated Copenhagen venue is a worthwhile live-music option under the explicit music boost.",
+   "source": "Songkick Copenhagen jazz",
+   "url": "https://www.songkick.com/concerts/43404217-kristin-korb-at-jazzcup?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "jazz"
+    ],
+    "expect": "Jazz concert on 18 Dec 2026 with Kristin Korb, Mathias Heise, Magnus Hjorth and Snorre Kirk.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "430e317bfd1fe8bb1ad8",
    "title": "CopenOpen Poetry Slam - Anden Kvalifikation til Danmarks Mesterskaberne",
    "start": "2026-12-18T19:00:00+01:00",
    "end": "2026-12-18T22:30:00+01:00",
@@ -2107,25 +1960,25 @@
    "lon": 12.563874,
    "placedBy": "place",
    "cost": "50 DKK",
-   "score": 0,
+   "score": 87,
    "pick": false,
    "category": "poetry",
    "summary": "Kom med til sæsonsåbning for CopenOpen - Københavns åbne poetry slam. Nu på NY LOKATION. Fredag d. 18/12 på Kulturhuset Indre By (Charlotte Ammundsens Pl. 3, 1359 København) Showstart kl. 19.30 (Dør kl. 19.00) Entré: 50 kr Du vil opleve på scenen: 10 TBA (tilmelding fra 1. dec.) Offerlam/kalibrer",
-   "why": "Kom med til sæsonsåbning for CopenOpen - Københavns åbne poetry slam.",
+   "why": "A 50 kr Copenhagen poetry slam is a strong cultural option, but the unrelated event URL undermines confidence in the listing.",
    "source": "Scout Brain explorer",
-   "url": "https://allevents.in/copenhagen/copenopen-poetry-slam-anden-kvalifikation-til-danmarks-mesterskaberne/200031085530450",
+   "url": "https://allevents.in/copenhagen/good-food-good-friends-in-copenhagen-recurrent-event-registration-on-website/200031183652009",
    "ai": {
     "setting": "indoor",
     "language": "da",
     "price_dkk": 50,
-    "crowd": "medium",
+    "crowd": "unknown",
     "good_for": [
      "live music",
-     "meet people",
+     "culture",
      "late night"
     ],
-    "expect": "Poetry slam qualifier for the Danish championships with ten performers.",
-    "model": "deepseek-flash"
+    "expect": "Second qualifier for the Danish poetry slam championships; show at 19:30, doors 19:00. Entry 50 DKK.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -2307,6 +2160,37 @@
     ],
     "expect": "Nordic interdisciplinary conference on discourse and interaction.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "c8df1314efb4cf7381ba",
+   "title": "Seriously Quizzical Bastards – IN NØRREBRO",
+   "start": "2026-12-20T19:00:00+01:00",
+   "end": "2026-12-20T22:00:00+01:00",
+   "location": "Bastard Café Nørrebro",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 85,
+   "pick": false,
+   "category": "community",
+   "summary": "Seriously Quizzical Bastards is a general quiz about stuff and boardgames and stuff, held in Bastard Café. Expect hard questions. Joining is free and you can win vouchers for the bar💰. No need to sign up, just be there shortly before 19.00 If you can\\'t find us ask in the bar where the quiz will […]",
+   "why": "A free, specific board-game and general-knowledge quiz provides an accessible social evening in Nørrebro.",
+   "source": "Bastard Café",
+   "url": "https://bastardcafe.dk/event/seriously-quizzical-bastards-in-norrebro/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "games",
+     "meet people",
+     "late night"
+    ],
+    "expect": "General quiz with hard questions and board game topics; arrive before 19:00, no sign-up. Prizes are bar vouchers.",
+    "model": "claude-haiku-5-5"
    }
   }
  ]
