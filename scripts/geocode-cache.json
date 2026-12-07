@@ -42,6 +42,13 @@
    "lon": 12.580887,
    "query": "Ved Stranden 26, 1061 København"
   },
+  "7 Ewaldsgade, Ewaldsgade 7, 2200 Kbenhavn, Denmark, København": {
+   "kind": "place",
+   "label": "7, Ewaldsgade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.682815,
+   "lon": 12.557719,
+   "query": "7 Ewaldsgade"
+  },
   "A.C. Meyers Vænge 15, 2450 København SV": {
    "kind": "place",
    "label": "15, A.C. Meyers Vænge, Frederiks Brygge, Sydhavnen, Vesterbro, København, Københavns Kommune, Region Hovedstaden, 2450, ",
@@ -1400,14 +1407,14 @@
   "Bernstorffsgade 2, 1577 København V": "2026-12-05T13:40:23+00:00",
   "Bien Contemporary": "2026-12-03T00:03:49+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
-  "Central Library": "2026-11-29T17:09:24+00:00",
+  "Central Library": "2026-12-07T06:30:27+00:00",
   "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2026-11-30T12:37:54+00:00",
   "Cloud2 Denmark": "2026-11-29T17:09:12+00:00",
   "Copenhagen Central Train Station": "2026-12-05T13:40:20+00:00",
   "Copenhagen Main Library": "2026-11-29T17:09:18+00:00",
   "D15": "2026-11-28T19:13:08+00:00",
   "Danas Pl. 13, 2000 Frederiksberg": "2026-11-28T19:17:48+00:00",
-  "Fireplace Lounge": "2026-11-29T17:09:17+00:00",
+  "Fireplace Lounge": "2026-12-07T06:30:28+00:00",
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-12-06T12:49:53+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
   "Ghost Ship Games": "2026-12-03T00:03:33+00:00",

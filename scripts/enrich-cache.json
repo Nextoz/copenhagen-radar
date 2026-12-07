@@ -1085,6 +1085,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "4cae7c4d6464a20fe640": {
+   "address": "",
+   "at": "2026-12-07T06:30:20+00:00",
+   "crowd": "unknown",
+   "expect": "Monthly racing, usually the second Thursday, starting on official tracks and later fan-made ones. Cost not listed; verify.",
+   "good_for": [
+    "games",
+    "meet people",
+    "late night"
+   ],
+   "id": "4cae7c4d6464a20fe640",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "4d9bcda347245e4acb52": {
    "address": "",
    "at": "2026-11-30T12:37:50+00:00",
@@ -1218,6 +1234,21 @@
    "id": "57a83c115e62c3751a91",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "57ca7de3e4160f97c502": {
+   "address": "",
+   "at": "2026-12-07T06:30:20+00:00",
+   "crowd": "unknown",
+   "expect": "Online Zoom speed dating in guided one-on-one rounds, matched by a personality quiz and age. Join from home. Cost not listed.",
+   "good_for": [
+    "meet people",
+    "online"
+   ],
+   "id": "57ca7de3e4160f97c502",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -1474,6 +1505,22 @@
     "creative"
    ],
    "id": "6a009af59bb841b0e0af",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "6bc74a0f68a19899a89a": {
+   "address": "",
+   "at": "2026-12-07T06:30:20+00:00",
+   "crowd": "unknown",
+   "expect": "Hosts pair solo or small-group arrivals with others for a game. Larger groups get split up. Cost not listed; verify.",
+   "good_for": [
+    "meet people",
+    "games",
+    "networking"
+   ],
+   "id": "6bc74a0f68a19899a89a",
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
@@ -2507,6 +2554,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "outdoor"
+  },
+  "b6e10dbcc75acec2c135": {
+   "address": "",
+   "at": "2026-12-07T06:30:20+00:00",
+   "crowd": "unknown",
+   "expect": "Volunteer guides read a work aloud each Wednesday, then the group discusses it. Free, aimed at seniors.",
+   "good_for": [
+    "literature",
+    "meet people",
+    "seniors"
+   ],
+   "id": "b6e10dbcc75acec2c135",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
   },
   "b84308b280d7d93a132b": {
    "address": "Strandlodsvej 11e, 2300 København S",
