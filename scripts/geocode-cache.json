@@ -371,6 +371,13 @@
    "lon": 12.588982,
    "query": "DR Koncerthuset"
   },
+  "Dagmar Teatret, Jernbanegade 2, 1608 København, Denmark, København": {
+   "kind": "place",
+   "label": "2, Jernbanegade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1608, Danmark",
+   "lat": 55.676398,
+   "lon": 12.566446,
+   "query": "Jernbanegade 2, 1608 København"
+  },
   "Danas Pl. 13, Frederiksberg": {
    "kind": "square",
    "label": "Danas Plads, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1915, Danmark",
@@ -517,6 +524,13 @@
    "lat": 55.677959,
    "lon": 12.579199,
    "query": "Gammel Strand 26, København"
+  },
+  "Gloria Biograf": {
+   "kind": "amenity",
+   "label": "Gloria, Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
+   "lat": 55.676112,
+   "lon": 12.570674,
+   "query": "Gloria Biograf"
   },
   "Gothersgade 8C, København": {
    "kind": "place",
@@ -972,6 +986,13 @@
    "lat": 55.699199,
    "lon": 12.542721,
    "query": "Nørrebrogade 208, Nørrebrogade 208, København"
+  },
+  "Nørregade 1, København": {
+   "kind": "place",
+   "label": "1, Nørregade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1165, Danmark",
+   "lat": 55.678594,
+   "lon": 12.57205,
+   "query": "Nørregade 1, København"
   },
   "Oficina Mejeriet": {
    "kind": "amenity",
@@ -1432,7 +1453,7 @@
   "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
   "Matrikel1": "2026-12-02T14:00:02+00:00",
   "Minc": "2026-12-06T12:50:04+00:00",
-  "Musik Loppen": "2026-11-28T19:13:43+00:00",
+  "Musik Loppen": "2026-12-07T23:50:38+00:00",
   "Online on Zoom": "2026-12-06T12:50:25+00:00",
   "Ordkælv & Poesiens Hus @Thoravej 29": "2026-12-06T12:49:55+00:00",
   "Paludan Bog & Café": "2026-12-05T13:40:24+00:00",
