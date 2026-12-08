@@ -1,41 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-08T00:29:25+01:00",
- "exported": "2026-12-08T13:30:04+00:00",
- "count": 70,
+ "exported": "2026-12-08T15:20:22+00:00",
+ "count": 69,
  "unplaced": 26,
  "placedByAiAddress": 10,
  "online_or_no_place": 20,
  "events": [
-  {
-   "id": "ac96bb07ca24b7929d3b",
-   "title": "Why third-generation assimilation may stall: The role of second-generation union patterns",
-   "start": "2026-12-08T12:30:00+01:00",
-   "end": null,
-   "location": "Faculty of Social Sciences, building 4, room 4.1.18, Øster Farimagsgade 5, 1353 Copenhagen",
-   "lat": 55.6873,
-   "lon": 12.570653,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 46,
-   "pick": false,
-   "category": "civic",
-   "summary": "08. december 2026 kl. 12:30 Arrangementstype: Seminar Sted: Faculty of Social Sciences, building 4, room 4.1.18, Øster Farimagsgade 5, 1353 Copenhagen Arrangør: Department of Sociology Seminar with Jesper Fels Birkelund, Assistant Professor Tenure Track at the Department of Sociology....",
-   "why": "A concrete civic research topic, but specialist demographic analysis has weak demonstrated fit with current interests and goals.",
-   "source": "University of Copenhagen social sciences calendar",
-   "url": "https://www.sociology.ku.dk/about/calendar/2026/why-third-generation-assimilation-may-stall-the-role-of-second-generation-union-patterns/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning"
-    ],
-    "expect": "Sociology seminar on third-generation assimilation and second-generation union patterns.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "a24ca154418e4b8c9c24",
    "title": "Sitemule Unplugged | 2026",
