@@ -1,42 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-08T00:29:25+01:00",
- "exported": "2026-12-08T15:20:22+00:00",
- "count": 69,
- "unplaced": 26,
+ "exported": "2026-12-08T17:36:42+00:00",
+ "count": 68,
+ "unplaced": 24,
  "placedByAiAddress": 10,
  "online_or_no_place": 20,
  "events": [
-  {
-   "id": "a24ca154418e4b8c9c24",
-   "title": "Sitemule Unplugged | 2026",
-   "start": "2026-12-08T14:00:00+01:00",
-   "end": "2026-12-08T18:00:00+01:00",
-   "location": "Oficina Mejeriet",
-   "lat": 55.704667,
-   "lon": 12.537383,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 67,
-   "pick": false,
-   "category": "professional",
-   "summary": "**Sitemule Unplugged \\| 2026** **IMPORTANT – Registration is mandatory!** A Meetup RSVP does NOT register you for the event! You must register separately through the official COMMON Denmark registration page to secure your place: 👉 [https://common.dk/events/unpluged2026/](https://common.dk/events/un",
-   "why": "Free workshop access and engineering conversations are promising, but IBM i specialization and same-day registration uncertainty weaken the case for reserving time.",
-   "source": "Meetup Copenhagen technology events",
-   "url": "https://www.meetup.com/ibmpowercph/events/317203935/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "networking",
-     "learning"
-    ],
-    "expect": "Sitecore community event; separate official registration required to attend.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "ef11fedce8297c9af001",
    "title": "Red Hat Registration",
