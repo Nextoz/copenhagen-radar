@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-09T07:34:57+01:00",
- "exported": "2026-12-09T06:57:49+00:00",
- "count": 61,
- "unplaced": 21,
+ "fetched": "2026-12-09T09:45:59+01:00",
+ "exported": "2026-12-09T09:12:28+00:00",
+ "count": 63,
+ "unplaced": 22,
  "placedByAiAddress": 8,
- "online_or_no_place": 26,
+ "online_or_no_place": 25,
  "events": [
   {
    "id": "e94a008f76376960c3dc",
@@ -99,18 +99,18 @@
    "id": "cda114b39cf89b66e821",
    "title": "December meetup",
    "start": "2026-12-09T18:00:00+01:00",
-   "end": null,
+   "end": "2026-12-09T21:00:00+01:00",
    "location": "Vester Farimagsgade 37A",
    "lat": 55.67878,
    "lon": 12.562658,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 0,
+   "score": 52,
    "pick": false,
-   "category": "professional",
-   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in NixOS? Maybe only its package manager Nix? Want to share how you (ab)use Nix(OS) in your own company? Join this NixOS user group meet-up! Topic wil",
-   "why": "Welcome to another exciting evening of NixOS!",
-   "source": "Meetup Copenhagen technology events",
+   "category": "community",
+   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the Jev pre-screen.",
+   "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/nixos-copenhagen-user-group/events/316249983/",
    "ai": {
     "setting": "indoor",
@@ -136,12 +136,12 @@
    "lon": 12.55569,
    "placedBy": "source-venue",
    "cost": "Free",
-   "score": 81,
-   "pick": false,
-   "category": "poetry",
-   "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan […]",
-   "why": "A free, specific two-hour conversation with a poet about his new book offers a worthwhile local literary evening, with no registration barrier.",
-   "source": "LiteraturHaus",
+   "score": 93,
+   "pick": true,
+   "category": "literature",
+   "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan sammenhold bestå under den teknologiske revolution, anført af Silicon Valley & Shenzhen? Hvem er frie, hvilke",
+   "why": "A free author conversation combining poetry, literature and contemporary social questions is a strong cultural evening.",
+   "source": "LiteraturHaus Arrangementer",
    "url": "https://www.literaturhaus.dk/event/forfattersamtale-janus-kodal/",
    "ai": {
     "setting": "indoor",
@@ -400,6 +400,36 @@
      "learning"
     ],
     "expect": "Relaxed Christmas social for Python developers over drinks at BRUS.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "2d90463c4fadb63cfd6c",
+   "title": "Cosmos Club",
+   "start": "2026-12-10T20:00:00+01:00",
+   "end": null,
+   "location": "Drop inn",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "placedBy": "place",
+   "cost": "100 DK",
+   "score": 87,
+   "pick": false,
+   "category": "music",
+   "summary": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves. Med afsæt i jazzens drive, den klassiske musiks poesi og natklubbens energi udforsker duoen et intimt sammenspil mellem synthesizere og trommer. […] \\n",
+   "why": "A distinctive synth-and-drums duo blending jazz, classical textures and grooves is a worthwhile, moderately priced live-music option.",
+   "source": "Drop Inn",
+   "url": "https://drop-inn.dk/event/cosmos-club/",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 100,
+    "crowd": "small",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Intimate duo blending synths and drums over jazzy, atmospheric grooves.",
     "model": "deepseek-flash"
    }
   },
@@ -1223,6 +1253,36 @@
    }
   },
   {
+   "id": "69f3c0ddc0587a3a67ad",
+   "title": "Game development night - work on your Unity project",
+   "start": "2026-12-15T17:30:00+01:00",
+   "end": null,
+   "location": "Unity Technologies",
+   "lat": 55.679773,
+   "lon": 12.577025,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "professional",
+   "summary": "Bring your laptop with your Unity project to collaborate, learn from fellow developers, and address any challenges you may have. **Note: There are no presentations this evening** The intention with this meetup is to help the community grow by sharing experience and knowledge. We are meetup participa",
+   "why": "Bring your laptop with your Unity project to collaborate, learn from fellow developers, and address any challenges you may have.",
+   "source": "Meetup Copenhagen technology events",
+   "url": "https://www.meetup.com/unity-meetup-copenhagen/events/317537063/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "networking"
+    ],
+    "expect": "Collaborative evening working on Unity game projects with fellow developers.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "e08a91d177f97db9d0ee",
    "title": "Scala Meetup @ Prosa",
    "start": "2026-12-15T17:30:00+01:00",
@@ -1632,7 +1692,7 @@
    "lon": 12.571633,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 40,
+   "score": 45,
    "pick": false,
    "category": "community",
    "summary": "Meetup group: Rainbow 🌈 CPH Group. Rainbow Group Copenhagen goes dancing 🌈🪩💃Let’s get out and go out together to enjoy some dancing at Never Mind 💫 Before we are going to meet at Oscars Bar&Cafe to have time to get to know each other and - if you want - to enjoy some drinks. 🍷🍻🍶 ℹ️‼️Some important i",
