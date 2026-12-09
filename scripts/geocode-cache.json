@@ -525,12 +525,26 @@
    "lon": 12.579199,
    "query": "Gammel Strand 26, København"
   },
+  "Gammel Strand 44": {
+   "kind": "place",
+   "label": "44, Gammel Strand, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1202, Danmark",
+   "lat": 55.67766,
+   "lon": 12.578052,
+   "query": "Gammel Strand 44"
+  },
   "Gloria Biograf": {
    "kind": "amenity",
    "label": "Gloria, Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
    "lat": 55.676112,
    "lon": 12.570674,
    "query": "Gloria Biograf"
+  },
+  "Godthåbsvej 71, Frederiksberg": {
+   "kind": "place",
+   "label": "71, Godthåbsvej, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 2000, Danmark",
+   "lat": 55.687614,
+   "lon": 12.527961,
+   "query": "Godthåbsvej 71, Frederiksberg"
   },
   "Gothersgade 8C, København": {
    "kind": "place",
@@ -874,6 +888,13 @@
    "lat": 55.675243,
    "lon": 12.572428,
    "query": "Løngangstræde 37, København"
+  },
+  "MODULE": {
+   "kind": "amenity",
+   "label": "Module, Vesterbrogade, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1608, Danmark",
+   "lat": 55.675583,
+   "lon": 12.566561,
+   "query": "MODULE"
   },
   "Malmö, Sweden": {
    "kind": "industrial",
@@ -1468,9 +1489,11 @@
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
   "Tivoli Concert Hall": "2026-12-01T11:59:38+00:00",
   "Tivoli Hotel & Congress Center": "2026-12-07T13:30:07+00:00",
+  "Urban Camper Hostel & Bar": "2026-12-09T05:14:43+00:00",
   "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-12-06T12:50:02+00:00",
   "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
   "Webinar · Online": "2026-12-06T12:49:54+00:00",
+  "X-Lab – Makerspace at LTH": "2026-12-09T05:14:41+00:00",
   "[{'@type': 'VirtualLocation', 'url': 'https://www.meetup.com/generative-ai-belgium/events/317367666/'}, {'@type': 'Place', 'name': 'Gent Wintercircus', 'address': {'@type': 'PostalAddress', 'addressLocality': 'Gent', 'addressRegion': '', 'addressCountry': 'be', 'streetAddress': 'Miriam Makebaplein 2, Gent'}}]": "2026-12-02T14:00:07+00:00"
  },
  "overrides": {}
