@@ -364,6 +364,13 @@
    "lon": 12.60074,
    "query": "Copenhagen Opera House / Operaen"
   },
+  "Culture Box": {
+   "kind": "amenity",
+   "label": "Culture Box, Kronprinsessegade, Nyboder, Indre By, København, Københavns Kommune, Region Hovedstaden, 1306, Danmark",
+   "lat": 55.686481,
+   "lon": 12.583977,
+   "query": "Culture Box"
+  },
   "DR Koncerthuset": {
    "kind": "amenity",
    "label": "DR Koncerthuset, Emil Holms Kanal, Islands Brygge, Ballonparken, København, Københavns Kommune, Region Hovedstaden, 1421",

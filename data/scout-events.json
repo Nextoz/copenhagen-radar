@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-09T09:45:59+01:00",
- "exported": "2026-12-09T09:12:28+00:00",
- "count": 63,
- "unplaced": 22,
- "placedByAiAddress": 8,
- "online_or_no_place": 25,
+ "fetched": "2026-12-09T10:51:39+01:00",
+ "exported": "2026-12-09T10:03:56+00:00",
+ "count": 69,
+ "unplaced": 20,
+ "placedByAiAddress": 7,
+ "online_or_no_place": 27,
  "events": [
   {
    "id": "e94a008f76376960c3dc",
@@ -105,7 +105,7 @@
    "lon": 12.562658,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 52,
+   "score": 51,
    "pick": false,
    "category": "community",
    "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in",
@@ -185,6 +185,37 @@
     ],
     "expect": "Kontravoid and Spike Hellis play live at Beta.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "daf10a6a78a7a680b3b2",
+   "title": "Jam Night",
+   "start": "2026-12-09T21:00:00+01:00",
+   "end": null,
+   "location": "Drop inn",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 86,
+   "pick": true,
+   "category": "music",
+   "summary": "Entry: FreeJAM Night er for alle, som er friske på at optræde. Der er et husband hver uge, og vi starter kl. 21.00 – Kom og spil med. Jam Night […] \\n",
+   "why": "Free live music with an open jam and house band offers an accessible community evening at a venue already positively selected.",
+   "source": "Drop Inn",
+   "url": "https://drop-inn.dk/event/jam-night-137/",
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Weekly open jam from 21:00; anyone can play, with a house band each week.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -277,6 +308,37 @@
     ],
     "expect": "Seminar on multigenerational effects of a natural disaster.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "6bc74a0f68a19899a89a",
+   "title": "Thursday Matchup! – IN VALBY",
+   "start": "2026-12-10T16:00:00+01:00",
+   "end": "2026-12-10T19:00:00+01:00",
+   "location": "Bastard Café Valby",
+   "lat": 55.66107,
+   "lon": 12.518391,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 96,
+   "pick": false,
+   "category": "community",
+   "summary": "This event gives you the great opportunity to meet new people. Whether you come alone or with a friend - we can match you up with others to play a game. If you come with a larger group, expect to be split up. Games will be set up and introduced by our gurus, as players […] \\n",
+   "why": "Hosted matching with other players makes this an especially strong, low-pressure way to meet people alone.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/thursday-matchup-in-valby-4/2026-12-10/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "games",
+     "networking"
+    ],
+    "expect": "Hosts pair solo or small-group arrivals with others for a game. Larger groups get split up. Cost not listed; verify.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -464,6 +526,25 @@
    }
   },
   {
+   "id": "5f42cafe443fcbd76286",
+   "title": "CHROMANCE",
+   "start": "2026-12-10T23:59:00+01:00",
+   "end": "2026-12-11T05:59:00+01:00",
+   "location": "MODULE",
+   "lat": 55.675583,
+   "lon": 12.566561,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 71,
+   "pick": false,
+   "category": "music",
+   "summary": "CHROMANCE at MODULE in Copenhagen on Thursday 10 December 2026, from 23:59. Lineup: KARNIK, UBER KNAST. 1 going. Tickets, lineup and more club nights in Copen",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
+   "source": "Techno Airlines Copenhagen club nights",
+   "url": "https://www.technoairlines.com/event/chromance-module-2026-12-10",
+   "ai": null
+  },
+  {
    "id": "83717268bb497befb827",
    "title": "Copenhagen Coworking Club",
    "start": "2026-12-11T10:00:00+01:00",
@@ -475,7 +556,7 @@
    "cost": "Free",
    "score": 0,
    "pick": false,
-   "category": "community",
+   "category": "professional",
    "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
    "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
    "source": "Luma Copenhagen city discovery",
@@ -553,6 +634,37 @@
    }
   },
   {
+   "id": "bcabc38581e1d32222ab",
+   "title": "Organ Sound Art Festival 2026",
+   "start": "2026-12-11T20:00:00+01:00",
+   "end": "2026-12-12T02:00:00+01:00",
+   "location": "Koncertkirken",
+   "lat": 55.686909,
+   "lon": 12.557791,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 70,
+   "pick": false,
+   "category": "music",
+   "summary": "Organ Sound Art Festival 2026 at Koncertkirken in Copenhagen on Friday 11 December 2026, from 20:00. 3 going. Tickets, lineup and more club nights in Copenhag",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
+   "source": "Techno Airlines Copenhagen club nights",
+   "url": "https://www.technoairlines.com/event/organ-sound-art-festival-2026-koncertkirken-2026-12-11",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "sound art",
+     "late night"
+    ],
+    "expect": "Organ-based sound art festival at Koncertkirken on Fri 11 Dec 2026 from 20:00; ticket price not listed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "9b19f1419976822ff93f",
    "title": "Speed portrait and cocktails",
    "start": "2026-12-11T21:00:00+01:00",
@@ -611,6 +723,74 @@
     "expect": "Speed portrait sessions with cocktails at a contemporary art space, aimed at meeting other attendees.",
     "model": "claude-haiku-5-5"
    }
+  },
+  {
+   "id": "da30147cfa50e57dc3fc",
+   "title": "Kira Martini Quartet",
+   "start": "2026-12-11T21:00:00+01:00",
+   "end": "2026-12-12T01:00:00+01:00",
+   "location": "La Fontaine",
+   "lat": 55.677372,
+   "lon": 12.576151,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "The Kira Martini Quartet brings live jazz to La Fontaine from 21:00 to 01:00.",
+   "why": "The Kira Martini Quartet brings live jazz to La Fontaine from 21:00 to 01:00.",
+   "source": "Scout Brain explorer",
+   "url": "https://hvaderpaa.dk/en/event/32986/",
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Live jazz by the Kira Martini Quartet at La Fontaine from 21:00 to 01:00. Cover charge not listed; verify before going.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "0a69a72c1e7977ba4b6e",
+   "title": "Daniel & Friends",
+   "start": "2026-12-11T21:00:00+01:00",
+   "end": null,
+   "location": "Drop inn",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "placedBy": "place",
+   "cost": "120 DK",
+   "score": 79,
+   "pick": false,
+   "category": "music",
+   "summary": "En af Danmarks største stemmer, gæster Drop Inn d. 11 dec. Daniel & Friends, spiller groovy, lækker, dansevenlig soul og pop. Som altid, har Daniel nogle af landets bedste musikere med […] \\n",
+   "why": "A specific live soul-and-pop programme for 120 kr offers an accessible, lively Friday music outing.",
+   "source": "Drop Inn",
+   "url": "https://drop-inn.dk/event/daniel-friends/",
+   "ai": null
+  },
+  {
+   "id": "1a74bba8ea4826fb65f3",
+   "title": "Iboga: Ticon / Emok / Zora / Umloud / Sofa Beats: Tim Andresen / Alexander Descroix",
+   "start": "2026-12-11T22:00:00+01:00",
+   "end": "2026-12-12T04:00:00+01:00",
+   "location": "Culture Box",
+   "lat": 55.686481,
+   "lon": 12.583977,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 70,
+   "pick": false,
+   "category": "music",
+   "summary": "Iboga: Ticon / Emok / Zora / Umloud / Sofa Beats: Tim Andresen / Alexander Descroix at Culture Box in Copenhagen on Friday 11 December 2026, from 22:00. Lineu",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
+   "source": "Techno Airlines Copenhagen club nights",
+   "url": "https://www.technoairlines.com/event/iboga-ticon-emok-zora-umloud-sofa-beats-tim-andresen-alexa-culture-box-2026-12-11",
+   "ai": null
   },
   {
    "id": "a73d5158831dce123d66",
@@ -804,36 +984,6 @@
    }
   },
   {
-   "id": "ada5f4c77476c34c9442",
-   "title": "East of Eden by John Steinbeck",
-   "start": "2026-12-12T16:00:00+01:00",
-   "end": "2026-12-12T17:00:00+01:00",
-   "location": "Fireplace Lounge",
-   "lat": 55.681665,
-   "lon": 12.577096,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "literature",
-   "summary": "",
-   "why": "",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/copenhagen-classic-book-book-club/events/317028650/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "meet people"
-    ],
-    "expect": "Classic book club meeting to discuss Steinbeck's East of Eden.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "0877adbc8cbbf83b76a8",
    "title": "GRASP a Drink: Christmas & Secret Santa Edition ⛄🎁",
    "start": "2026-12-12T17:00:00+01:00",
@@ -926,36 +1076,6 @@
    }
   },
   {
-   "id": "c004387cb829f5412415",
-   "title": "Artillery @ Beta",
-   "start": "2026-12-12T20:00:00+01:00",
-   "end": null,
-   "location": "Beta",
-   "lat": 55.65807,
-   "lon": 12.609292,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 55,
-   "pick": false,
-   "category": "music",
-   "summary": "Artillery at Beta at 2026-12-12T20:00:00+0100",
-   "why": "A valid local concert option, but the bare artist listing does not establish a strong personal match.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43402563-artillery-at-beta?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Danish thrash metal band Artillery live at Beta on 12 December from 20:00.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "4622315a77458241ce94",
    "title": "XMAS FUNK Pasborg/Lauridsen/Jacoby/Damsgaard",
    "start": "2026-12-12T21:00:00+01:00",
@@ -984,6 +1104,35 @@
     ],
     "expect": "Christmas songs reworked into groovy funk and soul-jazz by a quartet.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "e260a65f3b0178de5af7",
+   "title": "Cory Wong @ VEGA",
+   "start": "2026-12-13T00:00:00+01:00",
+   "end": null,
+   "location": "VEGA",
+   "lat": 55.668056,
+   "lon": 12.544096,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 67,
+   "pick": false,
+   "category": "music",
+   "summary": "Cory Wong at VEGA at 2026-12-13",
+   "why": "A near-term VEGA concert merits surfacing under the music boost, but the listing lacks evidence of personal musical fit.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43215067-cory-wong-at-vega?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Concert by guitarist Cory Wong at VEGA on 13 December; start time and ticket prices not listed.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -1045,7 +1194,7 @@
    "lon": 12.527984,
    "placedBy": "place",
    "cost": "Free",
-   "score": 43,
+   "score": 44,
    "pick": false,
    "category": "community",
    "summary": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen. For people who feel lonely or are new in Copenhagen and want to meet people: come alone, and the staff seat you at a table with others and help you start a game. Board games are free to borrow. English",
@@ -1075,7 +1224,7 @@
    "lon": 12.527961,
    "placedBy": "place",
    "cost": "Free",
-   "score": 43,
+   "score": 44,
    "pick": false,
    "category": "community",
    "summary": "Hosts: Evgeny Karpov",
