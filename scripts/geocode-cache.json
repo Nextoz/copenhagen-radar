@@ -826,6 +826,13 @@
    "lon": 12.576151,
    "query": "La Fontaine"
   },
+  "Landemærket 7, København": {
+   "kind": "place",
+   "label": "7, Landemærket, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1119, Danmark",
+   "lat": 55.681756,
+   "lon": 12.575802,
+   "query": "Landemærket 7, København"
+  },
   "Langebrogade 1C": {
    "kind": "place",
    "label": "1C, Langebrogade, Islands Brygge, Christianshavn, København, Københavns Kommune, Region Hovedstaden, 1411, Danmark",
@@ -1462,7 +1469,7 @@
   "A local senior's home in Copenhagen (address shared by email after booking)": "2026-12-06T13:13:29+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-06T12:50:11+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
-  "Allhelgona kyrkogata 8": "2026-12-02T14:44:48+00:00",
+  "Allhelgona kyrkogata 8": "2026-12-09T14:52:45+00:00",
   "Altitude Meetings": "2026-12-06T12:50:21+00:00",
   "Applebys Pl. 7, København": "2026-12-05T13:40:39+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-12-06T13:13:24+00:00",
@@ -1485,12 +1492,12 @@
   "Ghost Ship Games": "2026-12-03T00:03:33+00:00",
   "H15 Scene & Studio": "2026-12-02T14:44:40+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
-  "Henckels Torg 3": "2026-12-02T13:59:58+00:00",
+  "Henckels Torg 3": "2026-12-09T14:52:40+00:00",
   "IDA Center Hillerød": "2026-11-28T19:14:25+00:00",
   "IDA Conference": "2026-12-02T14:40:02+00:00",
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
-  "Jorcks Bistro (kantine og mødecenter)": "2026-12-02T14:00:15+00:00",
+  "Jorcks Bistro (kantine og mødecenter)": "2026-12-09T14:52:38+00:00",
   "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-12-06T12:50:17+00:00",
   "København SV, København SV, 2450 København, Denmark, København": "2026-12-05T13:40:36+00:00",
   "Le Filou": "2026-11-28T19:10:37+00:00",
