@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-09T05:51:27+01:00",
- "exported": "2026-12-09T05:14:34+00:00",
- "count": 64,
- "unplaced": 20,
- "placedByAiAddress": 7,
- "online_or_no_place": 28,
+ "fetched": "2026-12-09T07:34:57+01:00",
+ "exported": "2026-12-09T06:57:49+00:00",
+ "count": 61,
+ "unplaced": 21,
+ "placedByAiAddress": 8,
+ "online_or_no_place": 26,
  "events": [
   {
    "id": "e94a008f76376960c3dc",
@@ -99,18 +99,18 @@
    "id": "cda114b39cf89b66e821",
    "title": "December meetup",
    "start": "2026-12-09T18:00:00+01:00",
-   "end": "2026-12-09T21:00:00+01:00",
+   "end": null,
    "location": "Vester Farimagsgade 37A",
    "lat": 55.67878,
    "lon": 12.562658,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 50,
+   "score": 0,
    "pick": false,
-   "category": "community",
-   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the Jev pre-screen.",
-   "source": "Meetup Copenhagen city discovery",
+   "category": "professional",
+   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in NixOS? Maybe only its package manager Nix? Want to share how you (ab)use Nix(OS) in your own company? Join this NixOS user group meet-up! Topic wil",
+   "why": "Welcome to another exciting evening of NixOS!",
+   "source": "Meetup Copenhagen technology events",
    "url": "https://www.meetup.com/nixos-copenhagen-user-group/events/316249983/",
    "ai": {
     "setting": "indoor",
@@ -136,12 +136,12 @@
    "lon": 12.55569,
    "placedBy": "source-venue",
    "cost": "Free",
-   "score": 93,
-   "pick": true,
-   "category": "literature",
-   "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan sammenhold bestå under den teknologiske revolution, anført af Silicon Valley & Shenzhen? Hvem er frie, hvilke",
-   "why": "A free author conversation combining poetry, literature and contemporary social questions is a strong cultural evening.",
-   "source": "LiteraturHaus Arrangementer",
+   "score": 81,
+   "pick": false,
+   "category": "poetry",
+   "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan […]",
+   "why": "A free, specific two-hour conversation with a poet about his new book offers a worthwhile local literary evening, with no registration barrier.",
+   "source": "LiteraturHaus",
    "url": "https://www.literaturhaus.dk/event/forfattersamtale-janus-kodal/",
    "ai": {
     "setting": "indoor",
@@ -280,6 +280,37 @@
    }
   },
   {
+   "id": "4c558ae5907807e2e5c0",
+   "title": "Rust Hack Night #13: Advent of Code, sponsored by PROSA",
+   "start": "2026-12-10T17:00:00+01:00",
+   "end": "2026-12-10T21:00:00+01:00",
+   "location": "Prosa",
+   "lat": 55.679031,
+   "lon": 12.562845,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 86,
+   "pick": false,
+   "category": "professional",
+   "summary": "We are excited to welcome you to Rust Hack Night #13, hosted at PROSA. This Hack Night has food sponsored by our host! (you do not need to be a member) As it is once again the holiday season, the theme for this Hack Night is: **Advent of Code** [Advent of Code](https://adventofcode.com/) is a set of",
+   "why": "Collaborative coding at PROSA offers concrete practitioner interaction without requiring commitment to a new project.",
+   "source": "Meetup Copenhagen technology events",
+   "url": "https://www.meetup.com/copenhagen-rust-community/events/317468202/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "food",
+     "networking"
+    ],
+    "expect": "Rust hack night themed around Advent of Code, with sponsored food.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "bd45475cc4ef8e6db7dd",
    "title": "Action painting and cocktails",
    "start": "2026-12-10T17:00:00+01:00",
@@ -373,86 +404,6 @@
    }
   },
   {
-   "id": "cb3177a3b606a8fab64d",
-   "title": "Holdo // VEGA",
-   "start": "2026-12-10T19:00:00+01:00",
-   "end": "2026-12-11T01:00:00+01:00",
-   "location": "VEGA",
-   "lat": 55.668056,
-   "lon": 12.544096,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 49,
-   "pick": false,
-   "category": "music",
-   "summary": "Holdo // VEGA at VEGA in Copenhagen on Thursday 10 December 2026, from 19:00. Tickets, lineup and more club nights in Copenhagen.",
-   "why": "Named local music event is plausible, but generic club-listing copy provides little evidence of a distinctive programme or personal fit.",
-   "source": "Techno Airlines Copenhagen club nights",
-   "url": "https://www.technoairlines.com/event/holdo-vega-vega-2026-12-10",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "late night",
-     "dancing",
-     "live music"
-    ],
-    "expect": "Club night at VEGA on Thu 10 Dec 2026 from 19:00; ticket and lineup details are on the listing.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "2d90463c4fadb63cfd6c",
-   "title": "Cosmos Club",
-   "start": "2026-12-10T20:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "100 DK",
-   "score": 87,
-   "pick": false,
-   "category": "music",
-   "summary": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves. Med afsæt i jazzens drive, den klassiske musiks poesi og natklubbens energi udforsker duoen et intimt sammenspil mellem synthesizere og trommer. […] \\n",
-   "why": "A distinctive synth-and-drums duo blending jazz, classical textures and grooves is a worthwhile, moderately priced live-music option.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/cosmos-club/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 100,
-    "crowd": "small",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Intimate duo blending synths and drums over jazzy, atmospheric grooves.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "e9bc4f0d7fa9e1733f68",
-   "title": "Flamenco julekoncert – Navidad Flamenca",
-   "start": "2026-12-10T20:00:00+01:00",
-   "end": "2026-12-10T21:30:00+01:00",
-   "location": "Salen",
-   "lat": 55.690791,
-   "lon": 12.55569,
-   "placedBy": "source-venue",
-   "cost": "220 DKK",
-   "score": 69,
-   "pick": false,
-   "category": "music",
-   "summary": "Flamenco julekoncert med Navidad Flamenca Navidad Flamenca inviterer til flamenco julekoncert. Det bliver en stærk og følelsesfuld optakt til julen, når Navidad Flamenca fejrer julens begivenheder. Det sker med en […]",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Poetry and spoken word) and the Jev pre-screen.",
-   "source": "LiteraturHaus",
-   "url": "https://www.literaturhaus.dk/event/flamenco-julekoncert-navidad-flamenca/",
-   "ai": null
-  },
-  {
    "id": "1c419606eefdfbd618ec",
    "title": "Terra @ Rust",
    "start": "2026-12-10T20:00:00+01:00",
@@ -481,25 +432,6 @@
     "expect": "Live concert by Terra at Rust nightclub.",
     "model": "deepseek-flash"
    }
-  },
-  {
-   "id": "5f42cafe443fcbd76286",
-   "title": "CHROMANCE",
-   "start": "2026-12-10T23:59:00+01:00",
-   "end": "2026-12-11T05:59:00+01:00",
-   "location": "MODULE",
-   "lat": 55.675583,
-   "lon": 12.566561,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 71,
-   "pick": false,
-   "category": "music",
-   "summary": "CHROMANCE at MODULE in Copenhagen on Thursday 10 December 2026, from 23:59. Lineup: KARNIK, UBER KNAST. 1 going. Tickets, lineup and more club nights in Copen",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
-   "source": "Techno Airlines Copenhagen club nights",
-   "url": "https://www.technoairlines.com/event/chromance-module-2026-12-10",
-   "ai": null
   },
   {
    "id": "83717268bb497befb827",
@@ -1083,7 +1015,7 @@
    "lon": 12.527984,
    "placedBy": "place",
    "cost": "Free",
-   "score": 45,
+   "score": 43,
    "pick": false,
    "category": "community",
    "summary": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen. For people who feel lonely or are new in Copenhagen and want to meet people: come alone, and the staff seat you at a table with others and help you start a game. Board games are free to borrow. English",
@@ -1340,25 +1272,6 @@
    "ai": null
   },
   {
-   "id": "262cdceff956d590a072",
-   "title": "Coffee Talk",
-   "start": "2026-12-15T19:30:00+01:00",
-   "end": null,
-   "location": "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg",
-   "lat": 55.683541,
-   "lon": 12.53684,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "literature",
-   "summary": "Meetup group: Coffee Talk. Fulfillment. Joy. – Do you know what it is? Do you feel it now? Many of us are living lives that have “just sort of happened”. We had a dream, a vision (maybe we still do) for what we wanted our lives to look like. Somewhere along the way, life took over and something else",
-   "why": "Meetup group: Coffee Talk.",
-   "source": "Meetup search: author talk",
-   "url": "https://www.meetup.com/grow-deep-meetup/events/317581507/",
-   "ai": null
-  },
-  {
    "id": "ced896216d1c821c6839",
    "title": "Inge Andersen Trio",
    "start": "2026-12-15T20:00:00+01:00",
@@ -1429,11 +1342,11 @@
    "lon": 12.588506,
    "placedBy": "place",
    "cost": "Free",
-   "score": 48,
+   "score": 0,
    "pick": false,
    "category": "literature",
    "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Literature and books) and the Jev pre-screen.",
+   "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
    "source": "Luma search: book club",
    "url": "https://luma.com/x1b629tb",
    "ai": {
@@ -1479,6 +1392,37 @@
    }
   },
   {
+   "id": "0b22732b993d15506f7f",
+   "title": "Sevgi Yuksel, New York University",
+   "start": "2026-12-17T14:15:00+01:00",
+   "end": null,
+   "location": "CSS, Øster Farimagsgade 5, Building 26, room 26.2.21",
+   "lat": 55.6873,
+   "lon": 12.570653,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "civic",
+   "summary": "17. december 2026 kl. 14:15 Arrangementstype: Seminar Sted: CSS, Øster Farimagsgade 5, Building 26, room 26.2.21 Arrangør: Center for Economic Behavior and Inequality (CEBI) Seminar arranged by Center for Economic Behavior an Inequality (CEBI)",
+   "why": "17.",
+   "source": "University of Copenhagen social sciences calendar",
+   "url": "https://www.econ.ku.dk/cebi/events/seminars/sevgi-yuksel-new-york-university/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "research",
+     "economics"
+    ],
+    "expect": "Academic economics seminar with NYU researcher Sevgi Yuksel.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "c7f886d6e47adefc84ea",
    "title": "SoundBath on the Church Ship",
    "start": "2026-12-17T16:30:00+01:00",
@@ -1507,6 +1451,25 @@
     "expect": "English-language sound bath with meditation and prayer on the Church Ship.",
     "model": "deepseek-flash"
    }
+  },
+  {
+   "id": "7484cbee709b7ccf07db",
+   "title": "Let’s Play Games and Practice Danish – in Nørrebro",
+   "start": "2026-12-17T18:00:00+01:00",
+   "end": "2026-12-17T21:00:00+01:00",
+   "location": "Bastard Café Nørrebro",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 42,
+   "pick": false,
+   "category": "community",
+   "summary": "(English below) - Øv dit dansk- Spil sjove spil- Mød nye mennesker Hver gang til \\'Let\\'s Play\\' spiller vi spil, som vores Game Gurus har valgt og underviser i på engelsk. Men til denne månedligt begivenhed taler vi dansk mens vi lærer at spille nogle nemme spil. Vi hjælper dig selvfølgelig på enge",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/lets-play-games-and-practice-danish-in-norrebro-6/",
+   "ai": null
   },
   {
    "id": "d5a8381119689f2e4a8e",
@@ -1566,36 +1529,6 @@
     ],
     "expect": "Spoken-word poetry slam evening focused on performance rather than competition.",
     "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "7680826cb7481c324a6c",
-   "title": "Kristin Korb @ Jazzcup",
-   "start": "2026-12-18T00:00:00+01:00",
-   "end": null,
-   "location": "Jazzcup",
-   "lat": 55.683775,
-   "lon": 12.576125,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 71,
-   "pick": false,
-   "category": "music",
-   "summary": "Kristin Korb, Mathias Heise, Magnus Hjorth, and Snorre Kirk at Jazzcup at 2026-12-18",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43404217-kristin-korb-at-jazzcup?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "live music",
-     "jazz"
-    ],
-    "expect": "Jazz concert on 18 Dec 2026 with Kristin Korb, Mathias Heise, Magnus Hjorth and Snorre Kirk.",
-    "model": "claude-haiku-5-5"
    }
   },
   {
