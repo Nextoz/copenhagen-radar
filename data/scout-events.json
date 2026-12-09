@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-09T12:58:48+01:00",
- "exported": "2026-12-09T12:00:37+00:00",
- "count": 68,
- "unplaced": 23,
- "placedByAiAddress": 7,
- "online_or_no_place": 25,
+ "fetched": "2026-12-09T14:08:11+01:00",
+ "exported": "2026-12-09T13:28:52+00:00",
+ "count": 65,
+ "unplaced": 19,
+ "placedByAiAddress": 6,
+ "online_or_no_place": 21,
  "events": [
   {
    "id": "e94a008f76376960c3dc",
@@ -75,11 +75,11 @@
    "lon": 12.537771,
    "placedBy": "ai-address",
    "cost": "Unknown / verify",
-   "score": 45,
+   "score": 0,
    "pick": false,
    "category": "community",
-   "summary": "**PLEASE REGISTER [HERE](https://www.eventbrite.co.uk/e/copenhagen-people-planet-pinttm-sustainability-meetup-tickets-1559633839799)** People Planet Pint i",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the Jev pre-screen.",
+   "summary": "",
+   "why": "",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/copenhagen-s-hub-for-changemakers-and-sustainability-pros/events/316662077/",
    "ai": {
@@ -158,6 +158,37 @@
    }
   },
   {
+   "id": "daf10a6a78a7a680b3b2",
+   "title": "Jam Night",
+   "start": "2026-12-09T20:00:00+01:00",
+   "end": null,
+   "location": "Drop inn",
+   "lat": 55.6764,
+   "lon": 12.573329,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Entry: FreeJAM Night er for alle, som er friske på at optræde. Der er et husband hver uge, og vi starter kl. 20.00 – Kom og spil med. Jam Night […] \\n",
+   "why": "Entry: FreeJAM Night er for alle, som er friske på at optræde.",
+   "source": "Drop Inn",
+   "url": "https://drop-inn.dk/event/jam-night-137/",
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Weekly open jam from 21:00; anyone can play, with a house band each week.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "57d641ef8686bb78181e",
    "title": "Kontravoid @ Beta",
    "start": "2026-12-09T20:00:00+01:00",
@@ -185,37 +216,6 @@
     ],
     "expect": "Kontravoid and Spike Hellis play live at Beta.",
     "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "daf10a6a78a7a680b3b2",
-   "title": "Jam Night",
-   "start": "2026-12-09T21:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "music",
-   "summary": "Entry: FreeJAM Night er for alle, som er friske på at optræde. Der er et husband hver uge, og vi starter kl. 21.00 – Kom og spil med. Jam Night […] \\n",
-   "why": "Entry: FreeJAM Night er for alle, som er friske på at optræde.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/jam-night-137/",
-   "ai": {
-    "setting": "indoor",
-    "language": "mixed",
-    "price_dkk": 0,
-    "crowd": "unknown",
-    "good_for": [
-     "live music",
-     "meet people",
-     "late night"
-    ],
-    "expect": "Weekly open jam from 21:00; anyone can play, with a house band each week.",
-    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -339,37 +339,6 @@
     ],
     "expect": "Hosts pair solo or small-group arrivals with others for a game. Larger groups get split up. Cost not listed; verify.",
     "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "4c558ae5907807e2e5c0",
-   "title": "Rust Hack Night #13: Advent of Code, sponsored by PROSA",
-   "start": "2026-12-10T17:00:00+01:00",
-   "end": "2026-12-10T21:00:00+01:00",
-   "location": "Prosa",
-   "lat": 55.679031,
-   "lon": 12.562845,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 86,
-   "pick": false,
-   "category": "professional",
-   "summary": "We are excited to welcome you to Rust Hack Night #13, hosted at PROSA. This Hack Night has food sponsored by our host! (you do not need to be a member) As it is once again the holiday season, the theme for this Hack Night is: **Advent of Code** [Advent of Code](https://adventofcode.com/) is a set of",
-   "why": "Collaborative coding at PROSA offers concrete practitioner interaction without requiring commitment to a new project.",
-   "source": "Meetup Copenhagen technology events",
-   "url": "https://www.meetup.com/copenhagen-rust-community/events/317468202/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "food",
-     "networking"
-    ],
-    "expect": "Rust hack night themed around Advent of Code, with sponsored food.",
-    "model": "deepseek-flash"
    }
   },
   {
@@ -559,7 +528,7 @@
    "category": "professional",
    "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
    "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
-   "source": "Luma Copenhagen tech discovery",
+   "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/z1ic7hgq",
    "ai": {
     "setting": "indoor",
@@ -1185,25 +1154,6 @@
    "ai": null
   },
   {
-   "id": "c6e940703a4fb734e069",
-   "title": "Board game night in Copenhagen: come alone, meet people (free)",
-   "start": "2026-12-13T19:00:00+01:00",
-   "end": "2026-12-13T20:00:00+01:00",
-   "location": "Godthåbsvej 71, Frederiksberg",
-   "lat": 55.687614,
-   "lon": 12.527961,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 44,
-   "pick": false,
-   "category": "community",
-   "summary": "Hosts: Evgeny Karpov",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
-   "source": "Luma search: meet new people",
-   "url": "https://luma.com/kh9mwr66",
-   "ai": null
-  },
-  {
    "id": "5fd16c0b6aabccb1c113",
    "title": "Board game night at Vintønden every Sunday and Monday",
    "start": "2026-12-13T19:00:00+01:00",
@@ -1213,7 +1163,7 @@
    "lon": 12.527984,
    "placedBy": "place",
    "cost": "Free",
-   "score": 43,
+   "score": 44,
    "pick": false,
    "category": "community",
    "summary": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen. For people who feel lonely or are new in Copenhagen and want to meet people: come alone, and the staff seat you at a table with others and help you start a game. Board games are free to borrow. English",
@@ -1232,6 +1182,25 @@
     "expect": "Free board game night; come alone and staff seat you with others to play.",
     "model": "deepseek-flash"
    }
+  },
+  {
+   "id": "c6e940703a4fb734e069",
+   "title": "Board game night in Copenhagen: come alone, meet people (free)",
+   "start": "2026-12-13T19:00:00+01:00",
+   "end": "2026-12-13T20:00:00+01:00",
+   "location": "Godthåbsvej 71, Frederiksberg",
+   "lat": 55.687614,
+   "lon": 12.527961,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 44,
+   "pick": false,
+   "category": "community",
+   "summary": "Hosts: Evgeny Karpov",
+   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "source": "Luma search: meet new people",
+   "url": "https://luma.com/kh9mwr66",
+   "ai": null
   },
   {
    "id": "05ca26ee0e81aacdb8cd",
@@ -1402,36 +1371,6 @@
    }
   },
   {
-   "id": "69f3c0ddc0587a3a67ad",
-   "title": "Game development night - work on your Unity project",
-   "start": "2026-12-15T17:30:00+01:00",
-   "end": null,
-   "location": "Unity Technologies",
-   "lat": 55.679773,
-   "lon": 12.577025,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "professional",
-   "summary": "Bring your laptop with your Unity project to collaborate, learn from fellow developers, and address any challenges you may have. **Note: There are no presentations this evening** The intention with this meetup is to help the community grow by sharing experience and knowledge. We are meetup participa",
-   "why": "Bring your laptop with your Unity project to collaborate, learn from fellow developers, and address any challenges you may have.",
-   "source": "Meetup Copenhagen technology events",
-   "url": "https://www.meetup.com/unity-meetup-copenhagen/events/317537063/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "networking"
-    ],
-    "expect": "Collaborative evening working on Unity game projects with fellow developers.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "e08a91d177f97db9d0ee",
    "title": "Scala Meetup @ Prosa",
    "start": "2026-12-15T17:30:00+01:00",
@@ -1597,37 +1536,6 @@
      "learning"
     ],
     "expect": "Lunch seminar on whether law leads or follows social trends.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "0b22732b993d15506f7f",
-   "title": "Sevgi Yuksel, New York University",
-   "start": "2026-12-17T14:15:00+01:00",
-   "end": null,
-   "location": "CSS, Øster Farimagsgade 5, Building 26, room 26.2.21",
-   "lat": 55.6873,
-   "lon": 12.570653,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "civic",
-   "summary": "17. december 2026 kl. 14:15 Arrangementstype: Seminar Sted: CSS, Øster Farimagsgade 5, Building 26, room 26.2.21 Arrangør: Center for Economic Behavior and Inequality (CEBI) Seminar arranged by Center for Economic Behavior an Inequality (CEBI)",
-   "why": "17.",
-   "source": "University of Copenhagen social sciences calendar",
-   "url": "https://www.econ.ku.dk/cebi/events/seminars/sevgi-yuksel-new-york-university/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "research",
-     "economics"
-    ],
-    "expect": "Academic economics seminar with NYU researcher Sevgi Yuksel.",
     "model": "deepseek-flash"
    }
   },
