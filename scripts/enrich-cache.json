@@ -1711,6 +1711,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "7484cbee709b7ccf07db": {
+   "address": "",
+   "at": "2026-12-09T23:47:03+00:00",
+   "crowd": "medium",
+   "expect": "Play easy games while practicing Danish with others in a café setting.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "games"
+   ],
+   "id": "7484cbee709b7ccf07db",
+   "language": "mixed",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "751cafa06b9aa69ab3dc": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2729,6 +2745,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "b77907d99c5e794511bf": {
+   "address": "",
+   "at": "2026-12-09T23:47:03+00:00",
+   "crowd": "small",
+   "expect": "Casual 8v8 football on a booked pitch; pay 10 kr and join.",
+   "good_for": [
+    "outdoors",
+    "meet people",
+    "sports"
+   ],
+   "id": "b77907d99c5e794511bf",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 10,
+   "setting": "outdoor"
+  },
   "b84308b280d7d93a132b": {
    "address": "Strandlodsvej 11e, 2300 København S",
    "at": "2026-11-28T19:15:38+00:00",
@@ -2968,6 +3000,22 @@
    ],
    "id": "c64498ff902faa6f5c7f",
    "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "c6e940703a4fb734e069": {
+   "address": "Godthåbsvej 71, 2000 Frederiksberg",
+   "at": "2026-12-09T23:47:03+00:00",
+   "crowd": "small",
+   "expect": "Casual board game night; come solo and join others for games.",
+   "good_for": [
+    "meet people",
+    "networking",
+    "games"
+   ],
+   "id": "c6e940703a4fb734e069",
+   "language": "mixed",
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "indoor"
@@ -3596,6 +3644,20 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 295,
+   "setting": "indoor"
+  },
+  "ee7cddc72c190f42a7f5": {
+   "address": "Sydområdet 4B, 1440 København K",
+   "at": "2026-12-09T23:47:03+00:00",
+   "crowd": "medium",
+   "expect": "Live concert with Søren Michelsen & Touren at Musik Loppen.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "ee7cddc72c190f42a7f5",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 140,
    "setting": "indoor"
   },
   "ef11fedce8297c9af001": {
