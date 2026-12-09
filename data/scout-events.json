@@ -1,159 +1,40 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-09T15:26:01+01:00",
- "exported": "2026-12-09T14:52:29+00:00",
- "count": 70,
- "unplaced": 21,
- "placedByAiAddress": 7,
- "online_or_no_place": 27,
+ "fetched": "2026-12-09T21:01:09+01:00",
+ "exported": "2026-12-09T20:21:36+00:00",
+ "count": 64,
+ "unplaced": 13,
+ "placedByAiAddress": 11,
+ "online_or_no_place": 24,
  "events": [
   {
-   "id": "e94a008f76376960c3dc",
-   "title": "¿Todavía con los zapatistas? pensar la rebeldía desde el presente",
-   "start": "2026-12-09T13:15:00+01:00",
-   "end": null,
-   "location": "South Campus, room 24.2.62",
-   "lat": 55.662659,
-   "lon": 12.589435,
-   "placedBy": "alias",
-   "cost": "Unknown / verify",
-   "score": 53,
-   "pick": false,
-   "category": "civic",
-   "summary": "09. december 2026 kl. 13:15 Arrangementstype: Oplæg Sted: South Campus, room 24.2.62 Arrangør: ILAS Forum Talk in Spanish.",
-   "why": "A local talk about contemporary Zapatista rebellion could suit civic curiosity, but Spanish-language comprehension and specialist-topic fit are unestablished.",
-   "source": "University of Copenhagen humanities calendar",
-   "url": "https://engerom.ku.dk/english/research/iberian-and-latin-american-studies-forum/events/2026/todava-con-los-zapatistas/",
-   "ai": {
-    "setting": "indoor",
-    "language": "unknown",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning"
-    ],
-    "expect": "Talk in Spanish on Zapatista rebellion and present-day politics.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "839eb74c1b175be5f744",
-   "title": "The Sociology of Connections: How Social Networks Sort People and Things",
-   "start": "2026-12-09T15:00:00+01:00",
-   "end": null,
-   "location": "Auditorium 35-01-06, Building 35, City Campus, KU",
-   "lat": 55.6873,
-   "lon": 12.570653,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 66,
-   "pick": false,
-   "category": "civic",
-   "summary": "09. december 2026 kl. 15:00 Arrangementstype: Oplæg Sted: Auditorium 35-01-06, Building 35, City Campus, KU Arrangør: Department of Sociology Inaugural Lecture: Professor Lasse Folke Henriksen at the Department of Sociology, KU",
-   "why": "Social networks are intellectually relevant, but an inaugural lecture does not establish practical networking or meaningful conversation access.",
-   "source": "University of Copenhagen social sciences calendar",
-   "url": "https://www.sociology.ku.dk/about/calendar/2026/the-sociology-of-connections/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "learning"
-    ],
-    "expect": "Inaugural lecture on social networks and how they sort people and things.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "342eed6e0400ed000e47",
-   "title": "December Sustainability Professionals Meet-up",
-   "start": "2026-12-09T16:30:00+01:00",
-   "end": "2026-12-09T19:30:00+01:00",
-   "location": "Urban Camper Hostel & Bar",
-   "lat": 55.702154,
-   "lon": 12.537771,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
+   "id": "8ab6ce6d44fad3972815",
+   "title": "XMAS MUSIC BINGO & BAR NIGHT by Dear World",
+   "start": "2026-12-09T19:00:00+01:00",
+   "end": "2026-12-10T00:00:00+01:00",
+   "location": "Bodega Danza",
+   "lat": 55.668653,
+   "lon": 12.55948,
+   "placedBy": "place",
+   "cost": "Free",
    "score": 0,
    "pick": false,
-   "category": "community",
+   "category": "tech",
    "summary": "",
    "why": "",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/copenhagen-s-hub-for-changemakers-and-sustainability-pros/events/316662077/",
+   "source": "Luma Copenhagen",
+   "url": "https://luma.com/46qbnaug",
    "ai": {
     "setting": "indoor",
     "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "networking",
-     "meet people"
-    ],
-    "expect": "Sustainability professionals meetup for changemakers to connect over drinks.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "cda114b39cf89b66e821",
-   "title": "December meetup",
-   "start": "2026-12-09T18:00:00+01:00",
-   "end": "2026-12-09T21:00:00+01:00",
-   "location": "Vester Farimagsgade 37A",
-   "lat": 55.67878,
-   "lon": 12.562658,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 51,
-   "pick": false,
-   "category": "community",
-   "summary": "Welcome to another exciting evening of NixOS! If there are no speakers, we just hold a regular hack evening. Room: ADA - floor. ## Details Interested in",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (AI and tech) and the Jev pre-screen.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/nixos-copenhagen-user-group/events/316249983/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "networking",
-     "meet people"
-    ],
-    "expect": "NixOS user group evening with talks or a casual hack session.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "9847e3029c1b38b3751b",
-   "title": "Forfattersamtale – Janus Kodal",
-   "start": "2026-12-09T19:00:00+01:00",
-   "end": "2026-12-09T21:00:00+01:00",
-   "location": "Caféen (underetage)",
-   "lat": 55.690791,
-   "lon": 12.55569,
-   "placedBy": "source-venue",
-   "cost": "Free",
-   "score": 81,
-   "pick": false,
-   "category": "poetry",
-   "summary": "LiteraturHaus & Sind København præsenterer digteren Janus Kodal. Kodal harsenest udgivet bogen Fiasko (2026), om en familie, der er på randen af opløsning. Hvad er da en moderne familie? Kan […]",
-   "why": "A free, specific two-hour conversation with a poet about his new book offers a worthwhile local literary evening, with no registration barrier.",
-   "source": "LiteraturHaus",
-   "url": "https://www.literaturhaus.dk/event/forfattersamtale-janus-kodal/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
     "price_dkk": 0,
-    "crowd": "small",
+    "crowd": "medium",
     "good_for": [
-     "literature",
-     "talk",
-     "meet people"
+     "meet people",
+     "late night",
+     "games"
     ],
-    "expect": "Free author conversation with poet Janus Kodal about his new book.",
+    "expect": "Casual bar night with games hosted by Dear World; free entry.",
     "model": "deepseek-flash"
    }
   },
@@ -219,6 +100,37 @@
    }
   },
   {
+   "id": "9d3f9a7faf0c7d9352f6",
+   "title": "Outdoor 8v8 Football @ Holmens idrætsanlæg - 10 kr - booked pitch",
+   "start": "2026-12-09T20:15:00+01:00",
+   "end": "2026-12-09T22:30:00+01:00",
+   "location": "Holmens Idrætsanlæg",
+   "lat": 55.676602,
+   "lon": 12.603394,
+   "placedBy": "place",
+   "cost": "10 DKK",
+   "score": 65,
+   "pick": false,
+   "category": "community",
+   "summary": "MUSC - Meetup Sports Copenhagen Booked pitch at Holmen. Pitch is booked until 22.30 💰 **Cost:** 10 kr Mobilepay: 9539SH Revolut: [revolut.me/frederwnn](https://revolut.me/frederwnn) Or bring Cash \\\\*Event begins at 20:15 * You must sign out no later than 9:00 same day \\\\*Spots are non-transferable (",
+   "why": "Casual outdoor football with low cost and social team setting, but user's known active interest is running, not football; needs verification before auto-adding.",
+   "source": "MUSC Meetup Sports Copenhagen (Meetup)",
+   "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317502905/",
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": 10,
+    "crowd": "small",
+    "good_for": [
+     "sports",
+     "late night",
+     "meet people"
+    ],
+    "expect": "Evening outdoor 8-a-side football on a booked pitch from 20:15; 10 kr, with sign-out rules.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "ecaacb1d95bdd43a21b8",
    "title": "Digital Copenhagen 2026",
    "start": "2026-12-10T00:00:00+01:00",
@@ -280,68 +192,6 @@
    }
   },
   {
-   "id": "8d22815741f0d05423df",
-   "title": "Anne Gielen, Erasmus University Rotterdam",
-   "start": "2026-12-10T14:15:00+01:00",
-   "end": null,
-   "location": "CSS, Øster Farimagsgade 5, Building 26, room 26.2.21",
-   "lat": 55.6873,
-   "lon": 12.570653,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 45,
-   "pick": false,
-   "category": "civic",
-   "summary": "10. december 2026 kl. 14:15 Arrangementstype: Seminar Sted: CSS, Øster Farimagsgade 5, Building 26, room 26.2.21 Arrangør: Center for Economic Behavior and Inequality (CEBI) \"Multigenerational Effects of a Natural Disaster\" Seminar arranged by Center for Economic Behavior and...",
-   "why": "The intergenerational consequences of disasters offer some civic interest, but a research economics seminar is a weak match for current priorities.",
-   "source": "University of Copenhagen social sciences calendar",
-   "url": "https://www.econ.ku.dk/cebi/events/seminars/anne-gielen-university-of-rotterdam/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "research",
-     "economics"
-    ],
-    "expect": "Seminar on multigenerational effects of a natural disaster.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "6bc74a0f68a19899a89a",
-   "title": "Thursday Matchup! – IN VALBY",
-   "start": "2026-12-10T16:00:00+01:00",
-   "end": "2026-12-10T19:00:00+01:00",
-   "location": "Bastard Café Valby",
-   "lat": 55.66107,
-   "lon": 12.518391,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 96,
-   "pick": false,
-   "category": "community",
-   "summary": "This event gives you the great opportunity to meet new people. Whether you come alone or with a friend - we can match you up with others to play a game. If you come with a larger group, expect to be split up. Games will be set up and introduced by our gurus, as players […] \\n",
-   "why": "Hosted matching with other players makes this an especially strong, low-pressure way to meet people alone.",
-   "source": "Bastard Café Events Calendar",
-   "url": "https://bastardcafe.dk/event/thursday-matchup-in-valby-4/2026-12-10/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "meet people",
-     "games",
-     "networking"
-    ],
-    "expect": "Hosts pair solo or small-group arrivals with others for a game. Larger groups get split up. Cost not listed; verify.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "4c558ae5907807e2e5c0",
    "title": "Rust Hack Night #13: Advent of Code, sponsored by PROSA",
    "start": "2026-12-10T17:00:00+01:00",
@@ -376,18 +226,18 @@
    "id": "bd45475cc4ef8e6db7dd",
    "title": "Action painting and cocktails",
    "start": "2026-12-10T17:00:00+01:00",
-   "end": null,
-   "location": "Bien Contemporary, Vester Voldgade 8, København",
+   "end": "2026-12-10T20:00:00+01:00",
+   "location": "Bien Contemporary",
    "lat": 55.677861,
    "lon": 12.566673,
-   "placedBy": "place",
+   "placedBy": "ai-address",
    "cost": "Unknown / verify",
    "score": 0,
    "pick": false,
-   "category": "poetry",
-   "summary": "Meetup group: Bien Contemporary. Join Bien Contemporary for a unique evening of creativity where painting meets cocktails! Unleash your artistic side in a relaxed and social atmosphere, perfect for both beginners and experienced artists. Sip on delightful cocktails while our talented instructors gui",
-   "why": "Meetup group: Bien Contemporary.",
-   "source": "Meetup search: open mic poetry",
+   "category": "art",
+   "summary": "",
+   "why": "",
+   "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/399e6f90-c903-4d4e-9aa1-9c28cfce4ecc/events/317514768/",
    "ai": {
     "setting": "indoor",
@@ -475,11 +325,11 @@
    "lon": 12.573329,
    "placedBy": "place",
    "cost": "100 DK",
-   "score": 87,
-   "pick": false,
+   "score": 90,
+   "pick": true,
    "category": "music",
    "summary": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves. Med afsæt i jazzens drive, den klassiske musiks poesi og natklubbens energi udforsker duoen et intimt sammenspil mellem synthesizere og trommer. […] \\n",
-   "why": "A distinctive synth-and-drums duo blending jazz, classical textures and grooves is a worthwhile, moderately priced live-music option.",
+   "why": "Local music event at Drop Inn with specific duo Cosmos Club, atmospheric synth/drums, jazz/classical/nightclub. User explicitly swiped Go for Cosmos Club at Drop Inn on 2026-12-05; music interest boosted; low cost 100 DKK; in stock.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/cosmos-club/",
    "ai": {
@@ -526,25 +376,6 @@
    }
   },
   {
-   "id": "5f42cafe443fcbd76286",
-   "title": "CHROMANCE",
-   "start": "2026-12-10T23:59:00+01:00",
-   "end": "2026-12-11T05:59:00+01:00",
-   "location": "MODULE",
-   "lat": 55.675583,
-   "lon": 12.566561,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 71,
-   "pick": false,
-   "category": "music",
-   "summary": "CHROMANCE at MODULE in Copenhagen on Thursday 10 December 2026, from 23:59. Lineup: KARNIK, UBER KNAST. 1 going. Tickets, lineup and more club nights in Copen",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
-   "source": "Techno Airlines Copenhagen club nights",
-   "url": "https://www.technoairlines.com/event/chromance-module-2026-12-10",
-   "ai": null
-  },
-  {
    "id": "83717268bb497befb827",
    "title": "Copenhagen Coworking Club",
    "start": "2026-12-11T10:00:00+01:00",
@@ -554,11 +385,11 @@
    "lon": 12.551215,
    "placedBy": "place",
    "cost": "Free",
-   "score": 0,
+   "score": 50,
    "pick": false,
    "category": "professional",
    "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
-   "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
+   "why": "Free in-person coworking/networking event for Copenhagen tech community could offer conversations, but no concrete agenda and only 4 visible attendees, making value uncertain.",
    "source": "Luma Copenhagen tech discovery",
    "url": "https://luma.com/z1ic7hgq",
    "ai": {
@@ -604,6 +435,37 @@
    }
   },
   {
+   "id": "035cea2086fb605cc874",
+   "title": "Zoku Rooftop Fredagsbar: Live Music with Morten & Kent",
+   "start": "2026-12-11T16:00:00+01:00",
+   "end": "2026-12-11T20:00:00+01:00",
+   "location": "Amagerfælledvej 108, København",
+   "lat": 55.65672,
+   "lon": 12.591758,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Discover a new kind of hotel that offers a place to live, cowork and socialize in Ørestad: just a 1-minute walk from metro stop DR Byen. · Hosts: Zoku",
+   "why": "Discover a new kind of hotel that offers a place to live, cowork and socialize in Ørestad: just a 1-minute walk from metro stop DR Byen.",
+   "source": "Luma Copenhagen city discovery",
+   "url": "https://luma.com/5vfu99pu",
+   "ai": {
+    "setting": "mixed",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "medium",
+    "good_for": [
+     "live music",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Free rooftop Friday bar at Zoku with live music from Morten & Kent.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "77a6e1a3856ecb138b02",
    "title": "Pre Xmas Metal bar meetup @Bygul",
    "start": "2026-12-11T18:30:00+01:00",
@@ -631,37 +493,6 @@
     ],
     "expect": "Casual pre-Christmas meetup at a new metal bar with cocktails.",
     "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "bcabc38581e1d32222ab",
-   "title": "Organ Sound Art Festival 2026",
-   "start": "2026-12-11T20:00:00+01:00",
-   "end": "2026-12-12T02:00:00+01:00",
-   "location": "Koncertkirken",
-   "lat": 55.686909,
-   "lon": 12.557791,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 70,
-   "pick": false,
-   "category": "music",
-   "summary": "Organ Sound Art Festival 2026 at Koncertkirken in Copenhagen on Friday 11 December 2026, from 20:00. 3 going. Tickets, lineup and more club nights in Copenhag",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
-   "source": "Techno Airlines Copenhagen club nights",
-   "url": "https://www.technoairlines.com/event/organ-sound-art-festival-2026-koncertkirken-2026-12-11",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "live music",
-     "sound art",
-     "late night"
-    ],
-    "expect": "Organ-based sound art festival at Koncertkirken on Fri 11 Dec 2026 from 20:00; ticket price not listed.",
-    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -698,17 +529,17 @@
    "id": "2b65ab588bae777dbb8a",
    "title": "Speed portrait & cocktails",
    "start": "2026-12-11T21:00:00+01:00",
-   "end": null,
+   "end": "2026-12-11T23:00:00+01:00",
    "location": "Bien Contemporary, Vester Voldgade 8, 1552 København V, København V",
    "lat": 55.677861,
    "lon": 12.566673,
    "placedBy": "place",
    "cost": "50 DKK",
-   "score": 0,
-   "pick": false,
+   "score": 96,
+   "pick": true,
    "category": "community",
    "summary": "Meetup group: Meet Cute Dating Events. Are you tired of borring 'just talking dates'? This unique event is designed not just to express yourself visually but to create bonds with friends and/or people you will meet at our space in a creative environment. It is a unique chance to discover and capture",
-   "why": "Meetup group: Meet Cute Dating Events.",
+   "why": "Structured partner drawing creates easy conversation and directly matches prior Go feedback; the required dating-event price is supplied at 50 DKK.",
    "source": "Meetup search: meet new people",
    "url": "https://www.meetup.com/a280d412-15d9-40cd-939f-47c25ef5e71f/events/317529484/",
    "ai": {
@@ -723,74 +554,6 @@
     "expect": "Speed portrait sessions with cocktails at a contemporary art space, aimed at meeting other attendees.",
     "model": "claude-haiku-5-5"
    }
-  },
-  {
-   "id": "da30147cfa50e57dc3fc",
-   "title": "Kira Martini Quartet",
-   "start": "2026-12-11T21:00:00+01:00",
-   "end": "2026-12-12T01:00:00+01:00",
-   "location": "La Fontaine",
-   "lat": 55.677372,
-   "lon": 12.576151,
-   "placedBy": "place",
-   "cost": "150 DKK",
-   "score": 85,
-   "pick": false,
-   "category": "music",
-   "summary": "The Kira Martini Quartet brings live jazz to La Fontaine from 21:00 to 01:00.",
-   "why": "A named live jazz quartet at a local club is a concrete musical programme worth offering as an evening option.",
-   "source": "Scout Brain explorer",
-   "url": "https://hvaderpaa.dk/en/event/32986/",
-   "ai": {
-    "setting": "indoor",
-    "language": "unknown",
-    "price_dkk": null,
-    "crowd": "unknown",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live jazz by the Kira Martini Quartet at La Fontaine from 21:00 to 01:00. Cover charge not listed; verify before going.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "0a69a72c1e7977ba4b6e",
-   "title": "Daniel & Friends",
-   "start": "2026-12-11T21:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "120 DK",
-   "score": 79,
-   "pick": false,
-   "category": "music",
-   "summary": "En af Danmarks største stemmer, gæster Drop Inn d. 11 dec. Daniel & Friends, spiller groovy, lækker, dansevenlig soul og pop. Som altid, har Daniel nogle af landets bedste musikere med […] \\n",
-   "why": "A specific live soul-and-pop programme for 120 kr offers an accessible, lively Friday music outing.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/daniel-friends/",
-   "ai": null
-  },
-  {
-   "id": "1a74bba8ea4826fb65f3",
-   "title": "Iboga: Ticon / Emok / Zora / Umloud / Sofa Beats: Tim Andresen / Alexander Descroix",
-   "start": "2026-12-11T22:00:00+01:00",
-   "end": "2026-12-12T04:00:00+01:00",
-   "location": "Culture Box",
-   "lat": 55.686481,
-   "lon": 12.583977,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 70,
-   "pick": false,
-   "category": "music",
-   "summary": "Iboga: Ticon / Emok / Zora / Umloud / Sofa Beats: Tim Andresen / Alexander Descroix at Culture Box in Copenhagen on Friday 11 December 2026, from 22:00. Lineu",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Music) and the Jev pre-screen.",
-   "source": "Techno Airlines Copenhagen club nights",
-   "url": "https://www.technoairlines.com/event/iboga-ticon-emok-zora-umloud-sofa-beats-tim-andresen-alexa-culture-box-2026-12-11",
-   "ai": null
   },
   {
    "id": "a73d5158831dce123d66",
@@ -809,7 +572,19 @@
    "why": "",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/copenhagen-tours-by-the-guide-collective/events/317738114/",
-   "ai": null
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "outdoors",
+     "history",
+     "meet people"
+    ],
+    "expect": "Guided bike tour exploring Copenhagen's history and sights at a relaxed pace.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "364ee013b76f0dea7fbf",
@@ -843,6 +618,37 @@
    }
   },
   {
+   "id": "db2695e1f85f29e6f629",
+   "title": "Founders Running Club :: Copenhagen",
+   "start": "2026-12-12T10:30:00+01:00",
+   "end": null,
+   "location": "Gammel Strand Metro Station",
+   "lat": 55.61833,
+   "lon": 12.4246,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "professional",
+   "summary": "**Founders Running Club** (FRC) brings founders, investors, tech, creative people and startup enthusiasts together for weekly easy runs and networking. We like to be comfortable when we run and finish with coffee and conversations. Choose your pace or follow a pacer—pets, friends, family, are welcom",
+   "why": "**Founders Running Club** (FRC) brings founders, investors, tech, creative people and startup enthusiasts together for weekly easy runs and networking.",
+   "source": "Meetup Copenhagen software-development events",
+   "url": "https://www.meetup.com/founders-running-club-copenhagen/events/317535591/",
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "networking",
+     "outdoors",
+     "meet people"
+    ],
+    "expect": "Easy group run from Gammel Strand followed by coffee and startup networking.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "34f4a0cef3215e551ae8",
    "title": "Cafe philo",
    "start": "2026-12-12T10:30:00+01:00",
@@ -852,11 +658,11 @@
    "lon": 12.573301,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 54,
-   "pick": false,
+   "score": 95,
+   "pick": true,
    "category": "community",
    "summary": "Meetup group: Café philo Copenhagen. We are a group of usually 10-20 people which meets on Saturdays to discuss casual but meaningful topics voted for at the spot. So please feel free to bring your own topic. Everyone is welcome to talk, but if you prefer to join and just listen that is totally fine",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Philosophy and debate) and the Jev pre-screen.",
+   "why": "In-person philosophy discussion in Copenhagen, exactly matches user's repeated GO swipes and philosophy interest; small group, English, free/low-cost.",
    "source": "Meetup search: philosophy",
    "url": "https://www.meetup.com/meetup-group-giaccszt/events/317535590/",
    "ai": {
@@ -911,15 +717,27 @@
    "lat": 55.676602,
    "lon": 12.603394,
    "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
+   "cost": "10 DKK",
+   "score": 45,
    "pick": false,
    "category": "community",
-   "summary": "",
-   "why": "",
+   "summary": "Booked pitch at Holmen. Pitch is booked until 14.30 💰 **Cost:** 10 kr Mobilepay: 9539SH Revolut: [revolut.me/frederwnn](https://revolut.me/frederwnn) O",
+   "why": "Low-cost pick-up football could offer social and physical activity, but team sports are not a documented strong interest and the summary lacks details about group composition, skill level, and exact flow. Better as a briefing option than an",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317536752/",
-   "ai": null
+   "ai": {
+    "setting": "outdoor",
+    "language": "da",
+    "price_dkk": 10,
+    "crowd": "small",
+    "good_for": [
+     "football",
+     "meet people",
+     "outdoors"
+    ],
+    "expect": "Casual 8-vs-8 football on a booked outdoor pitch; bring your own gear.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "9262f51a6412475cd334",
@@ -981,6 +799,36 @@
     ],
     "expect": "Drop-in social night: walk in, get matched with a group, learn a quick game and play. Venue address not confirmed.",
     "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ada5f4c77476c34c9442",
+   "title": "East of Eden by John Steinbeck",
+   "start": "2026-12-12T16:00:00+01:00",
+   "end": "2026-12-12T17:00:00+01:00",
+   "location": "Fireplace Lounge",
+   "lat": 55.681665,
+   "lon": 12.577096,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "literature",
+   "summary": "",
+   "why": "",
+   "source": "Meetup Copenhagen city discovery",
+   "url": "https://www.meetup.com/copenhagen-classic-book-book-club/events/317028650/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people"
+    ],
+    "expect": "Classic book club meeting to discuss Steinbeck's East of Eden.",
+    "model": "deepseek-flash"
    }
   },
   {
@@ -1076,6 +924,36 @@
    }
   },
   {
+   "id": "c004387cb829f5412415",
+   "title": "Artillery @ Beta",
+   "start": "2026-12-12T20:00:00+01:00",
+   "end": null,
+   "location": "Beta",
+   "lat": 55.65807,
+   "lon": 12.609292,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 55,
+   "pick": false,
+   "category": "music",
+   "summary": "Artillery at Beta at 2026-12-12T20:00:00+0100",
+   "why": "A valid local concert option, but the bare artist listing does not establish a strong personal match.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43402563-artillery-at-beta?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Danish thrash metal band Artillery live at Beta on 12 December from 20:00.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "4622315a77458241ce94",
    "title": "XMAS FUNK Pasborg/Lauridsen/Jacoby/Damsgaard",
    "start": "2026-12-12T21:00:00+01:00",
@@ -1104,35 +982,6 @@
     ],
     "expect": "Christmas songs reworked into groovy funk and soul-jazz by a quartet.",
     "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "e260a65f3b0178de5af7",
-   "title": "Cory Wong @ VEGA",
-   "start": "2026-12-13T00:00:00+01:00",
-   "end": null,
-   "location": "VEGA",
-   "lat": 55.668056,
-   "lon": 12.544096,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 67,
-   "pick": false,
-   "category": "music",
-   "summary": "Cory Wong at VEGA at 2026-12-13",
-   "why": "A near-term VEGA concert merits surfacing under the music boost, but the listing lacks evidence of personal musical fit.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43215067-cory-wong-at-vega?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music"
-    ],
-    "expect": "Concert by guitarist Cory Wong at VEGA on 13 December; start time and ticket prices not listed.",
-    "model": "claude-haiku-5-5"
    }
   },
   {
@@ -1182,26 +1031,19 @@
    "why": "Hosts: Film Society Denmark",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/le89gifb",
-   "ai": null
-  },
-  {
-   "id": "c6e940703a4fb734e069",
-   "title": "Board game night in Copenhagen: come alone, meet people (free)",
-   "start": "2026-12-13T19:00:00+01:00",
-   "end": "2026-12-13T20:00:00+01:00",
-   "location": "Godthåbsvej 71, Frederiksberg",
-   "lat": 55.687614,
-   "lon": 12.527961,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 44,
-   "pick": false,
-   "category": "community",
-   "summary": "Hosts: Evgeny Karpov",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
-   "source": "Luma search: meet new people",
-   "url": "https://luma.com/kh9mwr66",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "small",
+    "good_for": [
+     "film",
+     "meet people",
+     "discussion"
+    ],
+    "expect": "Free film discussion club screening and talking about movies with fellow cinephiles.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "5fd16c0b6aabccb1c113",
@@ -1213,11 +1055,11 @@
    "lon": 12.527984,
    "placedBy": "place",
    "cost": "Free",
-   "score": 43,
-   "pick": false,
+   "score": 85,
+   "pick": true,
    "category": "community",
    "summary": "Free board game night every Sunday and Monday 19:00-22:00 at Vintønden, Frederiksberg, Copenhagen. For people who feel lonely or are new in Copenhagen and want to meet people: come alone, and the staff seat you at a table with others and help you start a game. Board games are free to borrow. English",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "why": "Free board game night designed for meeting new people, staff seat you with others, conversation-friendly, fits user's social reconnection goal.",
    "source": "Vintønden",
    "url": "https://vintonden.dk/board-game-night-copenhagen/",
    "ai": {
@@ -1332,14 +1174,57 @@
    "lon": 12.583109,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 51,
-   "pick": false,
+   "score": 80,
+   "pick": true,
    "category": "community",
    "summary": "🌟 Speak. Connect. Grow. Looking for a friendly, international group where you can practise public speaking, meet interesting people, and have a good time?",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (public-speaking) and the Jev pre-screen.",
+   "why": "In-person Toastmasters on Islands Brygge, Copenhagen; user has strong public-speaking interest and prior GO swipes on Copenhagen Toastmasters.",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/317568166/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "networking"
+    ],
+    "expect": "Friendly international Toastmasters evening practising public speaking on Amager.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "0329c02e6d660bde3c2b",
+   "title": "Shut Up & Write!® in Amager",
+   "start": "2026-12-15T11:30:00+01:00",
+   "end": "2026-12-15T12:30:00+01:00",
+   "location": "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen",
+   "lat": 55.665984,
+   "lon": 12.621475,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 65,
+   "pick": false,
+   "category": "poetry",
+   "summary": "Meetup group: Shut Up & Write!® Copenhagen. **Co-working for writers in Amager!** Join us for an hour of focused writing time. All writers and all experience levels are welcome and don’t worry, no one will see what you've written. This session is about getting your writing done and meeting other wri",
+   "why": "In-person co-writing session for writers fits literature interest and personal productivity goals; could support finishing bounded technical proof through dedicated writing time.",
+   "source": "Meetup search: poetry",
+   "url": "https://www.meetup.com/shutupandwritecopenhagen/events/317578102/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "co-working"
+    ],
+    "expect": "Quiet one-hour focused writing session followed by socializing with other writers.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "9495a272de816f1f1631",
@@ -1432,36 +1317,6 @@
    }
   },
   {
-   "id": "e08a91d177f97db9d0ee",
-   "title": "Scala Meetup @ Prosa",
-   "start": "2026-12-15T17:30:00+01:00",
-   "end": "2026-12-15T20:00:00+01:00",
-   "location": "Prosa (ADA lokale)",
-   "lat": 55.679031,
-   "lon": 12.562845,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "tech",
-   "summary": "**Save the Date: 15 December 2026 @ Prosa!** Join us for an afternoon of connecting with Scala aficionados in Copenhagen! We're excited to bring together local Scala enthusiasts, from seasoned developers to those thinking of starting and exploring the language. This time will be a shared event with ",
-   "why": "**Save the Date: 15 December 2026 @ Prosa!** Join us for an afternoon of connecting with Scala aficionados in Copenhagen!",
-   "source": "Meetup Copenhagen Tech",
-   "url": "https://www.meetup.com/the-copenhagen-scala-users-group/events/317535353/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "networking"
-    ],
-    "expect": "Afternoon meetup for Scala developers to connect and share knowledge.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
    "id": "532d7058b4efbc9ef5f8",
    "title": "Want to Speak and Lead? Join us as a guest! 🤩",
    "start": "2026-12-15T18:00:00+01:00",
@@ -1471,14 +1326,57 @@
    "lon": 12.491309,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 70,
-   "pick": false,
+   "score": 85,
+   "pick": true,
    "category": "poetry",
    "summary": "Meetup group: Toastmasters (Public Speaking). **This is the last meeting of 2026. First meeting in 2027 is on January 5.** Want to improve your public speaking but don't know where to start? Fear is often what holds people back and that's exactly why we exist. We're a group working to conquer that f",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Poetry and spoken word) and the Jev pre-screen.",
+   "why": "Free guest attendance at Toastmasters public speaking meetup in Vanløse strongly matches communication practice priority and prior explicit GO on Toastmasters events.",
    "source": "Meetup search: spoken word",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/316909427/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "networking"
+    ],
+    "expect": "Toastmasters public speaking meetup with practice speeches and friendly feedback.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "262cdceff956d590a072",
+   "title": "Coffee Talk",
+   "start": "2026-12-15T19:30:00+01:00",
+   "end": null,
+   "location": "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg",
+   "lat": 55.683541,
+   "lon": 12.53684,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "literature",
+   "summary": "Meetup group: Coffee Talk. Fulfillment. Joy. – Do you know what it is? Do you feel it now? Many of us are living lives that have “just sort of happened”. We had a dream, a vision (maybe we still do) for what we wanted our lives to look like. Somewhere along the way, life took over and something else",
+   "why": "Meetup group: Coffee Talk.",
+   "source": "Meetup search: author talk",
+   "url": "https://www.meetup.com/grow-deep-meetup/events/317581507/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "discussion",
+     "food"
+    ],
+    "expect": "Small café meetup discussing fulfillment and joy over coffee and cake.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "ced896216d1c821c6839",
@@ -1542,6 +1440,37 @@
    }
   },
   {
+   "id": "945842dfd3b46722356b",
+   "title": "Practical Philosophy Meetup - Copenhagen 🇩🇰",
+   "start": "2026-12-16T19:00:00+01:00",
+   "end": "2026-12-16T21:00:00+01:00",
+   "location": "Paludan Bogcafe",
+   "lat": 55.680331,
+   "lon": 12.573301,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "community",
+   "summary": "",
+   "why": "",
+   "source": "Meetup Copenhagen city discovery",
+   "url": "https://www.meetup.com/practical-philosophy-club-copenhagen-denmark/events/317596802/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "discussion"
+    ],
+    "expect": "Informal philosophy discussion group meeting at a classic Copenhagen book café.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
    "id": "35c07c3d5d27c6db146a",
    "title": "Copenhagen Coworking Club - Christmas Market edition",
    "start": "2026-12-17T10:00:00+01:00",
@@ -1553,10 +1482,10 @@
    "cost": "Free",
    "score": 0,
    "pick": false,
-   "category": "literature",
+   "category": "professional",
    "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
    "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
-   "source": "Luma search: book club",
+   "source": "Luma Copenhagen tech discovery",
    "url": "https://luma.com/x1b629tb",
    "ai": {
     "setting": "unknown",
@@ -1671,33 +1600,25 @@
    "lon": 12.575802,
    "placedBy": "place",
    "cost": "27500 DKK",
-   "score": 52,
+   "score": 0,
    "pick": false,
    "category": "literature",
    "summary": "Hosts: Tiramisù Social Club",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Literature and books) and the Jev pre-screen.",
+   "why": "Hosts: Tiramisù Social Club",
    "source": "Luma search: book club",
    "url": "https://luma.com/quiyycf6",
-   "ai": null
-  },
-  {
-   "id": "7484cbee709b7ccf07db",
-   "title": "Let’s Play Games and Practice Danish – in Nørrebro",
-   "start": "2026-12-17T18:00:00+01:00",
-   "end": "2026-12-17T21:00:00+01:00",
-   "location": "Bastard Café Nørrebro",
-   "lat": 55.702561,
-   "lon": 12.540157,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 42,
-   "pick": false,
-   "category": "community",
-   "summary": "(English below) - Øv dit dansk- Spil sjove spil- Mød nye mennesker Hver gang til \\'Let\\'s Play\\' spiller vi spil, som vores Game Gurus har valgt og underviser i på engelsk. Men til denne månedligt begivenhed taler vi dansk mens vi lærer at spille nogle nemme spil. Vi hjælper dig selvfølgelig på enge",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
-   "source": "Bastard Café Events Calendar",
-   "url": "https://bastardcafe.dk/event/lets-play-games-and-practice-danish-in-norrebro-6/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 27500,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people"
+    ],
+    "expect": "Book club gathering hosted by Tiramisù Social Club; high listed price, verify details.",
+    "model": "deepseek-flash"
+   }
   },
   {
    "id": "d5a8381119689f2e4a8e",
@@ -1860,11 +1781,11 @@
    "lon": 12.571633,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 40,
+   "score": 60,
    "pick": false,
    "category": "community",
    "summary": "Meetup group: Rainbow 🌈 CPH Group. Rainbow Group Copenhagen goes dancing 🌈🪩💃Let’s get out and go out together to enjoy some dancing at Never Mind 💫 Before we are going to meet at Oscars Bar&Cafe to have time to get to know each other and - if you want - to enjoy some drinks. 🍷🍻🍶 ℹ️‼️Some important i",
-   "why": "Not AI-judged: the AI judge was unavailable (error), so this is ranked by your interest model (Social formats) and the Jev pre-screen.",
+   "why": "Social dancing night organized by Rainbow CPH. In-person and conversation-friendly, but the audience is specifically LGBTQ+ and it may not align with user's identity or social preferences.",
    "source": "Meetup search: social",
    "url": "https://www.meetup.com/rainbow-cph-group/events/316921043/",
    "ai": {
@@ -1972,34 +1893,63 @@
    }
   },
   {
-   "id": "c8df1314efb4cf7381ba",
-   "title": "Seriously Quizzical Bastards – IN NØRREBRO",
-   "start": "2026-12-20T19:00:00+01:00",
-   "end": "2026-12-20T22:00:00+01:00",
-   "location": "Bastard Café Nørrebro",
-   "lat": 55.702561,
-   "lon": 12.540157,
-   "placedBy": "place",
+   "id": "1e3ce4571309fca649e0",
+   "title": "The Nightmare Before Christmas (1993)",
+   "start": "2026-12-23T20:00:00+01:00",
+   "end": "2026-12-23T22:00:00+01:00",
+   "location": "Gloria Biograf",
+   "lat": 55.676062,
+   "lon": 12.57077,
+   "placedBy": "ai-address",
    "cost": "Unknown / verify",
-   "score": 85,
+   "score": 0,
    "pick": false,
-   "category": "community",
-   "summary": "Seriously Quizzical Bastards is a general quiz about stuff and boardgames and stuff, held in Bastard Café. Expect hard questions. Joining is free and you can win vouchers for the bar💰. No need to sign up, just be there shortly before 19.00 If you can\\'t find us ask in the bar where the quiz will […]",
-   "why": "A free, structured neighbourhood quiz offers an accessible shared activity and a concrete reason to spend an evening among people.",
-   "source": "Bastard Café",
-   "url": "https://bastardcafe.dk/event/seriously-quizzical-bastards-in-norrebro/",
+   "category": "film",
+   "summary": "Copenhagen Cinema Club For any who stay in Copenhagen over Xmas and would like to start the season with a classic on the big screen, feel free to join yours truly for The Nightmare in Gloria Biograf. And maybe a glass of glogg before/after. You jnow the drill, you buy your ticket yourself, you come ",
+   "why": "Copenhagen Cinema Club For any who stay in Copenhagen over Xmas and would like to start the season with a classic on the big screen, feel free to join yours tru",
+   "source": "Copenhagen Cinema Club (Meetup)",
+   "url": "https://www.meetup.com/copenhagencinemaclub/events/317737923/",
    "ai": {
     "setting": "indoor",
     "language": "en",
-    "price_dkk": 0,
-    "crowd": "unknown",
+    "price_dkk": null,
+    "crowd": "small",
     "good_for": [
-     "games",
-     "meet people",
+     "film",
+     "meet people"
+    ],
+    "expect": "Cinema club screening of The Nightmare Before Christmas; buy your own ticket.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "cd641b7ac960fba57241",
+   "title": "Oplev Magtens Korridorer i VEGA. Køb billetter her",
+   "start": "2026-12-30T18:00:00+01:00",
+   "end": null,
+   "location": "Store VEGA, Copenhagen",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Den 30. december spiller samfundsrevserne i Magtens Korridorer deres 30. koncert i VEGA i året, hvor vi fejrer 30-års fødselsdag som spillested. Køb billetter via vega.dk og Ticketmaster.",
+   "why": "Den 30.",
+   "source": "Scout Brain explorer",
+   "url": "https://vega.dk/event/magtens-korridorer-2026-12-30",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music",
      "late night"
     ],
-    "expect": "General quiz with hard questions and board game topics; arrive before 19:00, no sign-up. Prizes are bar vouchers.",
-    "model": "claude-haiku-5-5"
+    "expect": "Magtens Korridorer plays a full concert at Store VEGA; buy tickets via vega.dk.",
+    "model": "deepseek-flash"
    }
   }
  ]

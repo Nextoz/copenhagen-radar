@@ -47,6 +47,38 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "0329c02e6d660bde3c2b": {
+   "address": "Strandlodsvej 11e, 2300 København S",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Quiet one-hour focused writing session followed by socializing with other writers.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "co-working"
+   ],
+   "id": "0329c02e6d660bde3c2b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "035cea2086fb605cc874": {
+   "address": "Amagerfælledvej 108, 2300 København S",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "medium",
+   "expect": "Free rooftop Friday bar at Zoku with live music from Morten & Kent.",
+   "good_for": [
+    "live music",
+    "meet people",
+    "late night"
+   ],
+   "id": "035cea2086fb605cc874",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "mixed"
+  },
   "0423244a02e92058193b": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -455,6 +487,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "1e3ce4571309fca649e0": {
+   "address": "Rådhuspladsen 59, 1550 København V",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Cinema club screening of The Nightmare Before Christmas; buy your own ticket.",
+   "good_for": [
+    "film",
+    "meet people"
+   ],
+   "id": "1e3ce4571309fca649e0",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "23469188d38c33c18f99": {
    "address": "Kultorvet 9, 1175 København K",
    "at": "2026-12-03T18:49:58+00:00",
@@ -499,6 +546,22 @@
    "id": "25bd8232675fb2c2f198",
    "language": "da",
    "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "262cdceff956d590a072": {
+   "address": "Falkoner Allé 54, 2000 Frederiksberg",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Small café meetup discussing fulfillment and joy over coffee and cake.",
+   "good_for": [
+    "meet people",
+    "discussion",
+    "food"
+   ],
+   "id": "262cdceff956d590a072",
+   "language": "en",
+   "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -1176,6 +1239,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "532d7058b4efbc9ef5f8": {
+   "address": "Jernbane Allé 38, 2720 Vanløse",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters public speaking meetup with practice speeches and friendly feedback.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "532d7058b4efbc9ef5f8",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "54ba97e50db5e5d564da": {
    "address": "Jernbane Allé 38, 2720 Vanløse",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1781,6 +1860,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "8384591d68e93ccd9b72": {
+   "address": "",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Friendly international Toastmasters evening practising public speaking on Amager.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "8384591d68e93ccd9b72",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "839eb74c1b175be5f744": {
    "address": "Øster Farimagsgade 5, 1353 København K",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1810,6 +1905,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "outdoor"
+  },
+  "85b889c560bfb3feda34": {
+   "address": "Absalonsgade 5, 1658 København V",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Free film discussion club screening and talking about movies with fellow cinephiles.",
+   "good_for": [
+    "film",
+    "meet people",
+    "discussion"
+   ],
+   "id": "85b889c560bfb3feda34",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
   },
   "88b68b49eb1a69b04e72": {
    "address": "Vester Voldgade 8, 1552 København V",
@@ -1995,6 +2106,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "unknown"
+  },
+  "945842dfd3b46722356b": {
+   "address": "Fiolstræde 10, 1171 København K",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Informal philosophy discussion group meeting at a classic Copenhagen book café.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "discussion"
+   ],
+   "id": "945842dfd3b46722356b",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
   },
   "9495a272de816f1f1631": {
    "address": "Øster Farimagsgade 5, 1353 København K",
@@ -2282,6 +2409,22 @@
    "price_dkk": null,
    "setting": "mixed"
   },
+  "a73d5158831dce123d66": {
+   "address": "Gammel Strand 44, 1200 København K",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Guided bike tour exploring Copenhagen's history and sights at a relaxed pace.",
+   "good_for": [
+    "outdoors",
+    "history",
+    "meet people"
+   ],
+   "id": "a73d5158831dce123d66",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
   "a77c2cbcbb123891970e": {
    "address": "Frederiksborggade 29, 1360 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -2359,6 +2502,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "aa5cf843342b7fb492b5": {
+   "address": "Landemærket 7, 1119 København K",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Book club gathering hosted by Tiramisù Social Club; high listed price, verify details.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "aa5cf843342b7fb492b5",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 27500,
    "setting": "indoor"
   },
   "ac96bb07ca24b7929d3b": {
@@ -2798,6 +2956,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "c64498ff902faa6f5c7f": {
+   "address": "",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "medium",
+   "expect": "Free makerspace fixathon at LTH's X-Lab in Skåne; hands-on building and collaboration.",
+   "good_for": [
+    "learning",
+    "networking",
+    "tech"
+   ],
+   "id": "c64498ff902faa6f5c7f",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "c7f886d6e47adefc84ea": {
    "address": "Topstykket 20, 2450 København SV",
    "at": "2026-11-30T12:37:50+00:00",
@@ -2904,6 +3078,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 60,
+   "setting": "indoor"
+  },
+  "cd641b7ac960fba57241": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "large",
+   "expect": "Magtens Korridorer plays a full concert at Store VEGA; buy tickets via vega.dk.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "cd641b7ac960fba57241",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "cda114b39cf89b66e821": {
@@ -3107,6 +3296,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "db2695e1f85f29e6f629": {
+   "address": "Gammel Strand, 1200 København K",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "medium",
+   "expect": "Easy group run from Gammel Strand followed by coffee and startup networking.",
+   "good_for": [
+    "networking",
+    "outdoors",
+    "meet people"
+   ],
+   "id": "db2695e1f85f29e6f629",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
   "dd63b7dd59382b03fe9a": {
    "address": "Leifsgade 9, 2300 København S",
    "at": "2026-11-28T19:15:38+00:00",
@@ -3167,6 +3372,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "e226a57fd09b144541b9": {
+   "address": "",
+   "at": "2026-12-09T20:21:50+00:00",
+   "crowd": "small",
+   "expect": "Casual 8-vs-8 football on a booked outdoor pitch; bring your own gear.",
+   "good_for": [
+    "football",
+    "meet people",
+    "outdoors"
+   ],
+   "id": "e226a57fd09b144541b9",
+   "language": "da",
+   "model": "deepseek-flash",
+   "price_dkk": 10,
+   "setting": "outdoor"
   },
   "e23aadad10d61fe95498": {
    "address": "Frederiksholms Kanal 1, 1220 København K",

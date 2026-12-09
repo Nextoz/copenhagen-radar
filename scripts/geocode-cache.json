@@ -252,6 +252,13 @@
    "lon": 12.568858,
    "query": "Blegdamsvej 60B, København"
   },
+  "Bodega Danza": {
+   "kind": "amenity",
+   "label": "Bodega Danza, Flæsketorvet, Den Gule By, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1712, Danmark",
+   "lat": 55.668653,
+   "lon": 12.55948,
+   "query": "Bodega Danza"
+  },
   "Bredgade 38, København": {
    "kind": "place",
    "label": "38, Bredgade, Frederiksstaden, Indre By, København, Københavns Kommune, Region Hovedstaden, 1260, Danmark",
@@ -545,6 +552,13 @@
    "lat": 55.67766,
    "lon": 12.578052,
    "query": "Gammel Strand 44"
+  },
+  "Gammel Strand, 1200 København K": {
+   "kind": "amenity",
+   "label": "Circle K, Gammel Køge Landevej, Brøndby Strand, Brøndby Kommune, København, Region Hovedstaden, 2660, Danmark",
+   "lat": 55.61833,
+   "lon": 12.4246,
+   "query": "Gammel Strand, 1200 København K"
   },
   "Gloria Biograf": {
    "kind": "amenity",
@@ -1141,6 +1155,13 @@
    "lon": 12.559252,
    "query": "Rust"
   },
+  "Rådhuspladsen 59, 1550 København V": {
+   "kind": "place",
+   "label": "59, Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
+   "lat": 55.676062,
+   "lon": 12.57077,
+   "query": "Rådhuspladsen 59, 1550 København V"
+  },
   "Rådhusstræde 13, 1466 København K": {
    "kind": "place",
    "label": "13, Rådhusstræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1466, Danmark",
@@ -1516,7 +1537,7 @@
   "Session details sent by email after booking on the Conscious Connections Club official website.": "2026-12-09T14:06:15+00:00",
   "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
   "Store VEGA": "2026-11-28T19:13:51+00:00",
-  "Store VEGA, Copenhagen": "2026-12-02T14:39:56+00:00",
+  "Store VEGA, Copenhagen": "2026-12-09T20:21:55+00:00",
   "Studieförbundet Vuxenskolan (Near Gustav Adolf Torg)": "2026-12-01T08:43:35+00:00",
   "Søren Kierkegaards Plads 1, 1221 København K": "2026-11-28T19:17:26+00:00",
   "Tivoli Concert Hall": "2026-12-01T11:59:38+00:00",
