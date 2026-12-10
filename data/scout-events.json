@@ -1,42 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-09T23:46:55+00:00",
- "count": 61,
+ "exported": "2026-12-10T07:13:17+00:00",
+ "count": 60,
  "unplaced": 14,
- "placedByAiAddress": 10,
+ "placedByAiAddress": 9,
  "online_or_no_place": 27,
  "events": [
-  {
-   "id": "ecaacb1d95bdd43a21b8",
-   "title": "Digital Copenhagen 2026",
-   "start": "2026-12-10T00:00:00+01:00",
-   "end": null,
-   "location": "Tivoli Hotel & Congress Center",
-   "lat": 55.665886,
-   "lon": 12.565971,
-   "placedBy": "ai-address",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "professional",
-   "summary": "Heldagskonference for marketingbeslutningstagere om digital markedsføring, teknologi og strategi.",
-   "why": "Heldagskonference for marketingbeslutningstagere om digital markedsføring, teknologi og strategi.",
-   "source": "Scout Brain explorer",
-   "url": "https://www.startupjobs.dk/events/541-digital-copenhagen-2026",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "learning",
-     "networking"
-    ],
-    "expect": "Full-day conference on digital marketing, technology and strategy for decision-makers.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "05978f7d9da19a7da641",
    "title": "Lyd og poesi: JUL",
