@@ -1,43 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-10T07:13:17+00:00",
- "count": 60,
+ "exported": "2026-12-10T12:34:43+00:00",
+ "count": 59,
  "unplaced": 14,
  "placedByAiAddress": 9,
- "online_or_no_place": 27,
+ "online_or_no_place": 25,
  "events": [
-  {
-   "id": "05978f7d9da19a7da641",
-   "title": "Lyd og poesi: JUL",
-   "start": "2026-12-10T11:00:00+01:00",
-   "end": "2026-12-10T12:00:00+01:00",
-   "location": "Sydhavnens Bibliotek",
-   "lat": 55.646754,
-   "lon": 12.530036,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "poetry",
-   "summary": "To bibliotekarer læser juledigte og spiller musik, der følger ordene med sfæriske lydlandskaber.",
-   "why": "To bibliotekarer læser juledigte og spiller musik, der følger ordene med sfæriske lydlandskaber.",
-   "source": "Scout Brain explorer",
-   "url": "https://hvaderpaa.dk/da/event/36966/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "poetry",
-     "music",
-     "christmas"
-    ],
-    "expect": "Free Christmas poetry reading with atmospheric live soundscapes.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "4c558ae5907807e2e5c0",
    "title": "Rust Hack Night #13: Advent of Code, sponsored by PROSA",
