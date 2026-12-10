@@ -1,72 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-10T21:39:37+00:00",
- "count": 58,
+ "exported": "2026-12-10T22:09:32+00:00",
+ "count": 56,
  "unplaced": 12,
  "placedByAiAddress": 9,
  "online_or_no_place": 16,
  "events": [
-  {
-   "id": "2d90463c4fadb63cfd6c",
-   "title": "Cosmos Club",
-   "start": "2026-12-10T20:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "100 DK",
-   "score": 0,
-   "pick": false,
-   "category": "music",
-   "summary": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves. Med afsæt i jazzens drive, den klassiske musiks poesi og natklubbens energi udforsker duoen et intimt sammenspil mellem synthesizere og trommer. […] \\n",
-   "why": "da Cosmos Club maler atmosfæriske klangflader over pulserende grooves.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/cosmos-club/",
-   "ai": {
-    "setting": "indoor",
-    "language": "da",
-    "price_dkk": 100,
-    "crowd": "small",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Intimate duo blending synths and drums over jazzy, atmospheric grooves.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "1c419606eefdfbd618ec",
-   "title": "Terra @ Rust",
-   "start": "2026-12-10T20:00:00+01:00",
-   "end": null,
-   "location": "Rust",
-   "lat": 55.691225,
-   "lon": 12.559252,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 54,
-   "pick": false,
-   "category": "music",
-   "summary": "Terra at Rust at 2026-12-10T20:00:00+0100",
-   "why": "An upcoming Copenhagen gig could suit the music interest, but artist-name-only evidence does not establish why this evening is worth reserving.",
-   "source": "Songkick Copenhagen concerts (next 8 days)",
-   "url": "https://www.songkick.com/concerts/43408999-terra-at-rust?utm_medium=organic&utm_source=microformat",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "large",
-    "good_for": [
-     "live music",
-     "late night"
-    ],
-    "expect": "Live concert by Terra at Rust nightclub.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "ee7cddc72c190f42a7f5",
    "title": "SØREN MICHELSEN & TOUREN",
