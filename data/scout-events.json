@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-10T12:34:43+00:00",
- "count": 59,
- "unplaced": 14,
+ "exported": "2026-12-10T17:19:22+00:00",
+ "count": 60,
+ "unplaced": 13,
  "placedByAiAddress": 9,
- "online_or_no_place": 25,
+ "online_or_no_place": 21,
  "events": [
   {
    "id": "4c558ae5907807e2e5c0",
@@ -1794,6 +1794,37 @@
      "late night"
     ],
     "expect": "Magtens Korridorer plays a full concert at Store VEGA; buy tickets via vega.dk.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "a4294bec8dea83aa48b8",
+   "title": "NEW YEAR'S EVE PARTY 2027",
+   "start": "2026-12-31T18:00:00+01:00",
+   "end": "2027-01-01T05:00:00+01:00",
+   "location": "Vandkunsten 5, Vandkunsten 5, 1467 København, Denmark, København",
+   "lat": 55.675946,
+   "lon": 12.574262,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 78,
+   "pick": false,
+   "category": "community",
+   "summary": "Meetup group: Themed Parties & Events! 🎉. Looking for the perfect place to celebrate New Year's Eve in Copenhagen? We've got you covered! Join us at Copenhagen Downtown Hostel for a night of bubbles, drinks, good people and celebrations. We'll kick things off with a glass of prosecco, gather to watc",
+   "why": "In-person New Year's Eve party in central Copenhagen, conversation-friendly, aligns with Evgeny's explicit request for more non-professional social events and being among people. Open availability and likely good for meeting new people, tho",
+   "source": "Meetup search: meet new people",
+   "url": "https://www.meetup.com/copenhagen-downtown-hostel-events/events/317734187/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "meet people",
+     "late night",
+     "food"
+    ],
+    "expect": "New Year's Eve party at a hostel with prosecco, drinks and a social crowd.",
     "model": "deepseek-flash"
    }
   }

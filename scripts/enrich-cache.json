@@ -2396,6 +2396,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "a4294bec8dea83aa48b8": {
+   "address": "Vandkunsten 5, 1467 København K",
+   "at": "2026-12-10T17:19:31+00:00",
+   "crowd": "medium",
+   "expect": "New Year's Eve party at a hostel with prosecco, drinks and a social crowd.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "food"
+   ],
+   "id": "a4294bec8dea83aa48b8",
+   "language": "en",
+   "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "a55e9ef1f31679d0d79c": {
    "address": "Fælledvej 12, 2200 København N",
    "at": "2026-11-28T19:15:25+00:00",
