@@ -1,8 +1,8 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-10T18:07:23+00:00",
- "count": 60,
+ "exported": "2026-12-10T18:33:22+00:00",
+ "count": 59,
  "unplaced": 13,
  "placedByAiAddress": 9,
  "online_or_no_place": 20,
@@ -35,37 +35,6 @@
      "networking"
     ],
     "expect": "Rust hack night themed around Advent of Code, with sponsored food.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "11a79cdf0f22bf78e434",
-   "title": "DEAR WORLD RUNS: Social Run - run the city. meet the world.",
-   "start": "2026-12-10T17:45:00+01:00",
-   "end": "2026-12-10T19:15:00+01:00",
-   "location": "25hours Hotel",
-   "lat": 55.679315,
-   "lon": 12.59966,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 88,
-   "pick": true,
-   "category": "community",
-   "summary": "**RUN THE CITY. MEET THE WORLD.** With up to 40 people we run beautiful routes through Copenhagen on our social runs - and you're invited to be part of the",
-   "why": "A dated Copenhagen social run combines meeting people with city exploration and an already supported outdoor interest.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/meetup-group-qvpaekte/events/317515247/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "running",
-     "meet people",
-     "outdoors"
-    ],
-    "expect": "Social city run starting at 25hours Hotel to meet new people.",
     "model": "deepseek-flash"
    }
   },
