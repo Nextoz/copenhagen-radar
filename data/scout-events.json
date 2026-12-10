@@ -1,74 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-10T00:25:59+01:00",
- "exported": "2026-12-10T19:26:20+00:00",
- "count": 59,
- "unplaced": 13,
+ "exported": "2026-12-10T21:39:37+00:00",
+ "count": 58,
+ "unplaced": 12,
  "placedByAiAddress": 9,
- "online_or_no_place": 17,
+ "online_or_no_place": 16,
  "events": [
-  {
-   "id": "4c558ae5907807e2e5c0",
-   "title": "Rust Hack Night #13: Advent of Code, sponsored by PROSA",
-   "start": "2026-12-10T17:00:00+01:00",
-   "end": "2026-12-10T21:00:00+01:00",
-   "location": "Prosa",
-   "lat": 55.679031,
-   "lon": 12.562845,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 86,
-   "pick": false,
-   "category": "professional",
-   "summary": "We are excited to welcome you to Rust Hack Night #13, hosted at PROSA. This Hack Night has food sponsored by our host! (you do not need to be a member) As it is once again the holiday season, the theme for this Hack Night is: **Advent of Code** [Advent of Code](https://adventofcode.com/) is a set of",
-   "why": "Collaborative coding at PROSA offers concrete practitioner interaction without requiring commitment to a new project.",
-   "source": "Meetup Copenhagen technology events",
-   "url": "https://www.meetup.com/copenhagen-rust-community/events/317468202/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "food",
-     "networking"
-    ],
-    "expect": "Rust hack night themed around Advent of Code, with sponsored food.",
-    "model": "deepseek-flash"
-   }
-  },
-  {
-   "id": "9658c43457334c6fd319",
-   "title": "Pydata Copenhagen: Christmas Social Edition",
-   "start": "2026-12-10T18:00:00+01:00",
-   "end": "2026-12-10T22:00:00+01:00",
-   "location": "BRUS",
-   "lat": 55.691866,
-   "lon": 12.555782,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 84,
-   "pick": false,
-   "category": "community",
-   "summary": "It's that time of year again - you just want to cozy up with a nice beverage and hang out with like-minded Pythonistas. Well, look no further! Come join us",
-   "why": "This edition explicitly centers relaxed holiday socializing at BRUS, making it a social option despite the technical community hosting it.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/pydata-copenhagen/events/317570654/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "networking",
-     "meet people",
-     "learning"
-    ],
-    "expect": "Relaxed Christmas social for Python developers over drinks at BRUS.",
-    "model": "deepseek-flash"
-   }
-  },
   {
    "id": "2d90463c4fadb63cfd6c",
    "title": "Cosmos Club",
@@ -1794,6 +1732,37 @@
      "food"
     ],
     "expect": "New Year's Eve party at a hostel with prosecco, drinks and a social crowd.",
+    "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "522c3c227dee9f748fbc",
+   "title": "New Year's Eve at Vintønden, Frederiksberg: open 21:00-05:00",
+   "start": "2026-12-31T21:00:00+01:00",
+   "end": "2027-01-01T05:00:00+01:00",
+   "location": "Godthåbsvej 71, Frederiksberg",
+   "lat": 55.687614,
+   "lon": 12.527961,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 60,
+   "pick": false,
+   "category": "community",
+   "summary": "Hosts: Evgeny Karpov",
+   "why": "New Year's Eve bar opening in Frederiksberg, free, possibly social, but no distinct programme or conversation-focused format. Briefing-only.",
+   "source": "Luma search: meet new people",
+   "url": "https://luma.com/wjzbu2pi",
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": 0,
+    "crowd": "medium",
+    "good_for": [
+     "meet people",
+     "late night",
+     "food"
+    ],
+    "expect": "New Year's Eve gathering at a Frederiksberg bar, open late for meeting new people.",
     "model": "deepseek-flash"
    }
   }

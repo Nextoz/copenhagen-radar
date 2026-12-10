@@ -1239,6 +1239,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "522c3c227dee9f748fbc": {
+   "address": "Godthåbsvej 71, 2000 Frederiksberg",
+   "at": "2026-12-10T21:39:46+00:00",
+   "crowd": "medium",
+   "expect": "New Year's Eve gathering at a Frederiksberg bar, open late for meeting new people.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "food"
+   ],
+   "id": "522c3c227dee9f748fbc",
+   "language": "unknown",
+   "model": "deepseek-flash",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "532d7058b4efbc9ef5f8": {
    "address": "Jernbane Allé 38, 2720 Vanløse",
    "at": "2026-12-09T20:21:50+00:00",
