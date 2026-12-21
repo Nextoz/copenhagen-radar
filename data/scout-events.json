@@ -1,31 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-21T15:51:54+01:00",
- "exported": "2026-12-21T15:06:22+00:00",
- "count": 37,
- "unplaced": 16,
+ "exported": "2026-12-21T20:10:04+00:00",
+ "count": 38,
+ "unplaced": 15,
  "placedByAiAddress": 1,
- "online_or_no_place": 10,
+ "online_or_no_place": 8,
  "events": [
-  {
-   "id": "425d266cfa0a873157c5",
-   "title": "Monday Matchup – in NØRREBRO",
-   "start": "2026-12-21T16:00:00+01:00",
-   "end": "2026-12-21T20:00:00+01:00",
-   "location": "Bastard Café Nørrebro",
-   "lat": 55.702561,
-   "lon": 12.540157,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 95,
-   "pick": true,
-   "category": "community",
-   "summary": "Looking for people to play with? We’ve got you. Come alone or bring a friend and our Game Gurus will match you with other players and introduce a game. If you arrive as a big group, expect to be split up, it’s part of the fun. Free event. Suitable for everyone. 📍 Bastard Cafe Nørrebro, […] \\n",
-   "why": "Free facilitated matching into board-game groups makes attending alone easy and supports relaxed conversation.",
-   "source": "Bastard Café Events Calendar",
-   "url": "https://bastardcafe.dk/event/monday-matchup-in-huset-2-2/2026-12-21/",
-   "ai": null
-  },
   {
    "id": "5fd16c0b6aabccb1c113",
    "title": "Board game night at Vintønden every Sunday and Monday",
@@ -753,6 +734,55 @@
    "source": "Scout Brain explorer",
    "url": "https://www.lafontaine.dk/en/koncerter/jamsession-jan-harbeck-ida-hvid-janus-templeton/",
    "ai": null
+  },
+  {
+   "id": "20e38dad38c5a0bd4460",
+   "title": "Amager Toastmasters | Your community to learn, speak, and grow together",
+   "start": "2027-01-11T18:00:00+01:00",
+   "end": "2027-01-11T20:00:00+01:00",
+   "location": "Skolen på Islands Brygge, udskolingen",
+   "lat": 55.662032,
+   "lon": 12.583109,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 94,
+   "pick": true,
+   "category": "community",
+   "summary": "Toastmasters (Public Speaking) 🌟 Speak. Connect. Grow. Looking for a friendly, international group where you can practise public speaking, meet interesting people, and have a good time? At Amager Toastmasters, you can: 🤝 Meet People from Around the World Connect with an international group of people",
+   "why": "A supportive international speaking group combines structured participation with social connection and closely matches prior Go decisions.",
+   "source": "Toastmasters Copenhagen clubs (Meetup)",
+   "url": "https://www.meetup.com/dk_se-toastmasters/events/317826806/",
+   "ai": null
+  },
+  {
+   "id": "500feafb481f28abdf36",
+   "title": "Speed Dating in Copenhagen 23-35 years",
+   "start": "2027-01-11T19:00:00+01:00",
+   "end": "2027-01-11T21:30:00+01:00",
+   "location": "Ølsnedkeren",
+   "lat": 55.685927,
+   "lon": 12.552337,
+   "placedBy": "place",
+   "cost": "175 DKK",
+   "score": 79,
+   "pick": false,
+   "category": "community",
+   "summary": "SpeedDating event for singles aged 23-35 where you meet 6-12 potential partners through quick 7-10 minute dates.",
+   "why": "Structured dates directly match the explicit dating interest, but eligibility for the 23–35 age band is unknown.",
+   "source": "Scout Brain explorer",
+   "url": "https://hvaderpaa.dk/en/event/27338/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 175,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "dating"
+    ],
+    "expect": "Speed dating for singles aged 23-35: 7-10 minute dates with six to twelve people.",
+    "model": "claude-haiku-5-5"
+   }
   }
  ]
 }
