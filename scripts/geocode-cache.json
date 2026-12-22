@@ -602,6 +602,13 @@
    "lon": 12.582607,
    "query": "Generator Copenhagen"
   },
+  "Generator Copenhagen, Adelgade 5-7, Copenhagen": {
+   "kind": "residential",
+   "label": "Adelgade, Nyboder, Indre By, København, Københavns Kommune, Region Hovedstaden, 1304, Danmark",
+   "lat": 55.684199,
+   "lon": 12.58386,
+   "query": "Adelgade 5-7, Copenhagen"
+  },
   "Gloria Biograf": {
    "kind": "amenity",
    "label": "Gloria, Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
@@ -861,6 +868,13 @@
    "lon": 12.585963,
    "query": "Kongens Nytorv"
   },
+  "Kongens Nytorv, 1050 Copenhagen, Denmark, Copenhagen": {
+   "kind": "primary",
+   "label": "Kongens Nytorv, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1050, Danmark",
+   "lat": 55.681154,
+   "lon": 12.586317,
+   "query": "Kongens Nytorv, 1050 Copenhagen, Denmark, Copenhagen"
+  },
   "Konservatoriets Koncertsal": {
    "kind": "amenity",
    "label": "Konservatoriets Koncertsal, Julius Thomsens Gade, Frederiksberg, Frederiksberg Kommune, Region Hovedstaden, 1925, Danmar",
@@ -874,6 +888,13 @@
    "lat": 55.685334,
    "lon": 12.557255,
    "query": "Korsgade 19, 2200 København"
+  },
+  "Korsgade 19, Korsgade 19, København": {
+   "kind": "place",
+   "label": "19, Korsgade, Nørrevold, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
+   "lat": 55.685334,
+   "lon": 12.557255,
+   "query": "Korsgade 19, København"
   },
   "Krystalgade 15, 1172 København K": {
    "kind": "place",
@@ -1253,6 +1274,13 @@
    "lon": 12.603437,
    "query": "Refshalevej 6, 1432 København K"
   },
+  "Refshalevej 96, København": {
+   "kind": "place",
+   "label": "96, Refshalevej, Margretheholm, Holmen, Amagerbro, København, Københavns Kommune, Region Hovedstaden, 1432, Danmark",
+   "lat": 55.683153,
+   "lon": 12.610426,
+   "query": "Refshalevej 96, København"
+  },
   "Rust": {
    "kind": "amenity",
    "label": "Rust, Guldbergsgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 1371, Danmark",
@@ -1575,6 +1603,13 @@
    "lon": 12.552337,
    "query": "Ølsnedkeren"
   },
+  "Øster Allé, Øster Allé, København": {
+   "kind": "tertiary",
+   "label": "Øster Allé, Lyngbyvejskvarteret, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
+   "lat": 55.70518,
+   "lon": 12.565201,
+   "query": "Øster Allé, København"
+  },
   "Øster Farimagsgade 16B, København": {
    "kind": "place",
    "label": "16B, Øster Farimagsgade, Østervold, Indre By, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
@@ -1614,7 +1649,7 @@
  "misses": {
   "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking)": "2026-12-21T13:33:20+00:00",
-  "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-06T12:50:11+00:00",
+  "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-22T01:31:38+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-09T14:52:45+00:00",
   "Altitude Meetings": "2026-12-06T12:50:21+00:00",
@@ -1645,7 +1680,7 @@
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
   "Jorcks Bistro (kantine og mødecenter)": "2026-12-09T14:52:38+00:00",
-  "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-12-06T12:50:17+00:00",
+  "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-12-22T01:31:43+00:00",
   "København SV, København SV, 2450 København, Denmark, København": "2026-12-05T13:40:36+00:00",
   "Le Filou": "2026-11-28T19:10:37+00:00",
   "Lille VEGA, Copenhagen": "2026-11-28T19:12:21+00:00",
@@ -1656,12 +1691,14 @@
   "Ordkælv & Poesiens Hus @Thoravej 29": "2026-12-06T12:49:55+00:00",
   "Paludan Bog & Café": "2026-12-05T13:40:24+00:00",
   "Paludan Bogcafe": "2026-12-21T13:32:34+00:00",
+  "Paludan Bogcafe, Fiolestæde 10-12, Copenhagen": "2026-12-22T01:31:15+00:00",
   "Relewise's Office": "2026-12-09T12:00:50+00:00",
   "Restaurant Plates esbjerg": "2026-12-21T13:37:24+00:00",
   "River Fun Fiesta, Nid, Pujya Pramukh Swami Maharaj Marg, west, Paldi, Ahmedabad, Gujarat, India": "2026-11-30T12:38:27+00:00",
   "SDU Sønderborg": "2026-11-30T12:38:29+00:00",
   "SDU Sønderborg · Sydjysk": "2026-12-08T13:30:11+00:00",
   "Session details sent by email after booking on the Conscious Connections Club official website.": "2026-12-09T14:06:15+00:00",
+  "Session details sent by email after booking on the Conscious Connections Club official website., https://consciousconnectionsclub.com/copenhagen, Copenhagen": "2026-12-22T01:31:27+00:00",
   "South Campus: room to be announced": "2026-11-28T19:12:23+00:00",
   "Store VEGA": "2026-11-28T19:13:51+00:00",
   "Store VEGA, Copenhagen": "2026-12-21T13:33:27+00:00",
