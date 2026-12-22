@@ -1,31 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-22T02:06:44+01:00",
- "exported": "2026-12-22T20:57:39+00:00",
- "count": 34,
+ "exported": "2026-12-22T21:42:47+00:00",
+ "count": 33,
  "unplaced": 9,
  "placedByAiAddress": 1,
  "online_or_no_place": 8,
  "events": [
-  {
-   "id": "e150f179b31104f4f2c9",
-   "title": "Coffee Talk",
-   "start": "2026-12-22T19:30:00+01:00",
-   "end": null,
-   "location": "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg",
-   "lat": 55.683541,
-   "lon": 12.53684,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "poetry",
-   "summary": "Meetup group: Coffee Talk. Fulfillment. Joy. – Do you know what it is? Do you feel it now? Many of us are living lives that have “just sort of happened”. We had a dream, a vision (maybe we still do) for what we wanted our lives to look like. Somewhere along the way, life took over and something else",
-   "why": "Meetup group: Coffee Talk.",
-   "source": "Meetup search: spoken word",
-   "url": "https://www.meetup.com/grow-deep-meetup/events/317581509/",
-   "ai": null
-  },
   {
    "id": "1e3ce4571309fca649e0",
    "title": "The Nightmare Before Christmas (1993)",
