@@ -624,6 +624,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "2545b0e67b59f109c70c": {
+   "address": "Godthåbsvej 33, 2000 Frederiksberg",
+   "at": "2026-12-27T12:19:25+00:00",
+   "crowd": "unknown",
+   "expect": "Free gaming meetup at Metronomen in Frederiksberg, the 88th Gæmz session in Copenhagen.",
+   "good_for": [
+    "meet people",
+    "games"
+   ],
+   "id": "2545b0e67b59f109c70c",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "257c404979852fbbc109": {
    "address": "",
    "at": "2026-12-27T11:05:34+00:00",
@@ -1984,6 +1999,22 @@
    "price_dkk": 125,
    "setting": "indoor"
   },
+  "6ad2aaf77bb5897196d9": {
+   "address": "",
+   "at": "2026-12-27T12:19:25+00:00",
+   "crowd": "unknown",
+   "expect": "Turkish-language book club meeting for January 2027. Venue and exact date are not listed.",
+   "good_for": [
+    "reading",
+    "meet people",
+    "literature"
+   ],
+   "id": "6ad2aaf77bb5897196d9",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
   "6bc74a0f68a19899a89a": {
    "address": "",
    "at": "2026-12-07T06:30:20+00:00",
@@ -3155,6 +3186,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "b1355af45a484711bb02": {
+   "address": "Strandgade 95, 1401 København K",
+   "at": "2026-12-27T12:19:25+00:00",
+   "crowd": "unknown",
+   "expect": "Romanian-speaking community gathering in Copenhagen with an ice-skating theme. Free to attend.",
+   "good_for": [
+    "meet people",
+    "networking",
+    "community"
+   ],
+   "id": "b1355af45a484711bb02",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "b191680693497ee3bf07": {
    "address": "",

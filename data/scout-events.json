@@ -1,9 +1,9 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-27T11:15:41+01:00",
- "exported": "2026-12-27T11:04:54+00:00",
+ "exported": "2026-12-27T12:19:12+00:00",
  "count": 40,
- "unplaced": 11,
+ "unplaced": 12,
  "placedByAiAddress": 5,
  "online_or_no_place": 13,
  "events": [
@@ -325,7 +325,19 @@
    "why": "Small-group skating could support social connection, but the Romanian community focus leaves language and audience fit uncertain.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/eywh260q",
-   "ai": null
+   "ai": {
+    "setting": "unknown",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "networking",
+     "community"
+    ],
+    "expect": "Romanian-speaking community gathering in Copenhagen with an ice-skating theme. Free to attend.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "8a08032708791b2e00ce",
@@ -557,7 +569,18 @@
    "why": "Free local gathering has promising conversation scale, but the listing does not explain the activity or audience.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/cudy6djg",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "games"
+    ],
+    "expect": "Free gaming meetup at Metronomen in Frederiksberg, the 88th Gæmz session in Copenhagen.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "d93f6fd40a815d47717e",
