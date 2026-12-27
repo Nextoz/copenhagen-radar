@@ -1,10 +1,10 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-27T11:15:41+01:00",
- "exported": "2026-12-27T10:43:18+00:00",
- "count": 35,
- "unplaced": 16,
- "placedByAiAddress": 0,
+ "exported": "2026-12-27T11:04:54+00:00",
+ "count": 40,
+ "unplaced": 11,
+ "placedByAiAddress": 5,
  "online_or_no_place": 13,
  "events": [
   {
@@ -24,7 +24,18 @@
    "why": "Sort Sol returns to Store VEGA on December 27, 2026 with a dark and electric concert.",
    "source": "Scout Brain explorer",
    "url": "https://vega.dk/en/event/sort-sol-2026-12-27",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Sort Sol performs a dark, electric concert at Store VEGA on 27 December 2026. Tickets via vega.dk.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "5241a53b832494ee1c48",
@@ -43,7 +54,18 @@
    "why": "A specific local concert is worth surfacing, but the December 27 listing conflicts with the December 28 event URL.",
    "source": "Scout Brain explorer",
    "url": "https://vega.dk/en/event/sort-sol-extra-concert-2026-12-28",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Sort Sol performs a dark, electric concert at Store VEGA on 27 December 2026. Tickets via vega.dk.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "5fd16c0b6aabccb1c113",
@@ -92,7 +114,17 @@
    "why": "Free facilitated matching gives solo attendees a concrete way to meet people through a shared activity.",
    "source": "Bastard Café Events Calendar",
    "url": "https://bastardcafe.dk/event/monday-matchup-in-huset-2-2/2026-12-28/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people"
+    ],
+    "expect": "Free walk-in game matchup at Bastard Café Nørrebro; come alone or with friends and be paired up.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "cf700396257959af087a",
@@ -111,7 +143,79 @@
    "why": "A bounded writing session with introductions and optional conversation combines productive closure with local literary community.",
    "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/shutupandwritecopenhagen/events/317763664/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "learning"
+    ],
+    "expect": "An hour of silent, shared writing with other writers, followed by a brief check-in.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "dcbe7720fd3bf7ea5d95",
+   "title": "Oplev Magtens Korridorer i VEGA. Køb billetter her",
+   "start": "2026-12-30T18:00:00+01:00",
+   "end": null,
+   "location": "Store VEGA, Copenhagen",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 65,
+   "pick": false,
+   "category": "music",
+   "summary": "Den 30. december spiller samfundsrevserne i Magtens Korridorer deres 30. koncert i VEGA i året, hvor vi fejrer 30-års fødselsdag som spillested. Køb billetter via vega.dk og Ticketmaster.",
+   "why": "A local rock concert could suit the music boost, but the linked artist and date contradict the listing.",
+   "source": "Scout Brain explorer",
+   "url": "https://vega.dk/event/sort-sol-2026-12-27",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Satirical band Magtens Korridorer performs its 30th show at Store VEGA; tickets via vega.dk or Ticketmaster.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "e2aeb04b0ee14f35429c",
+   "title": "Practical Philosophy Meetup - Copenhagen 🇩🇰",
+   "start": "2026-12-30T19:00:00+01:00",
+   "end": "2026-12-30T21:00:00+01:00",
+   "location": "Paludan Bogcafe",
+   "lat": 55.679775,
+   "lon": 12.567535,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 93,
+   "pick": true,
+   "category": "community",
+   "summary": "**🏛️ WHAT'S PRACTICAL PHILOSOPHY ABOUT?** Practical Philosophy is a weekly meet-up that brings critical thinkers together for an opportunity to dive deep",
+   "why": "A discussion-focused philosophy gathering at Paludan Bogcafe on 30 December, 19:00–21:00, strongly matches intellectual and social interests. Its conversational format supports meaningful participation.",
+   "source": "Meetup Copenhagen city discovery",
+   "url": "https://www.meetup.com/practical-philosophy-club-copenhagen/events/317778113/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "networking"
+    ],
+    "expect": "Weekly discussion meetup for philosophy and critical thinking, held at a bookcafé.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "20833be7d7fcf6b9a777",
@@ -130,7 +234,19 @@
    "why": "Sidste onsdag hver måned danner Drop Inn ramme for et brag af en jazz jam, når værterne Elias og Mads inviterer specielle gæster med til at åbne jammet.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/drop-inn-jazz-jam-the-jule-session/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "small",
+    "good_for": [
+     "live music",
+     "late night",
+     "meet people"
+    ],
+    "expect": "New Year's Eve jazz jam at Drop Inn with the regular hosts and special guests joining in.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "333daafb728a7676d1bc",
@@ -149,7 +265,18 @@
    "why": "Meetup group: Bien Contemporary.",
    "source": "Meetup search: open mic poetry",
    "url": "https://www.meetup.com/399e6f90-c903-4d4e-9aa1-9c28cfce4ecc/events/317790152/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "food"
+    ],
+    "expect": "Guided painting session with cocktails in a relaxed setting, suitable for beginners and experienced artists.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "23c69175fca436954fa2",
@@ -168,7 +295,18 @@
    "why": "Explicit group matching and staff-guided easy games provide a concrete, low-pressure way to meet people on a dated Copenhagen afternoon.",
    "source": "Bastard Café Events Calendar",
    "url": "https://bastardcafe.dk/event/social-saturdays-in-norrebro-3/2027-01-02/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "food"
+    ],
+    "expect": "Walk-in social games session where you are matched with a group and taught a quick game.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "b1355af45a484711bb02",
@@ -206,7 +344,18 @@
    "why": "A bounded local Shakespeare discussion offers literary engagement and real conversation on 4 January.",
    "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/shakespeareandcompany/events/317739002/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people"
+    ],
+    "expect": "Shakespeare book club session discussing Othello at the Copenhagen Main Library.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "cb5eeb2753ed8539f0f6",
@@ -225,7 +374,19 @@
    "why": "A free, dated language exchange offers an accessible setting for conversation and meeting people.",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/swap-language-exchange-generator-hostel/events/317734494/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "medium",
+    "good_for": [
+     "meet people",
+     "networking",
+     "late night"
+    ],
+    "expect": "Language exchange night at Generator with free entry and a free drink; relaxed and social.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "a12355d98c5451359cb5",
@@ -244,7 +405,19 @@
    "why": "Free guest speaking practice on 5 January closely matches repeated explicit Go choices for this event.",
    "source": "Meetup search: spoken word",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/317842973/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "A supportive Toastmasters meetup for practising public speaking, with a low-pressure atmosphere for newcomers.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "e757d4bd8f1322a46f0d",
@@ -293,7 +466,19 @@
    "why": "Meetup group: Zero Stakes Poker Copenhagen.",
    "source": "Meetup search: spoken word",
    "url": "https://www.meetup.com/zero-stakes-poker-copenhagen/events/317689257/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 30,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Play-money Texas Hold'em cash game for learning poker strategy; not a casino.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "e8af386e8fa7b376b694",
@@ -312,7 +497,19 @@
    "why": "Free live music is appealing, but this recurring jam lacks a named weekly programme and clear listener or social format.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/jam-night-the-drop/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "small",
+    "good_for": [
+     "live music",
+     "late night",
+     "meet people"
+    ],
+    "expect": "Weekly open jam for anyone who plays or sings, starting with a set from the house band.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "0ffd45a441243578ef59",
@@ -331,7 +528,17 @@
    "why": "A substantial named lineup makes this a credible music option, though programme details and personal fit remain thin.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43093621-baal-at-dr-koncerthuset?utm_medium=organic&utm_source=microformat",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Concert with Baal and guests at DR Koncerthuset on 7 January 2027.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "2545b0e67b59f109c70c",
@@ -369,7 +576,18 @@
    "why": "Hosts: Dear World",
    "source": "Luma search: book club",
    "url": "https://luma.com/0gi2gczt",
-   "ai": null
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "outdoors",
+     "meet people"
+    ],
+    "expect": "Free social run organised by Dear World, meeting at Papirøen.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "9a0943b431b1e427f368",
@@ -388,7 +606,47 @@
    "why": "A dated Copenhagen social run provides a concrete, relaxed opportunity to meet people while exploring the city.",
    "source": "Meetup Copenhagen city discovery",
    "url": "https://www.meetup.com/meetup-group-qvpaekte/events/317875194/",
-   "ai": null
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "outdoors",
+     "meet people"
+    ],
+    "expect": "Social run of up to 40 people along Copenhagen routes, starting from the 25hours Hotel.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "538841b8fdffd97b16a7",
+   "title": "VEGAs Åbningskoncert 2027: SYL (DK)",
+   "start": "2027-01-08T20:00:00+01:00",
+   "end": null,
+   "location": "VEGA - Musikkens Hus, Store VEGA",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "VEGAs Åbningskoncert 2027: SYL (DK) | Friday, 8 Jan 2027, 20.00 | VEGA - Musikkens Hus, Store VEGA, København V",
+   "why": "VEGAs Åbningskoncert 2027: SYL (DK) | Friday, 8 Jan 2027, 20.00 | VEGA - Musikkens Hus, Store VEGA, København V",
+   "source": "Scout Brain explorer",
+   "url": "https://www.ticketmaster.dk/event/vegas-abningskoncert-2027-syl-dk--billetter/1033062274?language=en-us",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "large",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "VEGA's opening concert of 2027 featuring the Danish band SYL, starting 20:00 on 8 January.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "6a8c70b027f4d308f126",
@@ -407,7 +665,18 @@
    "why": "A specific local funk concert, but the late paid format has limited demonstrated personal fit.",
    "source": "Drop Inn",
    "url": "https://drop-inn.dk/event/out-of-season/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 125,
+    "crowd": "small",
+    "good_for": [
+     "live music",
+     "late night"
+    ],
+    "expect": "Seven-piece Copenhagen funk band playing its own songs and covers at Drop Inn.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "3f79497f8c8d56c84c10",
@@ -426,7 +695,19 @@
    "why": "Free local running and networking offers direct conversations with founders and operators in a low-pressure setting.",
    "source": "Luma search: book club",
    "url": "https://luma.com/founders-56tu",
-   "ai": null
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "outdoors",
+     "networking",
+     "meet people"
+    ],
+    "expect": "Social run followed by networking, aimed at founders, investors and operators.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "c840aaeab8424bbde22e",
@@ -445,7 +726,19 @@
    "why": "A relaxed creative afternoon with shared materials and refreshments offers a concrete, accessible way to spend time with people.",
    "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/copenhagen-social-meetup-group/events/317786085/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "food",
+     "learning"
+    ],
+    "expect": "Informal creative afternoon with basic art materials and optional watercolour or drawing exercises.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "257c404979852fbbc109",
@@ -464,7 +757,19 @@
    "why": "Structured local speaking practice directly serves communication goals and closely matches multiple explicit Toastmasters Go decisions.",
    "source": "Meetup Copenhagen software-development events",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/317964295/",
-   "ai": null
+   "ai": {
+    "setting": "unknown",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "networking",
+     "meet people"
+    ],
+    "expect": "Toastmasters club meeting for building public speaking and leadership skills; only registered guests can attend.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "5b2e71e8c9dde3e18860",
@@ -483,7 +788,19 @@
    "why": "A guided café afternoon could support relaxed social connection, but 275 DKK and uncertain interaction make it a tentative choice.",
    "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/miy-make-it-yourself-social-club/events/317851380/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 275,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "food",
+     "meet people"
+    ],
+    "expect": "Afternoon journaling session with guided prompts, a journal, a pen and a hot chocolate included.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "bd7ea2c2d3140c3fccd6",
@@ -502,7 +819,18 @@
    "why": "Hosts: Copenhagen Knit Club, Emma Griffiths, Alysse, Demi LovesKnitting",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/2d2lby5r",
-   "ai": null
+   "ai": {
+    "setting": "unknown",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "community"
+    ],
+    "expect": "A free community knitting club hosted by several knitters in Copenhagen. Bring your own project; no details on schedule given.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "2b76733e32c335b597bf",
@@ -521,7 +849,17 @@
    "why": "A local orchestral concert adds musical variety, but the repertoire and distinctive appeal are absent.",
    "source": "Songkick Copenhagen concerts (next 8 days)",
    "url": "https://www.songkick.com/concerts/43235791-danmarks-underholdningsorkester-at-konservatoriets-koncertsal?utm_medium=organic&utm_source=microformat",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "Orchestral concert by Danmarks Underholdningsorkester at the Conservatory hall, 16:00 on 10 January 2027.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "6d5903d23cdb1080842f",
@@ -540,7 +878,19 @@
    "why": "A free, specifically programmed local jazz jam offers a worthwhile music option on 10 January.",
    "source": "Scout Brain explorer",
    "url": "https://www.lafontaine.dk/en/koncerter/jamsession-jan-harbeck-ida-hvid-janus-templeton/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "medium",
+    "good_for": [
+     "live music",
+     "late night",
+     "meet people"
+    ],
+    "expect": "Open Sunday jam session with jazz musicians at La Fontaine; players and listeners are welcome.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "20e38dad38c5a0bd4460",
@@ -559,7 +909,19 @@
    "why": "A structured, supportive speaking evening offers both communication practice and international social connections.",
    "source": "Toastmasters Copenhagen clubs (Meetup)",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/317826806/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "networking"
+    ],
+    "expect": "Friendly international Toastmasters club for practising public speaking in a school setting.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "500feafb481f28abdf36",
@@ -608,7 +970,17 @@
    "why": "12.",
    "source": "University of Copenhagen humanities calendar",
    "url": "https://transition.ku.dk/events/2027/transition-winter-school-2027/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning"
+    ],
+    "expect": "Intensive winter school for PhD students and postdocs on urban-rural culture, language and history.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "cb4e8b7d6259f6b7dd2b",
@@ -627,7 +999,19 @@
    "why": "Welcome to another exciting evening of NixOS!",
    "source": "Meetup Copenhagen technology events",
    "url": "https://www.meetup.com/nixos-copenhagen-user-group/events/317907997/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "tech",
+     "meet people"
+    ],
+    "expect": "NixOS user group evening, with a talk if a speaker is booked, otherwise an open hack session.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "bd80e12a4875a17132f9",
@@ -646,7 +1030,78 @@
    "why": "Free entry (listing filtered to free events).",
    "source": "Nikolaj Kunsthal (free events)",
    "url": "https://nikolajkunsthal.kk.dk/usynlige-forbindelser-3-oplev-kunsten-fra-nye-perspektiver",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "learning",
+     "culture"
+    ],
+    "expect": "A free art event at Nikolaj Kunsthal on 14 January 2027, 16:00–20:00, exploring art from new perspectives.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "40a57db7b6728e46aa4f",
+   "title": "January Sustainability Professionals Meet-up",
+   "start": "2027-01-14T16:30:00+01:00",
+   "end": "2027-01-14T19:30:00+01:00",
+   "location": "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen",
+   "lat": 55.702154,
+   "lon": 12.537771,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 72,
+   "pick": false,
+   "category": "community",
+   "summary": "Meetup group: Copenhagen’s hub for changemakers and sustainability pros. **PLEASE REGISTER [HERE](https://www.eventbrite.co.uk/e/copenhagen-people-planet-pinttm-sustainability-meetup-tickets-1559633839799)** People Planet Pint is a global movement that connects sustainability professionals and chang",
+   "why": "Free, informal conversations are attractive, but sustainability professionals are an adjacent audience with limited demonstrated personal fit.",
+   "source": "Meetup search: meet new people",
+   "url": "https://www.meetup.com/copenhagen-s-hub-for-changemakers-and-sustainability-pros/events/317368494/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "medium",
+    "good_for": [
+     "networking",
+     "meet people"
+    ],
+    "expect": "Monthly sustainability pint meetup for changemakers and professionals; registration is required.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "fe59d799a76b63ff1b2a",
+   "title": "Blæst @ ARKEN Museum for Samtidskunst",
+   "start": "2027-01-15T00:00:00+01:00",
+   "end": null,
+   "location": "ARKEN Museum for Samtidskunst",
+   "lat": 55.606148,
+   "lon": 12.386328,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 72,
+   "pick": false,
+   "category": "music",
+   "summary": "Blæst at ARKEN Museum for Samtidskunst at 2027-01-15",
+   "why": "A concert at ARKEN offers an unusual cultural setting, but the experience is insufficiently described.",
+   "source": "Songkick Copenhagen concerts (next 8 days)",
+   "url": "https://www.songkick.com/concerts/43385367-blaest-at-arken-museum-for-samtidskunst?utm_medium=organic&utm_source=microformat",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music",
+     "learning"
+    ],
+    "expect": "Concert titled Blæst at ARKEN Museum of Modern Art on 15 January 2027; check ARKEN for details.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "a1b1239c2c0751591d4b",
@@ -665,7 +1120,18 @@
    "why": "The Copenhagen Poetry Slam Championship final brings spoken-word finalists, team slammers and guest performances together on one stage.",
    "source": "Scout Brain explorer",
    "url": "https://hvaderpaa.dk/en/event/38448/",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live performance",
+     "meet people"
+    ],
+    "expect": "The final of the Copenhagen Poetry Slam Championship, with spoken-word finalists, team slammers and guest acts. Price not listed.",
+    "model": "claude-haiku-5-5"
+   }
   },
   {
    "id": "fc2cfd808ac146aa9875",
@@ -714,7 +1180,19 @@
    "why": "Conversation-friendly community drinks have social value, but closely resemble a recently skipped GRASP gathering and have uncertain language fit.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/4i6jhiou",
-   "ai": null
+   "ai": {
+    "setting": "indoor",
+    "language": "mixed",
+    "price_dkk": 0,
+    "crowd": "medium",
+    "good_for": [
+     "meet people",
+     "food",
+     "live music"
+    ],
+    "expect": "Community evening for Romanian-speaking people in Copenhagen, with drinks and social catch-up.",
+    "model": "claude-haiku-5-5"
+   }
   }
  ]
 }

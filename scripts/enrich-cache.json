@@ -201,6 +201,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "095955ba1bc7f152c510": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "large",
+   "expect": "Sort Sol performs a dark, electric concert at Store VEGA on 27 December 2026. Tickets via vega.dk.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "095955ba1bc7f152c510",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "09696a46e87fe8ae9d5b": {
    "address": "",
    "at": "2026-11-28T19:15:38+00:00",
@@ -306,6 +321,20 @@
    "id": "0e425c4d241e508d3291",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "0ffd45a441243578ef59": {
+   "address": "Emil Holms Kanal 20, 2300 København S",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "large",
+   "expect": "Concert with Baal and guests at DR Koncerthuset on 7 January 2027.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "0ffd45a441243578ef59",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -502,6 +531,53 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "20833be7d7fcf6b9a777": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "New Year's Eve jazz jam at Drop Inn with the regular hosts and special guests joining in.",
+   "good_for": [
+    "live music",
+    "late night",
+    "meet people"
+   ],
+   "id": "20833be7d7fcf6b9a777",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "20e38dad38c5a0bd4460": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Friendly international Toastmasters club for practising public speaking in a school setting.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "20e38dad38c5a0bd4460",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "219b28ee5b8b04bcbb3b": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Online pitch day for startups presenting to an audience; the summary is empty, so details are unverified.",
+   "good_for": [
+    "tech",
+    "networking"
+   ],
+   "id": "219b28ee5b8b04bcbb3b",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
   "23469188d38c33c18f99": {
    "address": "Kultorvet 9, 1175 København K",
    "at": "2026-12-03T18:49:58+00:00",
@@ -515,6 +591,21 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": 450,
+   "setting": "indoor"
+  },
+  "23c69175fca436954fa2": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Walk-in social games session where you are matched with a group and taught a quick game.",
+   "good_for": [
+    "meet people",
+    "food"
+   ],
+   "id": "23c69175fca436954fa2",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "246fe390ece634fc7d75": {
@@ -532,6 +623,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "257c404979852fbbc109": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Toastmasters club meeting for building public speaking and leadership skills; only registered guests can attend.",
+   "good_for": [
+    "learning",
+    "networking",
+    "meet people"
+   ],
+   "id": "257c404979852fbbc109",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "unknown"
   },
   "25bd8232675fb2c2f198": {
    "address": "",
@@ -580,6 +687,22 @@
    "price_dkk": 100,
    "setting": "indoor"
   },
+  "2afa0dbf0ab387fbd21f": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Community evening for Romanian-speaking people in Copenhagen, with drinks and social catch-up.",
+   "good_for": [
+    "meet people",
+    "food",
+    "live music"
+   ],
+   "id": "2afa0dbf0ab387fbd21f",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "2b65ab588bae777dbb8a": {
    "address": "Vester Voldgade 8, 1552 København V",
    "at": "2026-12-05T13:40:08+00:00",
@@ -593,6 +716,20 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "2b76733e32c335b597bf": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Orchestral concert by Danmarks Underholdningsorkester at the Conservatory hall, 16:00 on 10 January 2027.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "2b76733e32c335b597bf",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "2d74930024ca26f173b6": {
@@ -764,6 +901,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "333daafb728a7676d1bc": {
+   "address": "Vester Voldgade 8, 1552 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Guided painting session with cocktails in a relaxed setting, suitable for beginners and experienced artists.",
+   "good_for": [
+    "meet people",
+    "food"
+   ],
+   "id": "333daafb728a7676d1bc",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "336934f014b381cf64fb": {
    "address": "Fiolstræde 10, 1171 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -852,6 +1004,21 @@
    "id": "3546c5ad7a9e68fbc51d",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "35627072a37e110a2f5d": {
+   "address": "",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "An IDA Energi New Year reception in Aalborg with talks on EUDP funding and a supply-security case. Free for members.",
+   "good_for": [
+    "networking",
+    "professional"
+   ],
+   "id": "35627072a37e110a2f5d",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -963,6 +1130,37 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "3f79497f8c8d56c84c10": {
+   "address": "Højbro Plads 8, 1200 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Social run followed by networking, aimed at founders, investors and operators.",
+   "good_for": [
+    "outdoors",
+    "networking",
+    "meet people"
+   ],
+   "id": "3f79497f8c8d56c84c10",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "outdoor"
+  },
+  "40a57db7b6728e46aa4f": {
+   "address": "Lygten 2C, 2400 København NV",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Monthly sustainability pint meetup for changemakers and professionals; registration is required.",
+   "good_for": [
+    "networking",
+    "meet people"
+   ],
+   "id": "40a57db7b6728e46aa4f",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "416988647698b8f8776c": {
    "address": "",
    "at": "2026-12-06T13:13:17+00:00",
@@ -1011,6 +1209,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "44d02d83ecdd69e5b4ee": {
+   "address": "",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "A beginner course in Danish on getting started with AI, for those unsure how to use it. Free for IDA members.",
+   "good_for": [
+    "learning",
+    "professional"
+   ],
+   "id": "44d02d83ecdd69e5b4ee",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "4552412d6911934dd5be": {
    "address": "",
    "at": "2026-11-28T19:15:49+00:00",
@@ -1025,6 +1238,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "45cb9f74e352fdbda783": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Online talk on AI in medical devices, covering opportunities and regulatory and cybersecurity risks.",
+   "good_for": [
+    "learning",
+    "tech"
+   ],
+   "id": "45cb9f74e352fdbda783",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "4622315a77458241ce94": {
    "address": "",
@@ -1225,6 +1453,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "51309e0091cb9548cc58": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Public pitch day where startups present to an audience; the summary is empty, so details are unverified.",
+   "good_for": [
+    "networking",
+    "learning",
+    "tech"
+   ],
+   "id": "51309e0091cb9548cc58",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "5207f865f994ee3cf8b4": {
    "address": "Carsten Niebuhrs Gade 1, 1577 København V",
    "at": "2026-11-30T12:37:50+00:00",
@@ -1255,6 +1499,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "5241a53b832494ee1c48": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "large",
+   "expect": "Sort Sol performs a dark, electric concert at Store VEGA on 27 December 2026. Tickets via vega.dk.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "5241a53b832494ee1c48",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "532d7058b4efbc9ef5f8": {
    "address": "Jernbane Allé 38, 2720 Vanløse",
    "at": "2026-12-09T20:21:50+00:00",
@@ -1268,6 +1527,34 @@
    "id": "532d7058b4efbc9ef5f8",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "538841b8fdffd97b16a7": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "large",
+   "expect": "VEGA's opening concert of 2027 featuring the Danish band SYL, starting 20:00 on 8 January.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "538841b8fdffd97b16a7",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "538ccc7db751ff26b434": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Intensive winter school for PhD students and postdocs on urban-rural culture, language and history.",
+   "good_for": [
+    "learning"
+   ],
+   "id": "538ccc7db751ff26b434",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -1377,6 +1664,38 @@
    "price_dkk": 10,
    "setting": "outdoor"
   },
+  "58c88bb0850e7f1f5e31": {
+   "address": "Frederiksborggade 29, 1360 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Play-money Texas Hold'em cash game for learning poker strategy; not a casino.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "late night"
+   ],
+   "id": "58c88bb0850e7f1f5e31",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 30,
+   "setting": "indoor"
+  },
+  "594cde32a07d0ebdae74": {
+   "address": "",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "A New Year's reception at Restaurant Plates in Esbjerg with a three-course dinner, cocktails and networking.",
+   "good_for": [
+    "networking",
+    "food",
+    "professional"
+   ],
+   "id": "594cde32a07d0ebdae74",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 559,
+   "setting": "indoor"
+  },
   "59edf178f6cbde3b2f06": {
    "address": "Nørrebrogade 208, 2200 København N",
    "at": "2026-11-28T19:15:38+00:00",
@@ -1438,6 +1757,37 @@
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "indoor"
+  },
+  "5b2e71e8c9dde3e18860": {
+   "address": "Bredgade 58, 1260 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Afternoon journaling session with guided prompts, a journal, a pen and a hot chocolate included.",
+   "good_for": [
+    "learning",
+    "food",
+    "meet people"
+   ],
+   "id": "5b2e71e8c9dde3e18860",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 275,
+   "setting": "indoor"
+  },
+  "5c19d94dee89fee63576": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Online workshop for students and recent graduates on using networking and unsolicited applications in a job search.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "5c19d94dee89fee63576",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "5c8719f38ca27dcbdaef": {
    "address": "",
@@ -1530,6 +1880,20 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "687c45a0a2749115cbe7": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Free walk-in game matchup at Bastard Café Nørrebro; come alone or with friends and be paired up.",
+   "good_for": [
+    "meet people"
+   ],
+   "id": "687c45a0a2749115cbe7",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "68a524e966fb9cc43a43": {
    "address": "",
    "at": "2026-11-30T12:37:50+00:00",
@@ -1605,6 +1969,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "6a8c70b027f4d308f126": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Seven-piece Copenhagen funk band playing its own songs and covers at Drop Inn.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "6a8c70b027f4d308f126",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 125,
+   "setting": "indoor"
+  },
   "6bc74a0f68a19899a89a": {
    "address": "",
    "at": "2026-12-07T06:30:20+00:00",
@@ -1619,6 +1998,37 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "6c42a6ca9a4f82fb3f36": {
+   "address": "",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "A concert by Sko/Torp with Buhl Entertainment on 16 January 2027. Ticket price not listed; verify before going.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "6c42a6ca9a4f82fb3f36",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
+  "6d5903d23cdb1080842f": {
+   "address": "Studiestræde 29, 1455 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Open Sunday jam session with jazz musicians at La Fontaine; players and listeners are welcome.",
+   "good_for": [
+    "live music",
+    "late night",
+    "meet people"
+   ],
+   "id": "6d5903d23cdb1080842f",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "6e49ae9d5dc960daf882": {
@@ -1832,6 +2242,20 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "7d22a6dddcb740c8c629": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Evening concert by Bryan Bielanski at Steel House Copenhagen starting 19:00 on 10 January 2027.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "7d22a6dddcb740c8c629",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "7fbc0ba2f349a8767290": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -1969,6 +2393,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "8a08032708791b2e00ce": {
+   "address": "Krystalgade 15, 1172 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Shakespeare book club session discussing Othello at the Copenhagen Main Library.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "8a08032708791b2e00ce",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "8a6b5b6c35450f0ac739": {
    "address": "",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2045,6 +2484,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "924f85bf6fc765a3b379": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Online IDA session exploring how ChatGPT and other AI tools work and what is worth following.",
+   "good_for": [
+    "learning",
+    "tech"
+   ],
+   "id": "924f85bf6fc765a3b379",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
   },
   "9262f51a6412475cd334": {
    "address": "",
@@ -2246,6 +2700,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "9a0943b431b1e427f368": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Social run of up to 40 people along Copenhagen routes, starting from the 25hours Hotel.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "9a0943b431b1e427f368",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "outdoor"
+  },
   "9a2d11f1e560144bd3af": {
    "address": "Øster Farimagsgade 5A, 1353 København K",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2393,6 +2862,37 @@
    ],
    "id": "a00eb3c3b99785ac6900",
    "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a12355d98c5451359cb5": {
+   "address": "Jernbane Allé 38, 2720 Vanløse",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "A supportive Toastmasters meetup for practising public speaking, with a low-pressure atmosphere for newcomers.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "a12355d98c5451359cb5",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a1b1239c2c0751591d4b": {
+   "address": "Valby Langgade 140, 2500 København Valby",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "The final of the Copenhagen Poetry Slam Championship, with spoken-word finalists, team slammers and guest acts. Price not listed.",
+   "good_for": [
+    "live performance",
+    "meet people"
+   ],
+   "id": "a1b1239c2c0751591d4b",
+   "language": "mixed",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
@@ -2916,6 +3416,52 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "bd7ea2c2d3140c3fccd6": {
+   "address": "Jagtvej 72, København",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "A free community knitting club hosted by several knitters in Copenhagen. Bring your own project; no details on schedule given.",
+   "good_for": [
+    "meet people",
+    "community"
+   ],
+   "id": "bd7ea2c2d3140c3fccd6",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "bd80e12a4875a17132f9": {
+   "address": "Nikolaj Plads 10, København",
+   "at": "2026-12-27T11:05:47+00:00",
+   "crowd": "unknown",
+   "expect": "A free art event at Nikolaj Kunsthal on 14 January 2027, 16:00–20:00, exploring art from new perspectives.",
+   "good_for": [
+    "learning",
+    "culture"
+   ],
+   "id": "bd80e12a4875a17132f9",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "bd8e33039ba0fb5b6663": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Monthly AI discussion group hosted at a company office; the summary is empty, so the format is unverified.",
+   "good_for": [
+    "tech",
+    "learning",
+    "meet people"
+   ],
+   "id": "bd8e33039ba0fb5b6663",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "bec97c6ce16afddd0781": {
    "address": "Linnés Allé 2, 2630 Taastrup",
    "at": "2026-11-28T19:15:54+00:00",
@@ -3067,6 +3613,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "c840aaeab8424bbde22e": {
+   "address": "Korsgade 19, 2200 København N",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Informal creative afternoon with basic art materials and optional watercolour or drawing exercises.",
+   "good_for": [
+    "meet people",
+    "food",
+    "learning"
+   ],
+   "id": "c840aaeab8424bbde22e",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "c8df1314efb4cf7381ba": {
    "address": "",
    "at": "2026-12-06T12:49:47+00:00",
@@ -3112,6 +3674,38 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "cb4e8b7d6259f6b7dd2b": {
+   "address": "Vester Farimagsgade 37A, 1606 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "NixOS user group evening, with a talk if a speaker is booked, otherwise an open hack session.",
+   "good_for": [
+    "learning",
+    "tech",
+    "meet people"
+   ],
+   "id": "cb4e8b7d6259f6b7dd2b",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "cb5eeb2753ed8539f0f6": {
+   "address": "Jagtvej 69, 2200 København N",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "medium",
+   "expect": "Language exchange night at Generator with free entry and a free drink; relaxed and social.",
+   "good_for": [
+    "meet people",
+    "networking",
+    "late night"
+   ],
+   "id": "cb5eeb2753ed8539f0f6",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "cbb307b15051f6afffe9": {
@@ -3203,6 +3797,21 @@
    "id": "ced896216d1c821c6839",
    "language": "da",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "cf700396257959af087a": {
+   "address": "Vendersgade 23, 1363 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "An hour of silent, shared writing with other writers, followed by a brief check-in.",
+   "good_for": [
+    "meet people",
+    "learning"
+   ],
+   "id": "cf700396257959af087a",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
@@ -3315,6 +3924,21 @@
    "price_dkk": null,
    "setting": "unknown"
   },
+  "d93f6fd40a815d47717e": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Free social run organised by Dear World, meeting at Papirøen.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "d93f6fd40a815d47717e",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "outdoor"
+  },
   "d98d5cf77f6c8eeddd59": {
    "address": "",
    "at": "2026-12-03T18:49:58+00:00",
@@ -3391,6 +4015,21 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "outdoor"
+  },
+  "dcbe7720fd3bf7ea5d95": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "large",
+   "expect": "Satirical band Magtens Korridorer performs its 30th show at Store VEGA; tickets via vega.dk or Ticketmaster.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "dcbe7720fd3bf7ea5d95",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
   },
   "dd63b7dd59382b03fe9a": {
    "address": "Leifsgade 9, 2300 København S",
@@ -3499,6 +4138,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "e2aeb04b0ee14f35429c": {
+   "address": "Nørre Voldgade 18, 1358 København K",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Weekly discussion meetup for philosophy and critical thinking, held at a bookcafé.",
+   "good_for": [
+    "learning",
+    "meet people",
+    "networking"
+   ],
+   "id": "e2aeb04b0ee14f35429c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "e5ad272ae4ed1e7b2bc7": {
    "address": "",
    "at": "2026-12-03T18:49:58+00:00",
@@ -3602,6 +4257,22 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "e8af386e8fa7b376b694": {
+   "address": "",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "small",
+   "expect": "Weekly open jam for anyone who plays or sings, starting with a set from the house band.",
+   "good_for": [
+    "live music",
+    "late night",
+    "meet people"
+   ],
+   "id": "e8af386e8fa7b376b694",
+   "language": "mixed",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "e94a008f76376960c3dc": {
@@ -3931,6 +4602,21 @@
    "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fe59d799a76b63ff1b2a": {
+   "address": "Skovvej 100, 2635 Ishøj",
+   "at": "2026-12-27T11:05:34+00:00",
+   "crowd": "unknown",
+   "expect": "Concert titled Blæst at ARKEN Museum of Modern Art on 15 January 2027; check ARKEN for details.",
+   "good_for": [
+    "live music",
+    "learning"
+   ],
+   "id": "fe59d799a76b63ff1b2a",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   }
  }

@@ -1176,6 +1176,13 @@
    "lon": 12.569097,
    "query": "Nørre Farimagsgade 82, København"
   },
+  "Nørre Voldgade 18, 1358 København K": {
+   "kind": "place",
+   "label": "18, Nørre Voldgade, Nørrevold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1358, Danmark",
+   "lat": 55.679775,
+   "lon": 12.567535,
+   "query": "Nørre Voldgade 18, 1358 København K"
+  },
   "Nørrebro Library": {
    "kind": "amenity",
    "label": "Nørrebro Bibliotek, Bragesgade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
@@ -1385,6 +1392,13 @@
    "lat": 55.765293,
    "lon": 12.43448,
    "query": "Skovbrynet Station"
+  },
+  "Skovvej 100, 2635 Ishøj": {
+   "kind": "place",
+   "label": "100, Skovvej, Ishøj, Ishøj Kommune, Region Hovedstaden, 2635, Danmark",
+   "lat": 55.606148,
+   "lon": 12.386328,
+   "query": "Skovvej 100, 2635 Ishøj"
   },
   "Social Brew Kulturtorvet, Kultorvet 9, 1175 København, Copenhagen": {
    "kind": "place",
