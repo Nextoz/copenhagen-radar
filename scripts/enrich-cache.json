@@ -3906,6 +3906,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "d0dd67900910217c19f9": {
+   "address": "",
+   "at": "2026-12-28T20:57:49+00:00",
+   "crowd": "unknown",
+   "expect": "Short timed dates with several singles aged 45-60 at a bar, then optional contact exchange afterwards.",
+   "good_for": [
+    "meet people",
+    "social"
+   ],
+   "id": "d0dd67900910217c19f9",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 175,
+   "setting": "indoor"
+  },
   "d1682c5060ce1a7e047b": {
    "address": "Rådhusstræde 13, 1466 København K",
    "at": "2026-12-06T12:49:47+00:00",
