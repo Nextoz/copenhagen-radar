@@ -2790,6 +2790,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "9b9ea0aa88692379becc": {
+   "address": "",
+   "at": "2026-12-28T14:35:12+00:00",
+   "crowd": "small",
+   "expect": "A home-cooked dinner hosted by a senior in their Copenhagen home. The address is sent after booking; cost is unclear.",
+   "good_for": [
+    "meet people",
+    "food",
+    "community"
+   ],
+   "id": "9b9ea0aa88692379becc",
+   "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "9bdc5868a725ec4d617c": {
    "address": "Gammel Kongevej 22, 1610 København V",
    "at": "2026-11-30T12:37:50+00:00",
@@ -2956,6 +2972,34 @@
    "id": "a4294bec8dea83aa48b8",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "a451893964f9d2b6896b": {
+   "address": "",
+   "at": "2026-12-28T14:35:12+00:00",
+   "crowd": "unknown",
+   "expect": "A tribute concert celebrating David Bowie's would-be 80th birthday, with songs from his career at Drop Inn.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "a451893964f9d2b6896b",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 120,
+   "setting": "indoor"
+  },
+  "a4e0ec739593ae4948cd": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-28T14:35:12+00:00",
+   "crowd": "unknown",
+   "expect": "SYL's opening concert as VEGA reopens its large hall. Listed at Lille VEGA, so check which hall before going.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "a4e0ec739593ae4948cd",
+   "language": "da",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },
