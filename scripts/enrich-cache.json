@@ -32,6 +32,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "00fab475823796e94cfb": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Free game-matching night: come alone or with friends and get paired with other players and a game.",
+   "good_for": [
+    "meet people",
+    "games"
+   ],
+   "id": "00fab475823796e94cfb",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "029264bd647e12a6fe02": {
    "address": "",
    "at": "2026-11-29T17:09:08+00:00",
@@ -78,6 +93,21 @@
    "model": "deepseek-flash",
    "price_dkk": 0,
    "setting": "mixed"
+  },
+  "03c66f9ff9855a650bb8": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Group litter-picking walk on Sunday 3 January, meeting near Christianshavn Metro; split into small teams.",
+   "good_for": [
+    "outdoors",
+    "meet people"
+   ],
+   "id": "03c66f9ff9855a650bb8",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "outdoor"
   },
   "0423244a02e92058193b": {
    "address": "",
@@ -384,6 +414,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "13c0783c8703d647c625": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Free games-industry session on investing in games at Isbergs gata 2. No format details were provided.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "13c0783c8703d647c625",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "143d733c7e4a1f97ee7e": {
    "address": "Refshalevej 6, 1432 København K",
    "at": "2026-11-28T19:15:49+00:00",
@@ -397,6 +442,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "159f88aa88dd257bde5d": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Afternoon session where a few investors take questions from founders directly. Paid entry, 500 DKK.",
+   "good_for": [
+    "networking",
+    "learning"
+   ],
+   "id": "159f88aa88dd257bde5d",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 500,
    "setting": "indoor"
   },
   "17945c69f098552ab7b2": {
@@ -1879,6 +1939,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "62e272bb4baba3531742": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Two-day academic AI and data science conference, 15-16 Jan 2027. The paper abstract deadline has already passed.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "62e272bb4baba3531742",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "unknown"
+  },
   "67e470b61c50753fbb66": {
    "address": "A.C. Meyers Vænge 15, 2450 København SV",
    "at": "2026-11-28T19:15:25+00:00",
@@ -2242,6 +2317,22 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 50,
+   "setting": "indoor"
+  },
+  "7a835c66dae1788733da": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Weekly Thursday language exchange at LUQA in Locke Hotel; all languages welcome, 18+ only.",
+   "good_for": [
+    "meet people",
+    "learning",
+    "networking"
+   ],
+   "id": "7a835c66dae1788733da",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "7cb52e774f6f2ebff2cc": {
@@ -2652,6 +2743,22 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "94cf5cd676c956d4e5f5": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Monthly free pub quiz on the last Wednesday, standard trivia with bar gift card prizes.",
+   "good_for": [
+    "meet people",
+    "quiz",
+    "late night"
+   ],
+   "id": "94cf5cd676c956d4e5f5",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "9632700046ad2d75adbd": {
@@ -4014,6 +4121,22 @@
    "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "d814c7284353f699eb89": {
+   "address": "",
+   "at": "2026-12-29T00:40:35+00:00",
+   "crowd": "unknown",
+   "expect": "Weekly easy run for founders, investors and startup people, followed by networking. Meets at Gammel Strand.",
+   "good_for": [
+    "networking",
+    "outdoors",
+    "meet people"
+   ],
+   "id": "d814c7284353f699eb89",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "outdoor"
   },
   "d852e994e7dfe455c342": {
    "address": "",
