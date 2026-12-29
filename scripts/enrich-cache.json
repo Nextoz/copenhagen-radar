@@ -3263,6 +3263,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "ad01d248126fe3e5a728": {
+   "address": "Østerbrogade 79, 2100 København Ø",
+   "at": "2026-12-29T16:10:38+00:00",
+   "crowd": "unknown",
+   "expect": "Founders show AI demos at a free community evening held at the Østerbro swimming hall.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "ad01d248126fe3e5a728",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "ada5f4c77476c34c9442": {
    "address": "Pilestræde 65, 1112 København K",
    "at": "2026-11-28T19:15:25+00:00",

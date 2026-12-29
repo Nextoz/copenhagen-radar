@@ -1,11 +1,11 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-29T01:16:34+01:00",
- "exported": "2026-12-29T00:40:20+00:00",
- "count": 39,
+ "exported": "2026-12-29T16:10:33+00:00",
+ "count": 40,
  "unplaced": 15,
  "placedByAiAddress": 4,
- "online_or_no_place": 11,
+ "online_or_no_place": 12,
  "events": [
   {
    "id": "cf700396257959af087a",
@@ -1187,6 +1187,37 @@
      "social"
     ],
     "expect": "Short timed dates with several singles aged 45-60 at a bar, then optional contact exchange afterwards.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "ad01d248126fe3e5a728",
+   "title": "Founder's Cut: AI Demo Night",
+   "start": "2027-01-19T15:00:00+01:00",
+   "end": "2027-01-19T18:00:00+01:00",
+   "location": "Østerbro Svømmehal, Østerbrogade 79, København",
+   "lat": 55.7041,
+   "lon": 12.577202,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 90,
+   "pick": true,
+   "category": "community",
+   "summary": "Hosts: Rasmus Møller-Nielsen, Pia Ella Elmegård, Geeta Schmidt, Martin Fischer Nielsen",
+   "why": "Free local AI demos with conversation access offer a strong combination of practical exposure and startup-builder relationships.",
+   "source": "Luma Copenhagen city discovery",
+   "url": "https://luma.com/xy7p031v",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "Founders show AI demos at a free community evening held at the Østerbro swimming hall.",
     "model": "claude-haiku-5-5"
    }
   }

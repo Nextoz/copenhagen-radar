@@ -1722,6 +1722,13 @@
    "lon": 12.570471,
    "query": "Øster Farimagsgade 5a, 1353 København K"
   },
+  "Østerbro Svømmehal, Østerbrogade 79, København": {
+   "kind": "place",
+   "label": "79, Østerbrogade, Indre Østerbro, Østervold, Østerbro, København, Københavns Kommune, Region Østdanmark, 2100, Danmark",
+   "lat": 55.7041,
+   "lon": 12.577202,
+   "query": "Østerbrogade 79, København"
+  },
   "Østerbrogade 103, 2100 København Ø": {
    "kind": "place",
    "label": "103, Østerbrogade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
