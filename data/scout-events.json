@@ -1,73 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-30T03:45:27+01:00",
- "exported": "2026-12-30T21:33:52+00:00",
- "count": 41,
- "unplaced": 15,
- "placedByAiAddress": 4,
- "online_or_no_place": 13,
+ "fetched": "2026-12-31T00:07:59+01:00",
+ "exported": "2026-12-30T23:30:29+00:00",
+ "count": 45,
+ "unplaced": 16,
+ "placedByAiAddress": 6,
+ "online_or_no_place": 12,
  "events": [
-  {
-   "id": "20833be7d7fcf6b9a777",
-   "title": "Drop Inn Jazz Jam – The NYE Session",
-   "start": "2026-12-30T21:00:00+01:00",
-   "end": null,
-   "location": "Drop inn",
-   "lat": 55.6764,
-   "lon": 12.573329,
-   "placedBy": "place",
-   "cost": "Free",
-   "score": 0,
-   "pick": false,
-   "category": "music",
-   "summary": "Sidste onsdag hver måned danner Drop Inn ramme for et brag af en jazz jam, når værterne Elias og Mads inviterer specielle gæster med til at åbne jammet. Hver aften […] \\n",
-   "why": "Sidste onsdag hver måned danner Drop Inn ramme for et brag af en jazz jam, når værterne Elias og Mads inviterer specielle gæster med til at åbne jammet.",
-   "source": "Drop Inn",
-   "url": "https://drop-inn.dk/event/drop-inn-jazz-jam-the-jule-session/",
-   "ai": {
-    "setting": "indoor",
-    "language": "mixed",
-    "price_dkk": 0,
-    "crowd": "small",
-    "good_for": [
-     "live music",
-     "late night",
-     "meet people"
-    ],
-    "expect": "New Year's Eve jazz jam at Drop Inn with the regular hosts and special guests joining in.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "333daafb728a7676d1bc",
-   "title": "Action painting and cocktails",
-   "start": "2026-12-31T17:00:00+01:00",
-   "end": "2026-12-31T20:00:00+01:00",
-   "location": "Bien Contemporary, Vester Voldgade 8, København",
-   "lat": 55.677861,
-   "lon": 12.566673,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 87,
-   "pick": true,
-   "category": "poetry",
-   "summary": "Meetup group: Bien Contemporary. Join Bien Contemporary for a unique evening of creativity where painting meets cocktails! Unleash your artistic side in a relaxed and social atmosphere, perfect for both beginners and experienced artists. Sip on delightful cocktails while our talented instructors gui",
-   "why": "Guided painting with mingling closely resembles a previously approved creative social outing.",
-   "source": "Meetup search: open mic poetry",
-   "url": "https://www.meetup.com/399e6f90-c903-4d4e-9aa1-9c28cfce4ecc/events/317790152/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "meet people",
-     "food"
-    ],
-    "expect": "Guided painting session with cocktails in a relaxed setting, suitable for beginners and experienced artists.",
-    "model": "claude-haiku-5-5"
-   }
-  },
   {
    "id": "b339c521727f80e1bff2",
    "title": "Booked pitch - paid: 10 kr - 8 vs 8 - HOLMEN IDRÆTSANLÆG - Outside AG",
@@ -99,6 +38,36 @@
    }
   },
   {
+   "id": "23c69175fca436954fa2",
+   "title": "Social Saturdays – IN NØRREBRO",
+   "start": "2027-01-02T14:00:00+01:00",
+   "end": "2027-01-02T18:00:00+01:00",
+   "location": "Bastard Café Nørrebro",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": true,
+   "category": "community",
+   "summary": "Easy Games. New People. Good Vibes. Social Saturday at Bastard Café Nørrebro is your weekly dose of connection and fun. We keep it super simple:• Walk in• Get matched with a friendly group• Learn a fun, fast, easy game in two minutes• Laugh, play, and meet great people Our Gurus are there to help yo",
+   "why": "Group matching and host-supported easy games make this a concrete, low-pressure way to meet people alone.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/social-saturdays-in-norrebro-3/2027-01-02/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "food"
+    ],
+    "expect": "Walk-in social games session where you are matched with a group and taught a quick game.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "b1355af45a484711bb02",
    "title": "GRASP on the Ice! ⛸️❄️",
    "start": "2027-01-03T11:30:00+01:00",
@@ -108,11 +77,11 @@
    "lon": 12.596816,
    "placedBy": "place",
    "cost": "Free",
-   "score": 52,
+   "score": 54,
    "pick": false,
    "category": "community",
    "summary": "Evenimente românești și inițiative ale comunității din Copenhaga, toate într-un singur loc. De la cultură și networking la concerte și ieșiri între prieteni - descoperă ce se întâmplă prin oraș! · Hosts: GRASP Copenhagen",
-   "why": "A small skating outing could support social connection, but community and language fit are uncertain.",
+   "why": "Small local skating gathering could support social connection, but community and language fit are unclear and a previous GRASP gathering received a Skip.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/eywh260q",
    "ai": {
@@ -126,6 +95,36 @@
      "community"
     ],
     "expect": "Romanian-speaking community gathering in Copenhagen with an ice-skating theme. Free to attend.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "00fab475823796e94cfb",
+   "title": "Monday Matchup – in NØRREBRO",
+   "start": "2027-01-04T16:00:00+01:00",
+   "end": "2027-01-04T20:00:00+01:00",
+   "location": "Bastard Café Nørrebro",
+   "lat": 55.702561,
+   "lon": 12.540157,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 85,
+   "pick": true,
+   "category": "community",
+   "summary": "Looking for people to play with? We’ve got you. Come alone or bring a friend and our Game Gurus will match you with other players and introduce a game. If you arrive as a big group, expect to be split up, it’s part of the fun. Free event. Suitable for everyone. 📍 Bastard Cafe Nørrebro, […] \\n",
+   "why": "Free hosted player matching provides a clear invitation to arrive alone and join a social group.",
+   "source": "Bastard Café Events Calendar",
+   "url": "https://bastardcafe.dk/event/monday-matchup-in-huset-2-2/2027-01-04/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "games"
+    ],
+    "expect": "Free game-matching night: come alone or with friends and get paired with other players and a game.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -253,6 +252,36 @@
    }
   },
   {
+   "id": "87540a971a23acea100a",
+   "title": "Coffee Talk",
+   "start": "2027-01-05T19:30:00+01:00",
+   "end": null,
+   "location": "Bertels Kager Frederiksberg, Falkoner Alle 54, Frederiksberg",
+   "lat": 55.683541,
+   "lon": 12.53684,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "poetry",
+   "summary": "Meetup group: Coffee Talk. Fulfillment. Joy. – Do you know what it is? Do you feel it now? Many of us are living lives that have “just sort of happened”. We had a dream, a vision (maybe we still do) for what we wanted our lives to look like. Somewhere along the way, life took over and something else",
+   "why": "Meetup group: Coffee Talk.",
+   "source": "Meetup search: spoken word",
+   "url": "https://www.meetup.com/grow-deep-meetup/events/318021865/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "networking"
+    ],
+    "expect": "A coffee meetup at Bertels Kager Frederiksberg for conversation about purpose and what makes life fulfilling.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "e757d4bd8f1322a46f0d",
    "title": "Book Club",
    "start": "2027-01-06T15:00:00+01:00",
@@ -286,17 +315,17 @@
    "id": "58c88bb0850e7f1f5e31",
    "title": "Let's study Poker together",
    "start": "2027-01-06T18:00:00+01:00",
-   "end": null,
+   "end": "2027-01-06T22:00:00+01:00",
    "location": "BarrDrew, Frederiksborggade 29,, Copenhagen",
    "lat": 55.68499,
    "lon": 12.567748,
    "placedBy": "place",
    "cost": "30 DKK",
-   "score": 0,
-   "pick": false,
+   "score": 88,
+   "pick": true,
    "category": "poetry",
    "summary": "Meetup group: Zero Stakes Poker Copenhagen. ♠️ **Poker Night at BarrDrew** Wanna play and learn more about poker strategies? We play Texas Hold'em cash game with play money. So we are not a casino. **Price** 🎫 **30dkk** for the early purchase - until 1 week before the event **50dkk** less than 1 wee",
-   "why": "Meetup group: Zero Stakes Poker Copenhagen.",
+   "why": "Play-money poker with strategy discussion closely matches the recent explicit Go for a Zero Stakes Poker event and offers structured social interaction.",
    "source": "Meetup search: spoken word",
    "url": "https://www.meetup.com/zero-stakes-poker-copenhagen/events/317689257/",
    "ai": {
@@ -310,6 +339,37 @@
      "late night"
     ],
     "expect": "Play-money Texas Hold'em cash game for learning poker strategy; not a casino.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "5f747d55841538dbcc75",
+   "title": "AI Afterhours",
+   "start": "2027-01-06T18:00:00+01:00",
+   "end": "2027-01-06T21:00:00+01:00",
+   "location": "Anker Engelunds Vej 1, Bygning 101A, Lundtofte",
+   "lat": 55.786454,
+   "lon": 12.516299,
+   "placedBy": "ai-address",
+   "cost": "Free",
+   "score": 65,
+   "pick": false,
+   "category": "literature",
+   "summary": "A student hub at DTU to explore AI through real projects, events and conferences. · Hosts: DTU AI CLUB",
+   "why": "Local free AI gathering is plausible, but student-oriented positioning and no concrete agenda do not establish practitioner-level value.",
+   "source": "Luma search: book club",
+   "url": "https://luma.com/jw6e0xfk",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "A DTU student hub meetup for exploring AI through projects, events and conferences.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -341,6 +401,37 @@
      "meet people"
     ],
     "expect": "Weekly open jam for anyone who plays or sings, starting with a set from the house band.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "db2259a8dd16f0949167",
+   "title": "Outdoor 8v8 Football @ Holmens idrætsanlæg - 10 kr - booked pitch",
+   "start": "2027-01-06T20:15:00+01:00",
+   "end": "2027-01-06T22:30:00+01:00",
+   "location": "Holmens Idrætsanlæg",
+   "lat": 55.676602,
+   "lon": 12.603394,
+   "placedBy": "place",
+   "cost": "10 DKK",
+   "score": 60,
+   "pick": false,
+   "category": "community",
+   "summary": "MUSC - Meetup Sports Copenhagen Booked pitch at Holmen. Pitch is booked until 22.30 💰 **Cost:** 10 kr Mobilepay: 9539SH Revolut: [revolut.me/frederwnn](https://revolut.me/frederwnn) Or bring Cash \\\\*Event begins at 20:15 * You must sign out no later than 9:00 same day \\\\*Spots are non-transferable (",
+   "why": "Cheap team football offers social participation, but football interest and suitability for relaxed conversation are unestablished.",
+   "source": "MUSC Meetup Sports Copenhagen (Meetup)",
+   "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317864488/",
+   "ai": {
+    "setting": "outdoor",
+    "language": "en",
+    "price_dkk": 10,
+    "crowd": "small",
+    "good_for": [
+     "sports",
+     "meet people",
+     "outdoors"
+    ],
+    "expect": "Booked outdoor 8-a-side football at Holmen; 10 kr per player, pay via MobilePay, Revolut or cash.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -524,6 +615,35 @@
    }
   },
   {
+   "id": "b2c778370ab88ee721bc",
+   "title": "Oplev SYL til åbningskoncert i VEGA. Køb billetter her.",
+   "start": "2027-01-08T18:00:00+01:00",
+   "end": null,
+   "location": "Lille VEGA, Copenhagen",
+   "lat": 55.667996,
+   "lon": 12.544246,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "music",
+   "summary": "Oplev SYL når de åbner Store VEGA med et brag. Køb billetter via vega.dk, All Things Live og Ticketmaster.",
+   "why": "Oplev SYL når de åbner Store VEGA med et brag.",
+   "source": "Scout Brain explorer",
+   "url": "https://vega.dk/event/syl-2027-01-08",
+   "ai": {
+    "setting": "indoor",
+    "language": "da",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "live music"
+    ],
+    "expect": "An opening-night concert with SYL at VEGA. Tickets are sold via vega.dk, All Things Live and Ticketmaster.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "538841b8fdffd97b16a7",
    "title": "VEGAs Åbningskoncert 2027: SYL (DK)",
    "start": "2027-01-08T20:00:00+01:00",
@@ -614,37 +734,6 @@
    }
   },
   {
-   "id": "c840aaeab8424bbde22e",
-   "title": "Kreaklubben",
-   "start": "2027-01-09T12:30:00+01:00",
-   "end": "2027-01-09T15:30:00+01:00",
-   "location": "Korsgade 19, Korsgade 19, 2200 København, Denmark, København",
-   "lat": 55.685334,
-   "lon": 12.557255,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 83,
-   "pick": true,
-   "category": "poetry",
-   "summary": "Meetup group: Tuesday Foodclub and other events. Come and join us for a creative afternoon <3 We will have some basic materials like pencils, watercolors and paper. This is supported by **Nørrebro Lokaludvalg.** From 13:00 to 14:00 will over offer some watercolor or drawing exercises for those who w",
-   "why": "Affordable, relaxed creative afternoon provides sustained social contact through shared activities.",
-   "source": "Meetup search: poetry",
-   "url": "https://www.meetup.com/copenhagen-social-meetup-group/events/317786085/",
-   "ai": {
-    "setting": "indoor",
-    "language": "unknown",
-    "price_dkk": null,
-    "crowd": "small",
-    "good_for": [
-     "meet people",
-     "food",
-     "learning"
-    ],
-    "expect": "Informal creative afternoon with basic art materials and optional watercolour or drawing exercises.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "257c404979852fbbc109",
    "title": "Frederiksberg Toastmasters: Explore and enhance your leadership skills",
    "start": "2027-01-09T13:00:00+01:00",
@@ -690,7 +779,7 @@
    "category": "poetry",
    "summary": "Meetup group: MIY (Make It Yourself) SOCIAL CLUB. Rendez-vous for a cozy afternoon enjoying hot chocolate, journaling your way into 2027 (with guided prompts) Your ticket includes: ✿ A journal ✿ A pen ✿ A hot chocolate /275 DKK",
    "why": "Meetup group: MIY (Make It Yourself) SOCIAL CLUB.",
-   "source": "Meetup search: poetry",
+   "source": "Meetup search: open mic poetry",
    "url": "https://www.meetup.com/miy-make-it-yourself-social-club/events/317851380/",
    "ai": {
     "setting": "indoor",
@@ -1034,6 +1123,37 @@
      "meet people"
     ],
     "expect": "The final of the Copenhagen Poetry Slam Championship, with spoken-word finalists, team slammers and guest acts. Price not listed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "486e702161014c2eb053",
+   "title": "🌲 Winter Forest Escape – Exploring Hareskoven ❄️",
+   "start": "2027-01-16T09:00:00+01:00",
+   "end": "2027-01-16T13:30:00+01:00",
+   "location": "Nørreport Station, Nørre Voldgade 80A, 1358 København, Denmark, København",
+   "lat": 55.682964,
+   "lon": 12.571974,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": true,
+   "category": "poetry",
+   "summary": "Meetup group: Rainbow 🌈 CPH Group. Fancy escaping the city for a few hours and enjoying some fresh winter air? ​ Join us for a relaxed winter walk through Hareskoven, one of the beautiful forests just outside Copenhagen! ​ We’ll meet at Nørreport Station and take the S-train together to Hareskov, wh",
+   "why": "A relaxed local forest walk with shared transport and explicit conversation time provides a concrete opportunity for social connection.",
+   "source": "Meetup search: poetry",
+   "url": "https://www.meetup.com/rainbow-cph-group/events/317393575/",
+   "ai": {
+    "setting": "mixed",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "outdoors",
+     "meet people",
+     "walking"
+    ],
+    "expect": "A relaxed winter walk through Hareskoven forest, meeting at Nørreport and taking the S-train together.",
     "model": "claude-haiku-5-5"
    }
   },

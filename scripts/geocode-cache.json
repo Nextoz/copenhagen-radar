@@ -119,6 +119,13 @@
    "lon": 12.591758,
    "query": "Amagerfælledvej 108, København"
   },
+  "Anker Engelunds Vej 1, 2800 Kongens Lyngby": {
+   "kind": "tertiary",
+   "label": "Anker Engelunds Vej, Fuglevad, Lundtofte, Kongens Lyngby, Lyngby-Taarbæk Kommune, Region Østdanmark, 2800, Danmark",
+   "lat": 55.786454,
+   "lon": 12.516299,
+   "query": "Anker Engelunds Vej 1, 2800 Kongens Lyngby"
+  },
   "Arne Jacobsens Allé 12, København": {
    "kind": "place",
    "label": "12, Arne Jacobsens Allé, Våren, Ørestad, København, Københavns Kommune, Region Hovedstaden, 2300, Danmark",
@@ -1239,6 +1246,13 @@
    "lon": 12.57205,
    "query": "Nørregade 1, København"
   },
+  "Nørreport Station, Nørre Voldgade 80A, 1358 København, Denmark, København": {
+   "kind": "place",
+   "label": "80A, Nørre Voldgade, Nørrevold, Indre By, København, Københavns Kommune, Region Østdanmark, 1358, Danmark",
+   "lat": 55.682964,
+   "lon": 12.571974,
+   "query": "Nørre Voldgade 80A, 1358 København"
+  },
   "Oficina Mejeriet": {
    "kind": "amenity",
    "label": "Oficina Mejeriet, Rentemestervej, Bispebjerg, København, Københavns Kommune, Region Hovedstaden, 2400, Danmark",
@@ -1759,6 +1773,7 @@
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-09T14:52:45+00:00",
   "Altitude Meetings": "2026-12-06T12:50:21+00:00",
+  "Anker Engelunds Vej 1, Bygning 101A, Lundtofte": "2026-12-30T23:30:58+00:00",
   "Applebys Pl. 7, København": "2026-12-05T13:40:39+00:00",
   "Auditorium 35-01-06, Building 35, City Campus, KU": "2026-12-06T13:13:24+00:00",
   "Banking Circle": "2026-12-06T13:13:18+00:00",

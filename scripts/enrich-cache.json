@@ -1422,6 +1422,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "486e702161014c2eb053": {
+   "address": "",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "unknown",
+   "expect": "A relaxed winter walk through Hareskoven forest, meeting at Nørreport and taking the S-train together.",
+   "good_for": [
+    "outdoors",
+    "meet people",
+    "walking"
+   ],
+   "id": "486e702161014c2eb053",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "mixed"
+  },
   "48d6ad627bbce00dfcc7": {
    "address": "",
    "at": "2026-12-03T18:49:58+00:00",
@@ -1954,6 +1970,22 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "5f747d55841538dbcc75": {
+   "address": "Anker Engelunds Vej 1, 2800 Kongens Lyngby",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "unknown",
+   "expect": "A DTU student hub meetup for exploring AI through projects, events and conferences.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "5f747d55841538dbcc75",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "5fd16c0b6aabccb1c113": {
@@ -2575,6 +2607,21 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "87540a971a23acea100a": {
+   "address": "",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "unknown",
+   "expect": "A coffee meetup at Bertels Kager Frederiksberg for conversation about purpose and what makes life fulfilling.",
+   "good_for": [
+    "meet people",
+    "networking"
+   ],
+   "id": "87540a971a23acea100a",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "88b68b49eb1a69b04e72": {
@@ -3508,6 +3555,20 @@
    "price_dkk": 50,
    "setting": "indoor"
   },
+  "b2c778370ab88ee721bc": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "unknown",
+   "expect": "An opening-night concert with SYL at VEGA. Tickets are sold via vega.dk, All Things Live and Ticketmaster.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "b2c778370ab88ee721bc",
+   "language": "da",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "b339c521727f80e1bff2": {
    "address": "",
    "at": "2026-12-30T03:10:35+00:00",
@@ -4353,6 +4414,22 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "db2259a8dd16f0949167": {
+   "address": "",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "small",
+   "expect": "Booked outdoor 8-a-side football at Holmen; 10 kr per player, pay via MobilePay, Revolut or cash.",
+   "good_for": [
+    "sports",
+    "meet people",
+    "outdoors"
+   ],
+   "id": "db2259a8dd16f0949167",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 10,
+   "setting": "outdoor"
+  },
   "db2695e1f85f29e6f629": {
    "address": "Gammel Strand, 1200 København K",
    "at": "2026-12-09T20:21:50+00:00",
@@ -4925,6 +5002,21 @@
    "language": "da",
    "model": "deepseek-flash",
    "price_dkk": 0,
+   "setting": "indoor"
+  },
+  "fcc50a1c931a08820335": {
+   "address": "",
+   "at": "2026-12-30T23:30:47+00:00",
+   "crowd": "unknown",
+   "expect": "A casual meetup at a bookcafe to discuss practical philosophy. No description is given, so details are unclear.",
+   "good_for": [
+    "learning",
+    "meet people"
+   ],
+   "id": "fcc50a1c931a08820335",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
    "setting": "indoor"
   },
   "fced271551f661893f2d": {
