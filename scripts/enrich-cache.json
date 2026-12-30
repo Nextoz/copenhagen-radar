@@ -779,6 +779,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "275edbc9c878a2535d33": {
+   "address": "Gammel Strand 28, 1202 København K",
+   "at": "2026-12-30T19:31:05+00:00",
+   "crowd": "unknown",
+   "expect": "A free hands-on hackathon testing and building with AI tools, ending with a short sharing session.",
+   "good_for": [
+    "learning",
+    "networking",
+    "meet people"
+   ],
+   "id": "275edbc9c878a2535d33",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "indoor"
+  },
   "2acdebd1c0efea3a73d4": {
    "address": "Sydområdet 4B, 1440 København K",
    "at": "2026-11-28T19:15:49+00:00",
@@ -2349,6 +2365,21 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "781ab10af6b0c31ca3c2": {
+   "address": "Julius Thomsens Gade 1, 1557 København V",
+   "at": "2026-12-30T19:31:05+00:00",
+   "crowd": "unknown",
+   "expect": "A death metal concert by the US band at Pumpehuset, Wednesday 20 January 2027 at 19:30. Price not listed.",
+   "good_for": [
+    "live music",
+    "late night"
+   ],
+   "id": "781ab10af6b0c31ca3c2",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "78b53a90c39296439fa3": {
    "address": "Rådhusstræde 13, 1466 København K",
    "at": "2026-11-28T19:15:38+00:00",
@@ -2911,6 +2942,22 @@
    "language": "en",
    "model": "deepseek-flash",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "9ab751496bcbc9051973": {
+   "address": "Frederiksborggade 29, 1360 København K",
+   "at": "2026-12-30T19:31:05+00:00",
+   "crowd": "unknown",
+   "expect": "A casual Texas Hold'em cash game played with play money at a bar, with strategy talk. Early tickets 30 DKK.",
+   "good_for": [
+    "meet people",
+    "late night",
+    "learning"
+   ],
+   "id": "9ab751496bcbc9051973",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 30,
    "setting": "indoor"
   },
   "9b19f1419976822ff93f": {

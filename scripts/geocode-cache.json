@@ -595,6 +595,13 @@
    "lon": 12.579199,
    "query": "Gammel Strand 26, København"
   },
+  "Gammel Strand 28, København": {
+   "kind": "place",
+   "label": "28, Gammel Strand, Gammelholm, Indre By, København, Københavns Kommune, Region Østdanmark, 1202, Danmark",
+   "lat": 55.677866,
+   "lon": 12.579094,
+   "query": "Gammel Strand 28, København"
+  },
   "Gammel Strand 44": {
    "kind": "place",
    "label": "44, Gammel Strand, Gammelholm, Indre By, København, Københavns Kommune, Region Hovedstaden, 1202, Danmark",
@@ -1322,6 +1329,13 @@
    "lat": 55.675785,
    "lon": 12.567133,
    "query": "Proud Mary Pub Copenhagen"
+  },
+  "Pumpehuset": {
+   "kind": "amenity",
+   "label": "Pumpehuset, Studiestræde, Vestervold, Kødbyen, København, Københavns Kommune, Region Østdanmark, 1554, Danmark",
+   "lat": 55.677262,
+   "lon": 12.564445,
+   "query": "Pumpehuset"
   },
   "Pumpehuset, Rysensteensgade 9, København V": {
    "kind": "amenity",
