@@ -1,43 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-30T03:45:27+01:00",
- "exported": "2026-12-30T20:00:23+00:00",
- "count": 42,
+ "exported": "2026-12-30T21:33:52+00:00",
+ "count": 41,
  "unplaced": 15,
  "placedByAiAddress": 4,
  "online_or_no_place": 13,
  "events": [
-  {
-   "id": "f8717025653318b2546d",
-   "title": "Outdoor 8v8 Football @ Holmens idrætsanlæg - 10 kr - booked pitch",
-   "start": "2026-12-30T20:15:00+01:00",
-   "end": "2026-12-30T22:30:00+01:00",
-   "location": "Holmens Idrætsanlæg",
-   "lat": 55.676602,
-   "lon": 12.603394,
-   "placedBy": "place",
-   "cost": "10 DKK",
-   "score": 65,
-   "pick": false,
-   "category": "community",
-   "summary": "MUSC - Meetup Sports Copenhagen Booked pitch at Holmen. Pitch is booked until 22.30 💰 **Cost:** 10 kr Mobilepay: 9539SH Revolut: [revolut.me/frederwnn](https://revolut.me/frederwnn) Or bring Cash \\\\*Event begins at 20:15 * You must sign out no later than 9:00 same day \\\\*Spots are non-transferable (",
-   "why": "Cheap team sport could support belonging, but football interest is unestablished and the format emphasizes punctual competitive participation.",
-   "source": "MUSC Meetup Sports Copenhagen (Meetup)",
-   "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317779470/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": 10,
-    "crowd": "small",
-    "good_for": [
-     "sports",
-     "meet people",
-     "outdoors"
-    ],
-    "expect": "Evening 8v8 outdoor football from 20:15 on a pitch booked until 22:30. 10 kr, sign-out required the same day.",
-    "model": "claude-haiku-5-5"
-   }
-  },
   {
    "id": "20833be7d7fcf6b9a777",
    "title": "Drop Inn Jazz Jam – The NYE Session",
