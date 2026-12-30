@@ -654,6 +654,22 @@
    "price_dkk": 0,
    "setting": "unknown"
   },
+  "23098521ae3809ccfabd": {
+   "address": "Strandlodsvej 11e, 2300 København S",
+   "at": "2026-12-30T03:10:35+00:00",
+   "crowd": "small",
+   "expect": "An hour of focused co-working for writers at a café. All levels welcome, and nobody reads what you write.",
+   "good_for": [
+    "meet people",
+    "learning",
+    "coworking"
+   ],
+   "id": "23098521ae3809ccfabd",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "23469188d38c33c18f99": {
    "address": "Kultorvet 9, 1175 København K",
    "at": "2026-12-03T18:49:58+00:00",
@@ -819,6 +835,20 @@
    ],
    "id": "2b76733e32c335b597bf",
    "language": "unknown",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "2c083fb20dc326e73e03": {
+   "address": "Enghavevej 40, 1674 København V",
+   "at": "2026-12-30T03:10:35+00:00",
+   "crowd": "large",
+   "expect": "Danish political satire band Magtens Korridorer plays its 30th concert at VEGA. Tickets via vega.dk or Ticketmaster.",
+   "good_for": [
+    "live music"
+   ],
+   "id": "2c083fb20dc326e73e03",
+   "language": "da",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
@@ -3431,6 +3461,21 @@
    "price_dkk": 50,
    "setting": "indoor"
   },
+  "b339c521727f80e1bff2": {
+   "address": "",
+   "at": "2026-12-30T03:10:35+00:00",
+   "crowd": "small",
+   "expect": "Paid 8v8 outdoor football on a booked pitch at Holmen. The listing gives few other details.",
+   "good_for": [
+    "sports",
+    "meet people"
+   ],
+   "id": "b339c521727f80e1bff2",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 10,
+   "setting": "outdoor"
+  },
   "b36225ccc0d81887d206": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -4773,6 +4818,22 @@
    "model": "deepseek-flash",
    "price_dkk": null,
    "setting": "indoor"
+  },
+  "f8717025653318b2546d": {
+   "address": "",
+   "at": "2026-12-30T03:10:35+00:00",
+   "crowd": "small",
+   "expect": "Evening 8v8 outdoor football from 20:15 on a pitch booked until 22:30. 10 kr, sign-out required the same day.",
+   "good_for": [
+    "sports",
+    "meet people",
+    "outdoors"
+   ],
+   "id": "f8717025653318b2546d",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 10,
+   "setting": "outdoor"
   },
   "faad6a79a0ebc972b124": {
    "address": "",
