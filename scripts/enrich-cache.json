@@ -520,6 +520,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "1a34b9333e48d2acdd76": {
+   "address": "",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Paid masterclass on founding an AI-native startup, run by TechWomen DK; tickets via Billetto.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "1a34b9333e48d2acdd76",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "1b891a8393039bafc7ca": {
    "address": "",
    "at": "2026-11-28T19:15:54+00:00",
@@ -1667,6 +1682,22 @@
    "price_dkk": null,
    "setting": "indoor"
   },
+  "529fe27662f37375c149": {
+   "address": "Ålborggade 20, København",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Book club reading Bleak House in 10-chapter blocks at a taproom; all welcome, even if you miss sessions.",
+   "good_for": [
+    "books",
+    "meet people",
+    "late night"
+   ],
+   "id": "529fe27662f37375c149",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
   "532d7058b4efbc9ef5f8": {
    "address": "Jernbane Allé 38, 2720 Vanløse",
    "at": "2026-12-09T20:21:50+00:00",
@@ -1957,6 +1988,21 @@
    "price_dkk": 0,
    "setting": "indoor"
   },
+  "5d10d00d9543ed4769b9": {
+   "address": "",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Free career-focused tech event in Malmö; the listing has no description beyond its title.",
+   "good_for": [
+    "learning",
+    "networking"
+   ],
+   "id": "5d10d00d9543ed4769b9",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
   "5d4e496257f06b3d0155": {
    "address": "Læderstræde 20, 1201 København K",
    "at": "2026-11-28T19:15:49+00:00",
@@ -2151,6 +2197,22 @@
    "language": "en",
    "model": "claude-haiku-5-5",
    "price_dkk": null,
+   "setting": "indoor"
+  },
+  "6a01878fb6a412ef0c88": {
+   "address": "Pilestræde 41, København K",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Free hackathon in central Copenhagen; the listing has no agenda, so check details first.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "6a01878fb6a412ef0c88",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
    "setting": "indoor"
   },
   "6a8c70b027f4d308f126": {
@@ -4474,6 +4536,38 @@
    "id": "dd63b7dd59382b03fe9a",
    "language": "en",
    "model": "deepseek-flash",
+   "price_dkk": null,
+   "setting": "indoor"
+  },
+  "dda0e3a1b57ec37a8588": {
+   "address": "",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Free community meetup for developers building with Claude, hosted by a local ambassador.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "dda0e3a1b57ec37a8588",
+   "language": "en",
+   "model": "claude-haiku-5-5",
+   "price_dkk": 0,
+   "setting": "unknown"
+  },
+  "de36aca4603e38db8e9c": {
+   "address": "Struenseegade 9, København N",
+   "at": "2027-01-01T20:38:53+00:00",
+   "crowd": "unknown",
+   "expect": "Evening of SEO talks on AI-native content workflows, with drinks and networking.",
+   "good_for": [
+    "networking",
+    "learning",
+    "meet people"
+   ],
+   "id": "de36aca4603e38db8e9c",
+   "language": "en",
+   "model": "claude-haiku-5-5",
    "price_dkk": null,
    "setting": "indoor"
   },

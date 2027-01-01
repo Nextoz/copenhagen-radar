@@ -637,6 +637,13 @@
    "lon": 12.58386,
    "query": "Adelgade 5-7, Copenhagen"
   },
+  "Gentofte, Denmark": {
+   "kind": "railway",
+   "label": "Gentofte, Smakkedalen, Gentofte, Jægersborg, Gentofte Kommune, Region Østdanmark, 2820, Danmark",
+   "lat": 55.753595,
+   "lon": 12.541436,
+   "query": "Gentofte, Denmark"
+  },
   "Gloria Biograf": {
    "kind": "amenity",
    "label": "Gloria, Rådhuspladsen, Vestervold, Kødbyen, København, Københavns Kommune, Region Hovedstaden, 1550, Danmark",
@@ -1288,6 +1295,13 @@
    "lon": 12.599663,
    "query": "Papirøen 25, København"
   },
+  "Pilestræde 41, København": {
+   "kind": "place",
+   "label": "41, Pilestræde, Gammelholm, Indre By, København, Københavns Kommune, Region Østdanmark, 1112, Danmark",
+   "lat": 55.681097,
+   "lon": 12.579369,
+   "query": "Pilestræde 41, København"
+  },
   "Pilestræde 61, 1112 København K, Danmark": {
    "kind": "place",
    "label": "61, Pilestræde, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1112, Danmark",
@@ -1547,6 +1561,13 @@
    "lon": 12.621475,
    "query": "Strandlodsvej 11e, 2300 København S"
   },
+  "Struenseegade 9": {
+   "kind": "place",
+   "label": "9, Struenseegade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Østdanmark, 2200, Danmark",
+   "lat": 55.686856,
+   "lon": 12.550479,
+   "query": "Struenseegade 9"
+  },
   "Struenseegade 9, 3th, København": {
    "kind": "place",
    "label": "9, Struenseegade, De Gamles By, Nørrebro, København, Københavns Kommune, Region Hovedstaden, 2200, Danmark",
@@ -1694,6 +1715,13 @@
    "lon": 12.615711,
    "query": "Wibrandtsvej 4, 2300 København S"
   },
+  "Zoku Copenhagen": {
+   "kind": "tourism",
+   "label": "Zoku Copenhagen, Amagerfælledvej, Islands Brygge, Amagerbro, København, Københavns Kommune, Region Østdanmark, 2300, Dan",
+   "lat": 55.656613,
+   "lon": 12.59188,
+   "query": "Zoku Copenhagen"
+  },
   "Ålborggade 20, 2100 København Ø": {
    "kind": "place",
    "label": "20, Ålborggade, Indre Østerbro, Østerbro, København, Københavns Kommune, Region Hovedstaden, 2100, Danmark",
@@ -1769,7 +1797,7 @@
   "43 Nrre Søgade": "2026-11-28T19:13:54+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking)": "2026-12-28T14:35:21+00:00",
   "A local senior's home in Copenhagen (address shared by email after booking), Copenhagen, Copenhagen": "2026-12-22T01:31:38+00:00",
-  "ARKEN Museum for Samtidskunst": "2026-12-24T23:29:32+00:00",
+  "ARKEN Museum for Samtidskunst": "2027-01-01T20:39:13+00:00",
   "Ahmedabad, India": "2026-11-28T19:14:12+00:00",
   "Allhelgona kyrkogata 8": "2026-12-09T14:52:45+00:00",
   "Altitude Meetings": "2026-12-06T12:50:21+00:00",
@@ -1791,7 +1819,7 @@
   "Fireplace Lounge, Pilestræde 65, 1112, Copenhagen": "2026-12-06T12:49:53+00:00",
   "Folkestedet": "2026-12-24T15:52:14+00:00",
   "Foran det Kongelige Teater, Kongens Nytorv 9": "2026-12-01T08:43:44+00:00",
-  "Gammel Strand Metro Station": "2026-12-24T15:52:09+00:00",
+  "Gammel Strand Metro Station": "2027-01-01T20:39:05+00:00",
   "Ghost Ship Games": "2026-12-10T07:13:18+00:00",
   "H15 Scene & Studio": "2026-12-02T14:44:40+00:00",
   "Haifagade 3, 2150 København N": "2026-11-28T19:17:52+00:00",
@@ -1800,7 +1828,7 @@
   "IDA Conference": "2026-12-27T10:43:23+00:00",
   "IDA Vestre Havnepromenade 9, 3. Sal, 9000 Aalborg": "2026-11-28T19:14:24+00:00",
   "Insel Hiddensee Strandhotel Vitte": "2026-11-28T19:14:05+00:00",
-  "Isbergs gata 2": "2026-12-24T15:52:04+00:00",
+  "Isbergs gata 2": "2027-01-01T20:39:11+00:00",
   "Jorcks Bistro (kantine og mødecenter)": "2026-12-09T14:52:38+00:00",
   "Kasada Café, Strandlodsvej 11e, 2300, Copenhagen": "2026-12-30T03:10:39+00:00",
   "København SV, København SV, 2450 København, Denmark, København": "2026-12-05T13:40:36+00:00",
@@ -1830,7 +1858,7 @@
   "Tivoli Concert Hall": "2026-12-01T11:59:38+00:00",
   "Tivoli Hotel & Congress Center": "2026-12-07T13:30:07+00:00",
   "Urban Camper Hostel & Bar": "2026-12-09T05:14:43+00:00",
-  "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2026-12-24T15:52:02+00:00",
+  "Urban Camper Hostel & Bar, Lygten 2C, 2400 Nordvest, Copenhagen": "2027-01-01T20:39:02+00:00",
   "Vestre Havnepromenade 9, 9000 Aalborg": "2026-11-28T19:16:12+00:00",
   "Webinar · Online": "2026-12-28T14:35:17+00:00",
   "X-Lab – Makerspace at LTH": "2026-12-09T05:14:41+00:00",

@@ -1,9 +1,9 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2026-12-31T00:07:59+01:00",
- "exported": "2026-12-30T23:30:29+00:00",
- "count": 45,
- "unplaced": 16,
+ "exported": "2027-01-01T20:38:36+00:00",
+ "count": 50,
+ "unplaced": 17,
  "placedByAiAddress": 6,
  "online_or_no_place": 12,
  "events": [
@@ -1368,6 +1368,160 @@
      "late night"
     ],
     "expect": "A death metal concert by the US band at Pumpehuset, Wednesday 20 January 2027 at 19:30. Price not listed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "dda0e3a1b57ec37a8588",
+   "title": "Copenhagen | Claude Code for Developers",
+   "start": "2027-01-21T17:00:00+01:00",
+   "end": "2027-01-21T20:00:00+01:00",
+   "location": "Gentofte, Denmark",
+   "lat": 55.753595,
+   "lon": 12.541436,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 97,
+   "pick": false,
+   "category": "community",
+   "summary": "Claude Community Events are supported by Anthropic and hosted globally by Claude Community Ambassadors. Meet others building with Claude and keep thinking. Learn more: https://claude.com/community · Hosts: Jacob Langvad Nilsson",
+   "why": "Directly matches an explicit Go and the current coding-agent workflow, but admission is waitlisted.",
+   "source": "Luma Copenhagen city discovery",
+   "url": "https://luma.com/claude-5bm1",
+   "ai": {
+    "setting": "unknown",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "Free community meetup for developers building with Claude, hosted by a local ambassador.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "de36aca4603e38db8e9c",
+   "title": "Copenhagen SEO Meetup - 21 January, 2027",
+   "start": "2027-01-21T17:00:00+01:00",
+   "end": "2027-01-21T21:00:00+01:00",
+   "location": "Struenseegade 9",
+   "lat": 55.686856,
+   "lon": 12.550479,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": true,
+   "category": "professional",
+   "summary": "Join us for an evening of practical talks, discussions, and networking at the Copenhagen SEO Meetup, hosted by [Precis](https://www.precis.com/). This time, we go from hands-on content workflows to running a fully AI-native team, with real outcomes, not hype. **Agenda** * 17:00 – Doors open, drinks ",
+   "why": "Concrete automation case studies, introductions and multiple networking breaks offer useful AI workflow learning and accessible local conversations.",
+   "source": "Meetup Copenhagen technology events",
+   "url": "https://www.meetup.com/copenhagen-seo-meetup/events/317918017/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "Evening of SEO talks on AI-native content workflows, with drinks and networking.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "1a34b9333e48d2acdd76",
+   "title": "AI Masterclass: Founding an AI-native startup (Tickets on Billetto)",
+   "start": "2027-01-21T17:30:00+01:00",
+   "end": "2027-01-21T20:00:00+01:00",
+   "location": "Zoku Copenhagen",
+   "lat": 55.656613,
+   "lon": 12.59188,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 51,
+   "pick": false,
+   "category": "professional",
+   "summary": "🎟️ **Registration:** **Get a ticket at Billetto**! [\\[BILLETTO LINK\\]](https://billetto.dk/e/ai-masterclass-founding-an-ai-native-startup-billetter-2107396?utm_source=organiser&utm_medium=share&utm_campaign=copy_link&utm_content=2) This AI Masterclass is brought to you by TechWomen DK. It's designed",
+   "why": "Named founders and practical questions offer some value, but starting an AI business is a weaker fit than bounded engineering delivery.",
+   "source": "Meetup Copenhagen technology events",
+   "url": "https://www.meetup.com/techwomen-cph/events/317773436/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "learning",
+     "networking"
+    ],
+    "expect": "Paid masterclass on founding an AI-native startup, run by TechWomen DK; tickets via Billetto.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "529fe27662f37375c149",
+   "title": "[Side event] Bleak House by Charles Dickens chapters 1 to 10",
+   "start": "2027-01-21T19:00:00+01:00",
+   "end": null,
+   "location": "Bicycle Brewery Taproom, Ålborggade 20, København",
+   "lat": 55.705552,
+   "lon": 12.579377,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "literature",
+   "summary": "Meetup group: Books in a Pub - Copenhagen. This is an experiment and a side event. We are going to read Bleak House by Chales Dickens, 10 chapters every 2 months at a time. We can discuss the pace after the first meeting, and adjust accordingly. All are welcome, also if you cannot make it to all dis",
+   "why": "Meetup group: Books in a Pub - Copenhagen.",
+   "source": "Meetup search: literature",
+   "url": "https://www.meetup.com/books-in-a-pub-copenhagen/events/317219575/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "books",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Book club reading Bleak House in 10-chapter blocks at a taproom; all welcome, even if you miss sessions.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "6a01878fb6a412ef0c88",
+   "title": "OMV Hackathon Vol. 1",
+   "start": "2027-01-22T15:00:00+01:00",
+   "end": "2027-01-24T16:00:00+01:00",
+   "location": "Pilestræde 41, København",
+   "lat": 55.681097,
+   "lon": 12.579369,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "professional",
+   "summary": "Hosts: Julius Haberstroh, Nikolaj Storm Petersen, Jacob Lund",
+   "why": "Hosts: Julius Haberstroh, Nikolaj Storm Petersen, Jacob Lund",
+   "source": "Luma Copenhagen tech discovery",
+   "url": "https://luma.com/r4nqy5f9",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "learning",
+     "meet people"
+    ],
+    "expect": "Free hackathon in central Copenhagen; the listing has no agenda, so check details first.",
     "model": "claude-haiku-5-5"
    }
   }
