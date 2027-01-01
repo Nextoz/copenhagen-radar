@@ -532,6 +532,13 @@
    "lon": 12.533855,
    "query": "European School Copenhagen"
   },
+  "European School Copenhagen, Ny Carlsberg Vej 99, 1799 København, Denmark, København": {
+   "kind": "place",
+   "label": "99, Ny Carlsberg Vej, Humleby, Den Gule By, Carlsberg Byen, København, Københavns Kommune, Region Østdanmark, 1799, Danm",
+   "lat": 55.666989,
+   "lon": 12.534016,
+   "query": "Ny Carlsberg Vej 99, 1799 København"
+  },
   "Faculty of Social Sciences, building 4, room 4.1.18, Øster Farimagsgade 5, 1353 Copenhagen": {
    "kind": "place",
    "label": "5, Øster Farimagsgade, Nørrevold, Indre By, København, Københavns Kommune, Region Hovedstaden, 1353, Danmark",
@@ -1809,7 +1816,7 @@
   "Bien Contemporary": "2026-12-21T13:33:06+00:00",
   "Bispetorvet, 1167 København K": "2026-11-28T19:17:41+00:00",
   "Central Library": "2026-12-07T06:30:27+00:00",
-  "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2026-11-30T12:37:54+00:00",
+  "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen": "2027-01-01T21:06:53+00:00",
   "Cloud2 Denmark": "2026-11-29T17:09:12+00:00",
   "Copenhagen Central Train Station": "2026-12-05T13:40:20+00:00",
   "Copenhagen Main Library": "2026-11-29T17:09:18+00:00",

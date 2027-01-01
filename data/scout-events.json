@@ -1,10 +1,10 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
- "fetched": "2026-12-31T00:07:59+01:00",
- "exported": "2027-01-01T20:38:36+00:00",
- "count": 50,
- "unplaced": 17,
- "placedByAiAddress": 6,
+ "fetched": "2027-01-01T21:41:42+01:00",
+ "exported": "2027-01-01T21:06:32+00:00",
+ "count": 54,
+ "unplaced": 16,
+ "placedByAiAddress": 7,
  "online_or_no_place": 12,
  "events": [
   {
@@ -77,11 +77,11 @@
    "lon": 12.596816,
    "placedBy": "place",
    "cost": "Free",
-   "score": 54,
+   "score": 51,
    "pick": false,
    "category": "community",
    "summary": "Evenimente românești și inițiative ale comunității din Copenhaga, toate într-un singur loc. De la cultură și networking la concerte și ieșiri între prieteni - descoperă ce se întâmplă prin oraș! · Hosts: GRASP Copenhagen",
-   "why": "Small local skating gathering could support social connection, but community and language fit are unclear and a previous GRASP gathering received a Skip.",
+   "why": "A small skating gathering could be social, but Romanian-community framing and sparse activity details leave personal fit uncertain.",
    "source": "Luma Copenhagen city discovery",
    "url": "https://luma.com/eywh260q",
    "ai": {
@@ -252,6 +252,37 @@
    }
   },
   {
+   "id": "1226e9c0d0a49399e8e4",
+   "title": "Shut Up & Write!™ Copenhagen",
+   "start": "2027-01-05T18:00:00+01:00",
+   "end": "2027-01-05T19:30:00+01:00",
+   "location": "Ibsens Hotel, Vendersgade 23, 1363 København, Denmark, København",
+   "lat": 55.684708,
+   "lon": 12.566143,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": true,
+   "category": "poetry",
+   "summary": "Meetup group: Shut Up & Write!® Copenhagen. Join us for an hour of writing! We’ve discovered that it’s strikingly helpful to write with other writers. See if it’s true for you at our Copenhagen Shut Up & Write! sessions. Be it a book, blog, script, essay, dissertation, résumé, melody, poem, or just ",
+   "why": "A bounded writing hour can advance an existing draft while providing introductions and optional social time.",
+   "source": "Meetup search: poetry",
+   "url": "https://www.meetup.com/shutupandwritecopenhagen/events/317835493/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "writing",
+     "meet people",
+     "learning"
+    ],
+    "expect": "An hour of quiet group writing at a hotel venue; any kind of writing works, and the price is not listed.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "87540a971a23acea100a",
    "title": "Coffee Talk",
    "start": "2027-01-05T19:30:00+01:00",
@@ -312,37 +343,6 @@
    }
   },
   {
-   "id": "58c88bb0850e7f1f5e31",
-   "title": "Let's study Poker together",
-   "start": "2027-01-06T18:00:00+01:00",
-   "end": "2027-01-06T22:00:00+01:00",
-   "location": "BarrDrew, Frederiksborggade 29,, Copenhagen",
-   "lat": 55.68499,
-   "lon": 12.567748,
-   "placedBy": "place",
-   "cost": "30 DKK",
-   "score": 88,
-   "pick": true,
-   "category": "poetry",
-   "summary": "Meetup group: Zero Stakes Poker Copenhagen. ♠️ **Poker Night at BarrDrew** Wanna play and learn more about poker strategies? We play Texas Hold'em cash game with play money. So we are not a casino. **Price** 🎫 **30dkk** for the early purchase - until 1 week before the event **50dkk** less than 1 wee",
-   "why": "Play-money poker with strategy discussion closely matches the recent explicit Go for a Zero Stakes Poker event and offers structured social interaction.",
-   "source": "Meetup search: spoken word",
-   "url": "https://www.meetup.com/zero-stakes-poker-copenhagen/events/317689257/",
-   "ai": {
-    "setting": "indoor",
-    "language": "en",
-    "price_dkk": 30,
-    "crowd": "small",
-    "good_for": [
-     "learning",
-     "meet people",
-     "late night"
-    ],
-    "expect": "Play-money Texas Hold'em cash game for learning poker strategy; not a casino.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "5f747d55841538dbcc75",
    "title": "AI Afterhours",
    "start": "2027-01-06T18:00:00+01:00",
@@ -352,11 +352,11 @@
    "lon": 12.516299,
    "placedBy": "ai-address",
    "cost": "Free",
-   "score": 65,
+   "score": 0,
    "pick": false,
    "category": "literature",
    "summary": "A student hub at DTU to explore AI through real projects, events and conferences. · Hosts: DTU AI CLUB",
-   "why": "Local free AI gathering is plausible, but student-oriented positioning and no concrete agenda do not establish practitioner-level value.",
+   "why": "A student hub at DTU to explore AI through real projects, events and conferences.",
    "source": "Luma search: book club",
    "url": "https://luma.com/jw6e0xfk",
    "ai": {
@@ -370,6 +370,37 @@
      "meet people"
     ],
     "expect": "A DTU student hub meetup for exploring AI through projects, events and conferences.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "58c88bb0850e7f1f5e31",
+   "title": "Let's study Poker together",
+   "start": "2027-01-06T18:00:00+01:00",
+   "end": null,
+   "location": "BarrDrew, Frederiksborggade 29,, Copenhagen",
+   "lat": 55.68499,
+   "lon": 12.567748,
+   "placedBy": "place",
+   "cost": "30 DKK",
+   "score": 0,
+   "pick": false,
+   "category": "poetry",
+   "summary": "Meetup group: Zero Stakes Poker Copenhagen. ♠️ **Poker Night at BarrDrew** Wanna play and learn more about poker strategies? We play Texas Hold'em cash game with play money. So we are not a casino. **Price** 🎫 **30dkk** for the early purchase - until 1 week before the event **50dkk** less than 1 wee",
+   "why": "Meetup group: Zero Stakes Poker Copenhagen.",
+   "source": "Meetup search: spoken word",
+   "url": "https://www.meetup.com/zero-stakes-poker-copenhagen/events/317689257/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 30,
+    "crowd": "small",
+    "good_for": [
+     "learning",
+     "meet people",
+     "late night"
+    ],
+    "expect": "Play-money Texas Hold'em cash game for learning poker strategy; not a casino.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -405,37 +436,6 @@
    }
   },
   {
-   "id": "db2259a8dd16f0949167",
-   "title": "Outdoor 8v8 Football @ Holmens idrætsanlæg - 10 kr - booked pitch",
-   "start": "2027-01-06T20:15:00+01:00",
-   "end": "2027-01-06T22:30:00+01:00",
-   "location": "Holmens Idrætsanlæg",
-   "lat": 55.676602,
-   "lon": 12.603394,
-   "placedBy": "place",
-   "cost": "10 DKK",
-   "score": 60,
-   "pick": false,
-   "category": "community",
-   "summary": "MUSC - Meetup Sports Copenhagen Booked pitch at Holmen. Pitch is booked until 22.30 💰 **Cost:** 10 kr Mobilepay: 9539SH Revolut: [revolut.me/frederwnn](https://revolut.me/frederwnn) Or bring Cash \\\\*Event begins at 20:15 * You must sign out no later than 9:00 same day \\\\*Spots are non-transferable (",
-   "why": "Cheap team football offers social participation, but football interest and suitability for relaxed conversation are unestablished.",
-   "source": "MUSC Meetup Sports Copenhagen (Meetup)",
-   "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317864488/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": 10,
-    "crowd": "small",
-    "good_for": [
-     "sports",
-     "meet people",
-     "outdoors"
-    ],
-    "expect": "Booked outdoor 8-a-side football at Holmen; 10 kr per player, pay via MobilePay, Revolut or cash.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
    "id": "0ffd45a441243578ef59",
    "title": "Baal @ DR Koncerthuset",
    "start": "2027-01-07T00:00:00+01:00",
@@ -461,6 +461,37 @@
      "live music"
     ],
     "expect": "Concert with Baal and guests at DR Koncerthuset on 7 January 2027.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
+   "id": "066f367eb726a96616a9",
+   "title": "Copenhagen Coworking Club",
+   "start": "2027-01-07T10:00:00+01:00",
+   "end": "2027-01-07T13:00:00+01:00",
+   "location": "Strandgade 7, København",
+   "lat": 55.673463,
+   "lon": 12.588506,
+   "placedBy": "place",
+   "cost": "Free",
+   "score": 0,
+   "pick": false,
+   "category": "literature",
+   "summary": "At Vendly, we connect tech event organisers with potential sponsoring partners. We also foster and advocate for an open community in the Copenhagen Tech scene · Hosts: Sally Eldin",
+   "why": "At Vendly, we connect tech event organisers with potential sponsoring partners.",
+   "source": "Luma search: book club",
+   "url": "https://luma.com/tdql5uw6",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 0,
+    "crowd": "unknown",
+    "good_for": [
+     "networking",
+     "meet people",
+     "tech"
+    ],
+    "expect": "Free coworking get-together for Copenhagen tech people; the listing's book club label doesn't match its summary.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -495,6 +526,37 @@
    }
   },
   {
+   "id": "7c1babe9fc9d417bd6fe",
+   "title": "Action painting and cocktails",
+   "start": "2027-01-07T17:00:00+01:00",
+   "end": null,
+   "location": "Bien Contemporary, Vester Voldgade 8, København",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "poetry",
+   "summary": "Meetup group: Bien Contemporary. Join Bien Contemporary for a unique evening of creativity where painting meets cocktails! Unleash your artistic side in a relaxed and social atmosphere, perfect for both beginners and experienced artists. Sip on delightful cocktails while our talented instructors gui",
+   "why": "Meetup group: Bien Contemporary.",
+   "source": "Meetup search: open mic poetry",
+   "url": "https://www.meetup.com/399e6f90-c903-4d4e-9aa1-9c28cfce4ecc/events/317874949/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "unknown",
+    "good_for": [
+     "art",
+     "drinks",
+     "meet people"
+    ],
+    "expect": "Guided painting evening with cocktails at Bien Contemporary; suited to beginners and experienced painters alike.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "d93f6fd40a815d47717e",
    "title": "RUN CLUB by Dear World",
    "start": "2027-01-07T17:45:00+01:00",
@@ -521,36 +583,6 @@
      "meet people"
     ],
     "expect": "Free social run organised by Dear World, meeting at Papirøen.",
-    "model": "claude-haiku-5-5"
-   }
-  },
-  {
-   "id": "9a0943b431b1e427f368",
-   "title": "DEAR WORLD RUNS: Social Run - run the city. meet the world.",
-   "start": "2027-01-07T17:45:00+01:00",
-   "end": "2027-01-07T19:15:00+01:00",
-   "location": "25hours Hotel",
-   "lat": 55.679315,
-   "lon": 12.59966,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 59,
-   "pick": false,
-   "category": "community",
-   "summary": "**RUN THE CITY. MEET THE WORLD.** With up to 40 people we run beautiful routes through Copenhagen on our social runs - and you're invited to be part of the",
-   "why": "A local social run is plausible, but the recent Skip for Dear World's run club argues against automatic placement of this closely related session.",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/meetup-group-qvpaekte/events/317875194/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": null,
-    "crowd": "medium",
-    "good_for": [
-     "outdoors",
-     "meet people"
-    ],
-    "expect": "Social run of up to 40 people along Copenhagen routes, starting from the 25hours Hotel.",
     "model": "claude-haiku-5-5"
    }
   },
@@ -673,6 +705,37 @@
    }
   },
   {
+   "id": "d6501e705693f82c2b5d",
+   "title": "Speed portrait and cocktails",
+   "start": "2027-01-08T21:00:00+01:00",
+   "end": "2027-01-08T23:00:00+01:00",
+   "location": "Bien Contemporary, Vester Voldgade 8, 1552 København V, København V",
+   "lat": 55.677861,
+   "lon": 12.566673,
+   "placedBy": "place",
+   "cost": "50 DKK",
+   "score": 95,
+   "pick": true,
+   "category": "poetry",
+   "summary": "Meetup group: Art and Coctails. This unique event is designed not just to express yourself visually but to create bonds with friends and/or people you will meet at our space. it is a unique chance to capture their essence and energy —expressing their personality and spirit as you see and feel it. Gu",
+   "why": "Rotating portrait partners create structured social contact, and the user explicitly chose this event title previously.",
+   "source": "Meetup search: open mic poetry",
+   "url": "https://www.meetup.com/art-and-coctails/events/317890277/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": 50,
+    "crowd": "unknown",
+    "good_for": [
+     "meet people",
+     "art",
+     "drinks"
+    ],
+    "expect": "Quick portrait sketching with cocktails at a contemporary art space, meant for meeting new people.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "6a8c70b027f4d308f126",
    "title": "Out Of Season",
    "start": "2027-01-08T22:30:00+01:00",
@@ -734,21 +797,52 @@
    }
   },
   {
+   "id": "c840aaeab8424bbde22e",
+   "title": "Kreaklubben",
+   "start": "2027-01-09T12:30:00+01:00",
+   "end": "2027-01-09T15:30:00+01:00",
+   "location": "Korsgade 19, Korsgade 19, 2200 København, Denmark, København",
+   "lat": 55.685334,
+   "lon": 12.557255,
+   "placedBy": "place",
+   "cost": "Unknown / verify",
+   "score": 83,
+   "pick": true,
+   "category": "poetry",
+   "summary": "Meetup group: Tuesday Foodclub and other events. Come and join us for a creative afternoon <3 We will have some basic materials like pencils, watercolors and paper. This is supported by **Nørrebro Lokaludvalg.** From 13:00 to 14:00 will over offer some watercolor or drawing exercises for those who w",
+   "why": "Affordable, relaxed creative afternoon provides sustained social contact through shared activities.",
+   "source": "Meetup search: poetry",
+   "url": "https://www.meetup.com/copenhagen-social-meetup-group/events/317786085/",
+   "ai": {
+    "setting": "indoor",
+    "language": "unknown",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "meet people",
+     "food",
+     "learning"
+    ],
+    "expect": "Informal creative afternoon with basic art materials and optional watercolour or drawing exercises.",
+    "model": "claude-haiku-5-5"
+   }
+  },
+  {
    "id": "257c404979852fbbc109",
    "title": "Frederiksberg Toastmasters: Explore and enhance your leadership skills",
    "start": "2027-01-09T13:00:00+01:00",
-   "end": null,
-   "location": "European School Copenhagen",
-   "lat": 55.66691,
-   "lon": 12.533855,
+   "end": "2027-01-09T15:00:00+01:00",
+   "location": "European School Copenhagen, Ny Carlsberg Vej 99, 1799 København, Denmark, København",
+   "lat": 55.666989,
+   "lon": 12.534016,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "professional",
-   "summary": "Please Note: only registered guests will be allowed to attend our meetings. 🎤 Looking to overcome your fear of public speaking and gain confidence in your leadership abilities?\\*\\* Look no further than Frederiksberg Toastmasters, a chartered club of Toastmasters International - the leading non-profi",
-   "why": "Please Note: only registered guests will be allowed to attend our meetings.",
-   "source": "Meetup Copenhagen software-development events",
+   "score": 94,
+   "pick": true,
+   "category": "poetry",
+   "summary": "Meetup group: Toastmasters (Public Speaking). Please Note: only registered guests will be allowed to attend our meetings. 🎤 Looking to overcome your fear of public speaking and gain confidence in your leadership abilities?\\*\\* Look no further than Frederiksberg Toastmasters, a chartered club of Toas",
+   "why": "A concrete speaking and feedback format strongly supports communication goals and repeated positive Toastmasters-style choices.",
+   "source": "Meetup search: spoken word",
    "url": "https://www.meetup.com/dk_se-toastmasters/events/317964295/",
    "ai": {
     "setting": "unknown",
@@ -768,17 +862,17 @@
    "id": "5b2e71e8c9dde3e18860",
    "title": "Journaling Into the New Year",
    "start": "2027-01-10T12:00:00+01:00",
-   "end": null,
+   "end": "2027-01-10T14:00:00+01:00",
    "location": "Cafe Oscar, Bredgade 58, 1260 København, Denmark, København",
    "lat": 55.685436,
    "lon": 12.591398,
    "placedBy": "place",
    "cost": "275 DKK",
-   "score": 0,
-   "pick": false,
+   "score": 91,
+   "pick": true,
    "category": "poetry",
    "summary": "Meetup group: MIY (Make It Yourself) SOCIAL CLUB. Rendez-vous for a cozy afternoon enjoying hot chocolate, journaling your way into 2027 (with guided prompts) Your ticket includes: ✿ A journal ✿ A pen ✿ A hot chocolate /275 DKK",
-   "why": "Meetup group: MIY (Make It Yourself) SOCIAL CLUB.",
+   "why": "The user explicitly approved this guided journaling social afternoon; the supplied occurrence is open and dated.",
    "source": "Meetup search: open mic poetry",
    "url": "https://www.meetup.com/miy-make-it-yourself-social-club/events/317851380/",
    "ai": {
@@ -1106,11 +1200,11 @@
    "lon": 12.518389,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
+   "score": 98,
+   "pick": true,
    "category": "poetry",
    "summary": "The Copenhagen Poetry Slam Championship final brings spoken-word finalists, team slammers and guest performances together on one stage.",
-   "why": "The Copenhagen Poetry Slam Championship final brings spoken-word finalists, team slammers and guest performances together on one stage.",
+   "why": "This specific poetry slam final already received an explicit Go and has a distinct live programme at Valby Kulturhus.",
    "source": "Scout Brain explorer",
    "url": "https://hvaderpaa.dk/en/event/38448/",
    "ai": {
@@ -1136,11 +1230,11 @@
    "lon": 12.571974,
    "placedBy": "place",
    "cost": "Unknown / verify",
-   "score": 83,
-   "pick": true,
+   "score": 72,
+   "pick": false,
    "category": "poetry",
    "summary": "Meetup group: Rainbow 🌈 CPH Group. Fancy escaping the city for a few hours and enjoying some fresh winter air? ​ Join us for a relaxed winter walk through Hareskoven, one of the beautiful forests just outside Copenhagen! ​ We’ll meet at Nørreport Station and take the S-train together to Hareskov, wh",
-   "why": "A relaxed local forest walk with shared transport and explicit conversation time provides a concrete opportunity for social connection.",
+   "why": "A relaxed nearby forest walk provides substantial conversation time, but participation conditions and group fit remain unclear.",
    "source": "Meetup search: poetry",
    "url": "https://www.meetup.com/rainbow-cph-group/events/317393575/",
    "ai": {
@@ -1185,6 +1279,37 @@
     ],
     "expect": "Drop-in art workshop where visitors make their own creative work.",
     "model": "deepseek-flash"
+   }
+  },
+  {
+   "id": "d6f882b9b2af5cfab617",
+   "title": "Let's meet and talk books",
+   "start": "2027-01-16T14:00:00+01:00",
+   "end": null,
+   "location": "Central Library, Krystalgade 15, Copenhagen, Denmark, Copenhagen",
+   "lat": 55.680876,
+   "lon": 12.573653,
+   "placedBy": "ai-address",
+   "cost": "Unknown / verify",
+   "score": 0,
+   "pick": false,
+   "category": "literature",
+   "summary": "Meetup group: The Any Book Bookclub. Hi everyone! Let's gather and share our reading. To join this event, please do both: i) You enroll in the participants list by pressing the RSPV button ii) ***24 hours prior to the event at the latest***, you leave a comment in the event's comment section - somet",
+   "why": "Meetup group: The Any Book Bookclub.",
+   "source": "Meetup search: literature",
+   "url": "https://www.meetup.com/copenhagen-choose-your-own-book-group/events/318045347/",
+   "ai": {
+    "setting": "indoor",
+    "language": "en",
+    "price_dkk": null,
+    "crowd": "small",
+    "good_for": [
+     "reading",
+     "meet people",
+     "learning"
+    ],
+    "expect": "Book club at the central library to talk about what members are reading; RSVP and a pre-event comment are required.",
+    "model": "claude-haiku-5-5"
    }
   },
   {
