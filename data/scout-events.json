@@ -1,42 +1,12 @@
 {
  "source": "Event scouts (Songkick, Meetup, Luma, IDA, KU, libraries, venues); places by OpenStreetMap Nominatim; estimates by an AI model (see each event's ai.model)",
  "fetched": "2027-01-02T09:12:35+01:00",
- "exported": "2027-01-02T11:31:18+00:00",
- "count": 53,
+ "exported": "2027-01-02T15:50:07+00:00",
+ "count": 52,
  "unplaced": 15,
  "placedByAiAddress": 7,
  "online_or_no_place": 15,
  "events": [
-  {
-   "id": "b339c521727f80e1bff2",
-   "title": "Booked pitch - paid: 10 kr - 8 vs 8 - HOLMEN IDRÆTSANLÆG - Outside AG",
-   "start": "2027-01-02T12:45:00+01:00",
-   "end": "2027-01-02T14:45:00+01:00",
-   "location": "Holmens Idrætsanlæg",
-   "lat": 55.676602,
-   "lon": 12.603394,
-   "placedBy": "place",
-   "cost": "Unknown / verify",
-   "score": 0,
-   "pick": false,
-   "category": "community",
-   "summary": "",
-   "why": "",
-   "source": "Meetup Copenhagen city discovery",
-   "url": "https://www.meetup.com/musc-meetup-sports-copenhagen/events/317809133/",
-   "ai": {
-    "setting": "outdoor",
-    "language": "en",
-    "price_dkk": 10,
-    "crowd": "small",
-    "good_for": [
-     "sports",
-     "meet people"
-    ],
-    "expect": "Paid 8v8 outdoor football on a booked pitch at Holmen. The listing gives few other details.",
-    "model": "claude-haiku-5-5"
-   }
-  },
   {
    "id": "23c69175fca436954fa2",
    "title": "Social Saturdays – IN NØRREBRO",
